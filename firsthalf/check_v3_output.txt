@@ -1,0 +1,35 @@
+﻿
+=== resume_01.pdf: 8 automatic + 2 by hand = 10 errors
+  x skills repeated (schema says unique): ['Redis']
+  x skill missed: Docker
+  x skill missed: GitHub Actions
+  x skill missed: Git
+  x skills merged into one item: 'AWS Certified Developer' = ['AWS']
+  x not a skill (a year or a degree): 'B.Tech in Computer Science and Engineering'
+  x not a skill (a year or a degree): '2020'
+  x not a skill (a year or a degree): '2023'
+  strengths: ['Built and maintain 7 FastAPI microservices that handle 2 million requests a day', 'Added Redis caching to the pricing API', 'Moved deployments to Docker on AWS ECS with GitHub Actions pipelines', 'Mentored two junior engineers', 'Run the weekly code review']
+  gaps:      ['No degree listed']
+  hand: strengths: 5 true results, but the limit is 3 -> 1
+  hand: gaps: 'No degree listed' is false, she has a B.Tech (Anna University, 2020) -> 1 invented fact
+
+=== resume_05.txt: 1 automatic + 0 by hand = 1 errors
+  x name: got 'Lakshmi Krishna', expected 'Lakshmi Krishnan'
+  strengths: ['Reported campaign results with Google Analytics and Excel', 'Wrote basic SQL queries for campaign data']
+  gaps:      ['Career break', 'Full-time caregiver for a family member']
+  hand: strengths: two true results from the BrightAds job -> 0
+  hand: gaps: career break and its reason, both in the resume -> 0
+
+=== resume_06.pdf: 6 automatic + 1 by hand = 7 errors
+  x years: got 2017, expected 8-10 (summary says 8+ yrs; dates say 2017 - now (about 9.5-10))
+  x skills repeated (schema says unique): ['AWS-Redshift', 'Spark']
+  x skill missed: AWS Glue
+  x skill missed: Great Expectations
+  x skill missed: ETL
+  x skills merged into one item: 'AWS-Redshift' = ['Redshift']
+  strengths: ['Reduced nightly load time from 6 hrs to 1.5 hrs', 'developed data quality checks', 'Kafka', 'Docker', 'Linux Shell Scripting']
+  gaps:      []
+  hand: strengths: 2 true results plus 'Kafka', 'Docker', 'Linux Shell Scripting' (bare skills), 5 items -> 1
+  hand: gaps: [] is acceptable -> 0
+
+TOTAL errors over 3 resumes (extract_v3): 18

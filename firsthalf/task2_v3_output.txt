@@ -1,0 +1,16 @@
+﻿resume_01.pdf: 2 schema error(s) | in 951 out 188 tokens | 133.62s
+    - skills: ['Python', 'SQL', 'FastAPI', 'Django', 'Django REST Framework', 'Redis', 'PostgreSQL', 'Redis', 'Celery', 'pytest', 'AWS Certified Developer', 'B.Tech in Computer Science and Engineering', '2020', '2023'] has non-unique elements
+    - strengths: ['Built and maintain 7 FastAPI microservices that handle 2 million requests a day', 'Added Redis caching to the pricing API', 'Moved deployments to Docker on AWS ECS with GitHub Actions pipelines', 'Mentored two junior engineers', 'Run the weekly code review'] is too long
+resume_02.pdf: schema OK | in 856 out 126 tokens | 48.39s
+resume_03.txt: schema OK | in 827 out 134 tokens | 47.35s
+resume_04.pdf: 1 schema error(s) | in 858 out 161 tokens | 55.09s
+    - strengths: ['Designed Java / Spring Boot microservices processing 5 million payments a month', 'Run the services on Kubernetes; introduced Kafka for event streaming', 'Wrote Python scripts to automate deployment checks', 'Led a team of 8 engineers; hired 4 of them'] is too long
+resume_05.txt: schema OK | in 899 out 155 tokens | 60.13s
+resume_06.pdf: 3 schema error(s) | in 817 out 149 tokens | 51.58s
+    - skills: ['Python', 'SQL', 'Pandas', 'Airflow', 'Spark', 'AWS-Redshift', 'Spark', 'AWS-Redshift', 'Kafka', 'Docker', 'Linux Shell Scripting'] has non-unique elements
+    - strengths: ['Reduced nightly load time from 6 hrs to 1.5 hrs', 'developed data quality checks', 'Kafka', 'Docker', 'Linux Shell Scripting'] is too long
+    - years_of_experience: 2017 is greater than the maximum of 50
+resume_07.txt: schema OK | in 803 out 119 tokens | 38.01s
+resume_08.pdf: schema OK | in 810 out 103 tokens | 36.59s
+
+extract_v3: 5/8 outputs match the schema; tokens in 6821, out 1135; 471s total

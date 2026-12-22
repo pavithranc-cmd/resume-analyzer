@@ -79,12 +79,15 @@ def check(file, gold, out, resume_text):
         matched.add(g)
         errors.append(f"skills merged into one item: {got_norm[g]!r} = {parts}")
     words_in_text = set(re.findall(r"[a-z0-9+#]+", resume_text.lower()))
+    degrees = {norm(e["degree"]) for e in gold["education"]}
     extras_ok = []
     for g, original in got_norm.items():
         if g in matched:
             continue
         words = re.findall(r"[a-z0-9+#]+", re.sub(r"\(.*?\)", "", original.lower()))
-        if words and all(w in words_in_text for w in words):
+        if re.fullmatch(r"\d{4}", original.strip()) or g in degrees:
+            errors.append(f"not a skill (a year or a degree): {original!r}")
+        elif words and all(w in words_in_text for w in words):
             extras_ok.append(original)       # e.g. "AWS S3" from "AWS (ECS, S3, Lambda)"
         else:
             errors.append(f"skill not in resume (invented): {original!r}")

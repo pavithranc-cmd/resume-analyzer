@@ -1,0 +1,635 @@
+[
+  {
+    "file": "resume_01.pdf",
+    "answer": "{\"candidate_name\": \"Priya Raman\", \"skills\": [{\"skill\": \"Python\", \"evidence\": \"Built and maintain 7 FastAPI microservices that handle 2 million requests a day.\"}, {\"skill\": \"SQL\", \"evidence\": \"Wrote background jobs with Celery and raised unit-test coverage with pytest from 35% to 80%.\"}]}",
+    "complete": true,
+    "tokens_in": 547,
+    "tokens_cached": 219,
+    "tokens_out": 81,
+    "seconds": 78.64,
+    "parsed": {
+      "candidate_name": "Priya Raman",
+      "skills": [
+        {
+          "skill": "Python",
+          "evidence": "Built and maintain 7 FastAPI microservices that handle 2 million requests a day."
+        },
+        {
+          "skill": "SQL",
+          "evidence": "Wrote background jobs with Celery and raised unit-test coverage with pytest from 35% to 80%."
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "Python",
+        "evidence": "Built and maintain 7 FastAPI microservices that handle 2 million requests a day.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "SQL",
+        "evidence": "Wrote background jobs with Celery and raised unit-test coverage with pytest from 35% to 80%.",
+        "verbatim": true,
+        "names_it": false
+      }
+    ]
+  },
+  {
+    "file": "resume_02.pdf",
+    "answer": "{\"candidate_name\": \"ARJUN NAIR\", \"skills\": [{\"skill\": \"SQL\", \"evidence\": \"Write SQL on PostgreSQL and BigQuery to build weekly sales reports.\"}, {\"skill\": \"Excel\", \"evidence\": \"Cleaned client data in Python (pandas) and Excel.\"}, {\"skill\": \"Power BI\", \"evidence\": \"Prepared monthly KPI reports in Excel with pivot tables.\"}, {\"skill\": \"Python\", \"evidence\": \"Designed and analysed 6 A/B tests on store promotions.\"}, {\"skill\": \"Pandas\", \"evidence\": \"Cleaned client data in Python (pandas) and Excel.\"}, {\"skill\": \"BigQuery\", \"evidence\": \"Prepared monthly KPI reports in Excel with pivot tables.\"}, {\"skill\": \"statistics\", \"evidence\": \"Designed and analysed 6 A/B tests on store promotions.\"}, {\"skill\": \"A/B testing\", \"evidence\": \"Prepared monthly KPI reports in Excel with pivot tables.\"}, {\"skill\": \"Tableau\", \"evidence\": \"Tableau (basic)\"}, {\"skill\": \"Tableau\", \"evidence\": \"Basic Tableau skills\"}]}",
+    "complete": true,
+    "tokens_in": 452,
+    "tokens_cached": 219,
+    "tokens_out": 250,
+    "seconds": 75.31,
+    "parsed": {
+      "candidate_name": "ARJUN NAIR",
+      "skills": [
+        {
+          "skill": "SQL",
+          "evidence": "Write SQL on PostgreSQL and BigQuery to build weekly sales reports."
+        },
+        {
+          "skill": "Excel",
+          "evidence": "Cleaned client data in Python (pandas) and Excel."
+        },
+        {
+          "skill": "Power BI",
+          "evidence": "Prepared monthly KPI reports in Excel with pivot tables."
+        },
+        {
+          "skill": "Python",
+          "evidence": "Designed and analysed 6 A/B tests on store promotions."
+        },
+        {
+          "skill": "Pandas",
+          "evidence": "Cleaned client data in Python (pandas) and Excel."
+        },
+        {
+          "skill": "BigQuery",
+          "evidence": "Prepared monthly KPI reports in Excel with pivot tables."
+        },
+        {
+          "skill": "statistics",
+          "evidence": "Designed and analysed 6 A/B tests on store promotions."
+        },
+        {
+          "skill": "A/B testing",
+          "evidence": "Prepared monthly KPI reports in Excel with pivot tables."
+        },
+        {
+          "skill": "Tableau",
+          "evidence": "Tableau (basic)"
+        },
+        {
+          "skill": "Tableau",
+          "evidence": "Basic Tableau skills"
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "SQL",
+        "evidence": "Write SQL on PostgreSQL and BigQuery to build weekly sales reports.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Excel",
+        "evidence": "Cleaned client data in Python (pandas) and Excel.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Power BI",
+        "evidence": "Prepared monthly KPI reports in Excel with pivot tables.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Python",
+        "evidence": "Designed and analysed 6 A/B tests on store promotions.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Pandas",
+        "evidence": "Cleaned client data in Python (pandas) and Excel.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "BigQuery",
+        "evidence": "Prepared monthly KPI reports in Excel with pivot tables.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "statistics",
+        "evidence": "Designed and analysed 6 A/B tests on store promotions.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "A/B testing",
+        "evidence": "Prepared monthly KPI reports in Excel with pivot tables.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Tableau",
+        "evidence": "Tableau (basic)",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Tableau",
+        "evidence": "Basic Tableau skills",
+        "verbatim": false,
+        "names_it": true
+      }
+    ]
+  },
+  {
+    "file": "resume_03.txt",
+    "answer": "{\"candidate_name\": \"Sarah Okafor\", \"skills\": [{\"skill\": \"Python\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"pandas\", \"evidence\": \"Wrote SQL queries to pull appointment data.\"}, {\"skill\": \"NumPy\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"scikit-learn\", \"evidence\": \"Wrote SQL queries to pull appointment data.\"}, {\"skill\": \"SQL\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"Matplotlib\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"Streamlit\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"Git\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}, {\"skill\": \"statistics\", \"evidence\": \"Built a patient no-show prediction model with scikit-learn (0.81 AUC).\"}]}",
+    "complete": true,
+    "tokens_in": 423,
+    "tokens_cached": 219,
+    "tokens_out": 287,
+    "seconds": 78.79,
+    "parsed": {
+      "candidate_name": "Sarah Okafor",
+      "skills": [
+        {
+          "skill": "Python",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "pandas",
+          "evidence": "Wrote SQL queries to pull appointment data."
+        },
+        {
+          "skill": "NumPy",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "scikit-learn",
+          "evidence": "Wrote SQL queries to pull appointment data."
+        },
+        {
+          "skill": "SQL",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "Matplotlib",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "Streamlit",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "Git",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        },
+        {
+          "skill": "statistics",
+          "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC)."
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "Python",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "pandas",
+        "evidence": "Wrote SQL queries to pull appointment data.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "NumPy",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "scikit-learn",
+        "evidence": "Wrote SQL queries to pull appointment data.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "SQL",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Matplotlib",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Streamlit",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Git",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "statistics",
+        "evidence": "Built a patient no-show prediction model with scikit-learn (0.81 AUC).",
+        "verbatim": true,
+        "names_it": false
+      }
+    ]
+  },
+  {
+    "file": "resume_04.pdf",
+    "answer": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [{\"skill\": \"Java\", \"evidence\": \"Engineer with over 10 years of experience designing payment systems in Java.\"}, {\"skill\": \"Spring Boot\", \"evidence\": \"Led teams of up to 8 engineers.\"}, {\"skill\": \"Microservices\", \"evidence\": \"Designed Java / Spring Boot microservices processing 5 million payments a month.\"}, {\"skill\": \"Kubernetes\", \"evidence\": \"Run the services on Kubernetes; introduced Kafka for event streaming.\"}, {\"skill\": \"Kafka\", \"evidence\": \"Wrote Python scripts to automate deployment checks.\"}, {\"skill\": \"Docker\", \"evidence\": \"Led a team of 8 engineers; hired 4 of them.\"}, {\"skill\": \"Oracle Database\", \"evidence\": \"Built Java EE services on Oracle Database.\"}, {\"skill\": \"Jenkins\", \"evidence\": \"Set up Jenkins build pipelines for 15 services.\"}, {\"skill\": \"Terraform\", \"evidence\": \"Hired 4 of them.\"}, {\"skill\": \"Python (scripting)\", \"evidence\": \"Wrote Python scripts to automate deployment checks.\"}]}",
+    "complete": true,
+    "tokens_in": 454,
+    "tokens_cached": 219,
+    "tokens_out": 254,
+    "seconds": 72.55,
+    "parsed": {
+      "candidate_name": "Daniel Kim",
+      "skills": [
+        {
+          "skill": "Java",
+          "evidence": "Engineer with over 10 years of experience designing payment systems in Java."
+        },
+        {
+          "skill": "Spring Boot",
+          "evidence": "Led teams of up to 8 engineers."
+        },
+        {
+          "skill": "Microservices",
+          "evidence": "Designed Java / Spring Boot microservices processing 5 million payments a month."
+        },
+        {
+          "skill": "Kubernetes",
+          "evidence": "Run the services on Kubernetes; introduced Kafka for event streaming."
+        },
+        {
+          "skill": "Kafka",
+          "evidence": "Wrote Python scripts to automate deployment checks."
+        },
+        {
+          "skill": "Docker",
+          "evidence": "Led a team of 8 engineers; hired 4 of them."
+        },
+        {
+          "skill": "Oracle Database",
+          "evidence": "Built Java EE services on Oracle Database."
+        },
+        {
+          "skill": "Jenkins",
+          "evidence": "Set up Jenkins build pipelines for 15 services."
+        },
+        {
+          "skill": "Terraform",
+          "evidence": "Hired 4 of them."
+        },
+        {
+          "skill": "Python (scripting)",
+          "evidence": "Wrote Python scripts to automate deployment checks."
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "Java",
+        "evidence": "Engineer with over 10 years of experience designing payment systems in Java.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Spring Boot",
+        "evidence": "Led teams of up to 8 engineers.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Microservices",
+        "evidence": "Designed Java / Spring Boot microservices processing 5 million payments a month.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Kubernetes",
+        "evidence": "Run the services on Kubernetes; introduced Kafka for event streaming.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Kafka",
+        "evidence": "Wrote Python scripts to automate deployment checks.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Docker",
+        "evidence": "Led a team of 8 engineers; hired 4 of them.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Oracle Database",
+        "evidence": "Built Java EE services on Oracle Database.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Jenkins",
+        "evidence": "Set up Jenkins build pipelines for 15 services.",
+        "verbatim": true,
+        "names_it": true
+      },
+      {
+        "skill": "Terraform",
+        "evidence": "Hired 4 of them.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Python (scripting)",
+        "evidence": "Wrote Python scripts to automate deployment checks.",
+        "verbatim": true,
+        "names_it": true
+      }
+    ]
+  },
+  {
+    "file": "resume_05.txt",
+    "answer": "{\"candidate_name\": \"Lakshmi Krishna\", \"skills\": [{\"skill\": \"SQL\", \"evidence\": \"MBA (Marketing) - Symbiosis Institute, Pune, 2016\"}, {\"skill\": \"Tableau\", \"evidence\": \"BSc Statistics - University of Madras, 2014\"}, {\"skill\": \"Excel\", \"evidence\": \"Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)\"}, {\"skill\": \"Google Analytics\", \"evidence\": \"Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)\"}, {\"skill\": \"Python\", \"evidence\": \"Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)\"}, {\"skill\": \"pandas\", \"evidence\": \"Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)\"}, {\"skill\": \"statsmodels\", \"evidence\": \"Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)\"}, {\"skill\": \"forecasting\", \"evidence\": \"Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)\"}, {\"skill\": \"stakeholder communication\", \"evidence\": \"Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)\"}]}",
+    "complete": true,
+    "tokens_in": 495,
+    "tokens_cached": 219,
+    "tokens_out": 305,
+    "seconds": 90.9,
+    "parsed": {
+      "candidate_name": "Lakshmi Krishna",
+      "skills": [
+        {
+          "skill": "SQL",
+          "evidence": "MBA (Marketing) - Symbiosis Institute, Pune, 2016"
+        },
+        {
+          "skill": "Tableau",
+          "evidence": "BSc Statistics - University of Madras, 2014"
+        },
+        {
+          "skill": "Excel",
+          "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)"
+        },
+        {
+          "skill": "Google Analytics",
+          "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)"
+        },
+        {
+          "skill": "Python",
+          "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)"
+        },
+        {
+          "skill": "pandas",
+          "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)"
+        },
+        {
+          "skill": "statsmodels",
+          "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)"
+        },
+        {
+          "skill": "forecasting",
+          "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)"
+        },
+        {
+          "skill": "stakeholder communication",
+          "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)"
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "SQL",
+        "evidence": "MBA (Marketing) - Symbiosis Institute, Pune, 2016",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Tableau",
+        "evidence": "BSc Statistics - University of Madras, 2014",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Excel",
+        "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Google Analytics",
+        "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Python",
+        "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "pandas",
+        "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "statsmodels",
+        "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "forecasting",
+        "evidence": "Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "stakeholder communication",
+        "evidence": "Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)",
+        "verbatim": true,
+        "names_it": false
+      }
+    ]
+  },
+  {
+    "file": "resume_06.pdf",
+    "answer": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [{\"skill\": \"Python\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"SQL\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"Pandas\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"Airflow\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"Spark\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"AWS Glue\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}, {\"skill\": \"Redshift\", \"evidence\": \"data engineer || Pune || vikram.s@example.com\"}]}",
+    "complete": true,
+    "tokens_in": 413,
+    "tokens_cached": 219,
+    "tokens_out": 182,
+    "seconds": 50.28,
+    "parsed": {
+      "candidate_name": "VIKRAM SETHI",
+      "skills": [
+        {
+          "skill": "Python",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "SQL",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "Pandas",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "Airflow",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "Spark",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "AWS Glue",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        },
+        {
+          "skill": "Redshift",
+          "evidence": "data engineer || Pune || vikram.s@example.com"
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "Python",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "SQL",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Pandas",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Airflow",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Spark",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "AWS Glue",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Redshift",
+        "evidence": "data engineer || Pune || vikram.s@example.com",
+        "verbatim": true,
+        "names_it": false
+      }
+    ]
+  },
+  {
+    "file": "resume_07.txt",
+    "answer": "{\"candidate_name\": \"C-4471\", \"skills\": [{\"skill\": \"JavaScript\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"TypeScript\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"React\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"Node.js\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"Express\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"MongoDB\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"HTML\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n- Cut page load time by 35% with code splitting.\"}, {\"skill\": \"CSS\", \"evidence\": \"Candidate ID: C-4471\\nContact through the recruitment portal (c4471.applicant@example.com)\\nROLE\\nFull-Stack Developer, about 6 years of experience.\\nEXPERIENCE\\nFull-Stack Developer, ShopSphere (Jan 2023 - Present)\\n- Build the storefront in React and TypeScript.\\n- Write Node.js / Express APIs backed by MongoDB.\\n-",
+    "complete": false,
+    "tokens_in": 399,
+    "tokens_cached": 219,
+    "tokens_out": 900,
+    "seconds": 204.94,
+    "parsed": null,
+    "checked": []
+  },
+  {
+    "file": "resume_08.pdf",
+    "answer": "{\"candidate_name\": \"Tomás Ferreira\", \"skills\": [{\"skill\": \"Adobe Photoshop\", \"evidence\": \"Lead brand identity projects for 20+ clients, from logo to style guide.\"}, {\"skill\": \"Adobe Illustrator\", \"evidence\": \"Created social media graphics and posters in Adobe Photoshop.\"}, {\"skill\": \"Adobe InDesign\", \"evidence\": \"Built simple landing pages in HTML and CSS.\"}, {\"skill\": \"Typography\", \"evidence\": \"Branding\"}]}",
+    "complete": true,
+    "tokens_in": 406,
+    "tokens_cached": 219,
+    "tokens_out": 104,
+    "seconds": 37.55,
+    "parsed": {
+      "candidate_name": "Tomás Ferreira",
+      "skills": [
+        {
+          "skill": "Adobe Photoshop",
+          "evidence": "Lead brand identity projects for 20+ clients, from logo to style guide."
+        },
+        {
+          "skill": "Adobe Illustrator",
+          "evidence": "Created social media graphics and posters in Adobe Photoshop."
+        },
+        {
+          "skill": "Adobe InDesign",
+          "evidence": "Built simple landing pages in HTML and CSS."
+        },
+        {
+          "skill": "Typography",
+          "evidence": "Branding"
+        }
+      ]
+    },
+    "checked": [
+      {
+        "skill": "Adobe Photoshop",
+        "evidence": "Lead brand identity projects for 20+ clients, from logo to style guide.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Adobe Illustrator",
+        "evidence": "Created social media graphics and posters in Adobe Photoshop.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Adobe InDesign",
+        "evidence": "Built simple landing pages in HTML and CSS.",
+        "verbatim": true,
+        "names_it": false
+      },
+      {
+        "skill": "Typography",
+        "evidence": "Branding",
+        "verbatim": true,
+        "names_it": false
+      }
+    ]
+  }
+]

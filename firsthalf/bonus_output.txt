@@ -1,0 +1,51 @@
+﻿resume_01.pdf: 2 skills | quote verbatim 2/2 | quote names the skill 0/2 | both 0/2 | out 81 tokens, 78.64s
+    x 'Python': quote does not name skill: 'Built and maintain 7 FastAPI microservices that handle 2 million requests a day.'
+    x 'SQL': quote does not name skill: 'Wrote background jobs with Celery and raised unit-test coverage with pytest from 35% to 80'
+resume_02.pdf: 10 skills | quote verbatim 9/10 | quote names the skill 5/10 | both 4/10 | out 250 tokens, 75.31s
+    x 'Power BI': quote does not name skill: 'Prepared monthly KPI reports in Excel with pivot tables.'
+    x 'Python': quote does not name skill: 'Designed and analysed 6 A/B tests on store promotions.'
+    x 'BigQuery': quote does not name skill: 'Prepared monthly KPI reports in Excel with pivot tables.'
+    x 'statistics': quote does not name skill: 'Designed and analysed 6 A/B tests on store promotions.'
+    x 'A/B testing': quote does not name skill: 'Prepared monthly KPI reports in Excel with pivot tables.'
+    x 'Tableau': not verbatim: 'Basic Tableau skills'
+resume_03.txt: 9 skills | quote verbatim 9/9 | quote names the skill 0/9 | both 0/9 | out 287 tokens, 78.79s
+    x 'Python': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'pandas': quote does not name skill: 'Wrote SQL queries to pull appointment data.'
+    x 'NumPy': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'scikit-learn': quote does not name skill: 'Wrote SQL queries to pull appointment data.'
+    x 'SQL': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'Matplotlib': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'Streamlit': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'Git': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+    x 'statistics': quote does not name skill: 'Built a patient no-show prediction model with scikit-learn (0.81 AUC).'
+resume_04.pdf: 10 skills | quote verbatim 10/10 | quote names the skill 6/10 | both 6/10 | out 254 tokens, 72.55s
+    x 'Spring Boot': quote does not name skill: 'Led teams of up to 8 engineers.'
+    x 'Kafka': quote does not name skill: 'Wrote Python scripts to automate deployment checks.'
+    x 'Docker': quote does not name skill: 'Led a team of 8 engineers; hired 4 of them.'
+    x 'Terraform': quote does not name skill: 'Hired 4 of them.'
+resume_05.txt: 9 skills | quote verbatim 9/9 | quote names the skill 0/9 | both 0/9 | out 305 tokens, 90.9s
+    x 'SQL': quote does not name skill: 'MBA (Marketing) - Symbiosis Institute, Pune, 2016'
+    x 'Tableau': quote does not name skill: 'BSc Statistics - University of Madras, 2014'
+    x 'Excel': quote does not name skill: 'Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)'
+    x 'Google Analytics': quote does not name skill: 'Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)'
+    x 'Python': quote does not name skill: 'Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)'
+    x 'pandas': quote does not name skill: 'Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)'
+    x 'statsmodels': quote does not name skill: 'Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)'
+    x 'forecasting': quote does not name skill: 'Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)'
+    x 'stakeholder communication': quote does not name skill: 'Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)'
+resume_06.pdf: 7 skills | quote verbatim 7/7 | quote names the skill 0/7 | both 0/7 | out 182 tokens, 50.28s
+    x 'Python': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'SQL': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'Pandas': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'Airflow': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'Spark': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'AWS Glue': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+    x 'Redshift': quote does not name skill: 'data engineer || Pune || vikram.s@example.com'
+resume_07.txt: 0 skills | quote verbatim 0/0 | quote names the skill 0/0 | both 0/0 | out 900 tokens, 204.94s | invalid JSON: Unterminated string starting at
+resume_08.pdf: 4 skills | quote verbatim 4/4 | quote names the skill 0/4 | both 0/4 | out 104 tokens, 37.55s
+    x 'Adobe Photoshop': quote does not name skill: 'Lead brand identity projects for 20+ clients, from logo to style guide.'
+    x 'Adobe Illustrator': quote does not name skill: 'Created social media graphics and posters in Adobe Photoshop.'
+    x 'Adobe InDesign': quote does not name skill: 'Built simple landing pages in HTML and CSS.'
+    x 'Typography': quote does not name skill: 'Branding'
+
+All 8: 51 skills; quote copied verbatim 50; quote names the skill 11; fully supported 10 (20%)

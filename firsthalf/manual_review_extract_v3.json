@@ -1,0 +1,24 @@
+{
+  "_rule": "Strengths and gaps, read by hand. Per field: 1 error if the field is the wrong kind of content (bare skill names, placeholders such as 'None', skills listed as gaps, more than 3 items) or missing, plus 1 per invented fact.",
+  "resume_01.pdf": {
+    "strengths_gaps_errors": 2,
+    "notes": [
+      "strengths: 5 true results, but the limit is 3 -> 1",
+      "gaps: 'No degree listed' is false, she has a B.Tech (Anna University, 2020) -> 1 invented fact"
+    ]
+  },
+  "resume_05.txt": {
+    "strengths_gaps_errors": 0,
+    "notes": [
+      "strengths: two true results from the BrightAds job -> 0",
+      "gaps: career break and its reason, both in the resume -> 0"
+    ]
+  },
+  "resume_06.pdf": {
+    "strengths_gaps_errors": 1,
+    "notes": [
+      "strengths: 2 true results plus 'Kafka', 'Docker', 'Linux Shell Scripting' (bare skills), 5 items -> 1",
+      "gaps: [] is acceptable -> 0"
+    ]
+  }
+}
