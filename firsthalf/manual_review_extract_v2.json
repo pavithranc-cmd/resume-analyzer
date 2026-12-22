@@ -1,0 +1,23 @@
+{
+  "_rule": "Strengths and gaps, read by hand. Per field: 1 error if the field is the wrong kind of content (bare skill names, placeholders such as 'None', skills listed as gaps, more than 3 items) or missing, plus 1 per invented fact.",
+  "resume_01.pdf": {
+    "strengths_gaps_errors": 2,
+    "notes": [
+      "output looped on 'AWS Certified Developer - Associate' until the 700-token limit; strengths and gaps never written -> 2"
+    ]
+  },
+  "resume_05.txt": {
+    "strengths_gaps_errors": 0,
+    "notes": [
+      "strengths: two real results from the BrightAds job (true, but the best one, 18% lower forecast error, is missed) -> 0",
+      "gaps: 'Career break' and 'Full-time caregiver for a family member' are both in the resume -> 0 (but see the fairness note: the reason for the break now travels with the data)"
+    ]
+  },
+  "resume_06.pdf": {
+    "strengths_gaps_errors": 1,
+    "notes": [
+      "strengths: '6 hrs to 1.5 hrs' and data quality checks, both true -> 0",
+      "gaps: ['None'] placeholder, although the prompt now forbids it -> 1"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+﻿resume_01.pdf: 1 schema error(s) | in 909 out 700 tokens | 261.89s
+    - invalid JSON: Unterminated string starting at
+resume_02.pdf: schema OK | in 814 out 132 tokens | 55.38s
+resume_03.txt: schema OK | in 785 out 127 tokens | 45.5s
+resume_04.pdf: 1 schema error(s) | in 816 out 162 tokens | 56.86s
+    - strengths: ['Designed Java / Spring Boot microservices processing 5 million payments a month', 'Run the services on Kubernetes; introduced Kafka for event streaming', 'Wrote Python scripts to automate deployment checks', 'Led a team of 8 engineers; hired 4 of them'] is too long
+resume_05.txt: schema OK | in 857 out 157 tokens | 61.91s
+resume_06.pdf: 2 schema error(s) | in 775 out 136 tokens | 46.48s
+    - skills: ['Python', 'SQL', 'Pandas', 'Airflow', 'Spark', 'AWS-Redshift', 'Spark', 'AWS-Redshift', 'Kafka', 'Docker', 'Linux Shell Scripting'] has non-unique elements
+    - years_of_experience: 2017 is greater than the maximum of 50
+resume_07.txt: schema OK | in 761 out 122 tokens | 41.86s
+resume_08.pdf: schema OK | in 768 out 110 tokens | 40.56s
+
+extract_v2: 5/8 outputs match the schema; tokens in 6485, out 1646; 610s total

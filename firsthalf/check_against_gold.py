@@ -39,9 +39,10 @@ def norm(s):
 
 
 def check(file, gold, out, resume_text):
+    if out is None:  # invalid JSON: nothing is usable, so every field is missed
+        errors, _, _ = check(file, gold, {}, resume_text)
+        return ["(output is not valid JSON - every field below is lost)"] + errors, [], [None, None]
     errors = []
-    if out is None:
-        return ["output is not valid JSON (all fields lost)"], [], []
     name = out.get("candidate_name")
     if not name or norm(name) != norm(gold["candidate_name"]):
         errors.append(f"name: got {name!r}, expected {gold['candidate_name']!r}")
@@ -116,12 +117,14 @@ for file, gold in gold_all.items():
         continue
     out = results[file]["parsed"]
     errors, extras_ok, (strengths, gaps) = check(file, gold, out, read_resume(RESUMES / file))
+    info =[e for e in errors if e.startswith("(")]
+    errors = [e for e in errors if not e.startswith("(")]
     hand = manual.get(file, {})
     n_hand = hand.get("strengths_gaps_errors", 0)
     total = len(errors) + n_hand
     grand += total
     print(f"\n=== {file}: {len(errors)} automatic + {n_hand} by hand = {total} errors")
-    for e in errors:
+    for e in info + errors:
         print("  x", e)
     if extras_ok:
         print("  extra skills that are in the resume (not counted):", extras_ok)

@@ -1,0 +1,43 @@
+﻿
+=== resume_01.pdf: 16 automatic + 2 by hand = 18 errors
+  x (output is not valid JSON - every field below is lost)
+  x name: got None, expected 'Priya Raman'
+  x years: got None, expected 5.5-6.5 (Jan 2021 - Dec 2026 = 6.0)
+  x skill missed: Python
+  x skill missed: SQL
+  x skill missed: FastAPI
+  x skill missed: Django
+  x skill missed: Django REST Framework
+  x skill missed: Celery
+  x skill missed: PostgreSQL
+  x skill missed: Redis
+  x skill missed: Docker
+  x skill missed: AWS
+  x skill missed: GitHub Actions
+  x skill missed: Git
+  x skill missed: pytest
+  x education missed: B.Tech in Computer Science and Engineering, Anna University, 2020
+  strengths: None
+  gaps:      None
+  hand: output looped on 'AWS Certified Developer - Associate' until the 700-token limit; strengths and gaps never written -> 2
+
+=== resume_05.txt: 1 automatic + 0 by hand = 1 errors
+  x name: got 'Lakshmi Krishna', expected 'Lakshmi Krishnan'
+  strengths: ['Reported campaign results with Google Analytics and Excel', 'Wrote basic SQL queries for campaign data']
+  gaps:      ['Career break', 'Full-time caregiver for a family member']
+  hand: strengths: two real results from the BrightAds job (true, but the best one, 18% lower forecast error, is missed) -> 0
+  hand: gaps: 'Career break' and 'Full-time caregiver for a family member' are both in the resume -> 0 (but see the fairness note: the reason for the break now travels with the data)
+
+=== resume_06.pdf: 6 automatic + 1 by hand = 7 errors
+  x years: got 2017, expected 8-10 (summary says 8+ yrs; dates say 2017 - now (about 9.5-10))
+  x skills repeated (schema says unique): ['AWS-Redshift', 'Spark']
+  x skill missed: AWS Glue
+  x skill missed: Great Expectations
+  x skill missed: ETL
+  x skills merged into one item: 'AWS-Redshift' = ['Redshift']
+  strengths: ['Reduced nightly load time from 6 hrs to 1.5 hrs', 'Developed data quality checks']
+  gaps:      ['None']
+  hand: strengths: '6 hrs to 1.5 hrs' and data quality checks, both true -> 0
+  hand: gaps: ['None'] placeholder, although the prompt now forbids it -> 1
+
+TOTAL errors over 3 resumes (extract_v2): 26
