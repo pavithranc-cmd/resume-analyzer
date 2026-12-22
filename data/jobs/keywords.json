@@ -1,0 +1,37 @@
+{
+  "_note": "Bonus: deterministic keyword score. Each skill lists regexes (case-insensitive, word boundaries added) searched in the cleaned resume text. Required skills weigh 2, nice-to-have 1.",
+  "python_developer": {
+    "min_years": 3,
+    "required": {
+      "Python": ["python", "pyhton"],
+      "Python web framework": ["django", "fastapi", "flask"],
+      "REST APIs": ["rest(ful)?( api)?s?"],
+      "SQL database": ["sql", "postgresql", "postgres", "mysql"],
+      "Git": ["git"]
+    },
+    "nice": {
+      "Docker": ["docker"],
+      "Cloud": ["aws", "azure", "gcp", "google cloud"],
+      "Celery/Redis": ["celery", "redis"],
+      "CI/CD": ["ci/cd", "github actions", "jenkins"],
+      "pytest": ["pytest"]
+    }
+  },
+  "data_analyst": {
+    "min_years": 2,
+    "required": {
+      "SQL": ["sql", "postgresql", "mysql", "bigquery"],
+      "Excel": ["excel"],
+      "BI tool": ["power bi", "tableau", "looker"],
+      "Python/pandas": ["python", "pyhton", "pandas"],
+      "Statistics": ["statistics", "statistical", "statsmodels"]
+    },
+    "nice": {
+      "A/B testing": ["a/b test(s|ing)?"],
+      "Cloud warehouse": ["bigquery", "redshift", "snowflake"],
+      "Google Analytics": ["google analytics"],
+      "Stakeholders": ["stakeholders?"],
+      "Forecasting": ["forecast(s|ing)?"]
+    }
+  }
+}

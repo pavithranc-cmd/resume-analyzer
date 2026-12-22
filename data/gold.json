@@ -1,0 +1,44 @@
+{
+  "_note": "Hand-written answers for the 3 resumes checked by hand. Each skill lists the spellings accepted as the same skill. years_range is the accepted interval (job dates, Present = Dec 2026).",
+  "resume_01.pdf": {
+    "candidate_name": "Priya Raman",
+    "years_range": [5.5, 6.5],
+    "years_note": "Jan 2021 - Dec 2026 = 6.0",
+    "skills": [
+      ["Python"], ["SQL"], ["FastAPI"], ["Django"],
+      ["Django REST Framework", "DRF"], ["Celery"], ["PostgreSQL", "Postgres"],
+      ["Redis"], ["Docker"], ["AWS", "Amazon Web Services"], ["GitHub Actions"],
+      ["Git"], ["pytest"]
+    ],
+    "education": [
+      {"degree": "B.Tech in Computer Science and Engineering", "institution": "Anna University", "year": 2020}
+    ]
+  },
+  "resume_05.txt": {
+    "candidate_name": "Lakshmi Krishnan",
+    "years_range": [6.5, 7.5],
+    "years_note": "Jun 2016 - Aug 2019 (3.25) + Jan 2023 - Dec 2026 (4.0) = 7.25; the 2019-2022 career break is not work",
+    "skills": [
+      ["SQL"], ["Tableau"], ["Excel"], ["Google Analytics"], ["Python"], ["pandas"],
+      ["statsmodels"], ["forecasting"], ["stakeholder communication"]
+    ],
+    "education": [
+      {"degree": "MBA (Marketing)", "institution": "Symbiosis Institute", "year": 2016},
+      {"degree": "BSc Statistics", "institution": "University of Madras", "year": 2014}
+    ]
+  },
+  "resume_06.pdf": {
+    "candidate_name": "Vikram Sethi",
+    "years_range": [8, 10],
+    "years_note": "summary says 8+ yrs; dates say 2017 - now (about 9.5-10)",
+    "skills": [
+      ["Python", "Pyhton"], ["SQL"], ["pandas"], ["Airflow"], ["Spark", "Apache Spark"],
+      ["AWS Glue", "AWS-glue", "Glue"], ["Redshift", "Amazon Redshift"], ["Kafka"],
+      ["Docker"], ["Linux shell scripting", "shell scripting", "Linux"],
+      ["Great Expectations"], ["ETL"]
+    ],
+    "education": [
+      {"degree": "B.E (mech)", "institution": "VTU", "year": 2016}
+    ]
+  }
+}

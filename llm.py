@@ -19,10 +19,22 @@ from json_prefix import json_prefix_state
 
 MODEL_ID = "Qwen/Qwen2.5-0.5B-Instruct"
 
+# Precision. On this 4 GB laptop float32 (2 GB) did not fit in free RAM, the
+# weights were swapped to disk and a token took about 1.6 s. Measured with a
+# 640-token prompt: float32 13.5 s prompt + 422 ms/token (1.9 GB),
+# bfloat16 70 s + 300 ms/token (1.0 GB, slow bf16 maths on this CPU),
+# int8 dynamic quantisation 14.6 s + 236 ms/token (0.7 GB) -> default.
+# Set LLM_DTYPE=float32 or bfloat16 to use the others.
+DTYPE = os.environ.get("LLM_DTYPE", "int8")
+
 torch.set_num_threads(os.cpu_count() or 4)
 tok = AutoTokenizer.from_pretrained(MODEL_ID)
-model = AutoModelForCausalLM.from_pretrained(MODEL_ID, dtype=torch.float32)
+model = AutoModelForCausalLM.from_pretrained(
+    MODEL_ID, dtype=torch.bfloat16 if DTYPE == "bfloat16" else torch.float32)
 model.eval()
+if DTYPE == "int8":  # weights of every Linear layer stored as int8
+    model = torch.ao.quantization.quantize_dynamic(model, {torch.nn.Linear},
+                                                    dtype=torch.qint8)
 SPECIAL_IDS = set(tok.all_special_ids)
 _piece_cache = {}
 

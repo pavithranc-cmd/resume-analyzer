@@ -1,0 +1,52 @@
+[
+  {
+    "file": "resume_01.pdf",
+    "answer": "{\n  \"candidate_name\": \"Priya Raman\",\n  \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"Celery\", \"PostgreSQL\", \"Redis\", \"GitHub Actions\", \"pytest\"],\n  \"years_of_experience\": 6,\n  \"education\": [\n    {\n      \"degree\": \"B.Tech in Computer Science and Engineering\",\n      \"institution\": \"Anna University\",\n      \"year\": 2020\n    }\n  ],\n  \"strengths\": [\"Backend developer\", \"Data heavy services\", \"FastAPI microservices\", \"Docker\", \"GitHub Actions\", \"Python\", \"Redis\", \"Celery\", \"pytest\"],\n  \"gaps\": [\"None\"]\n}",
+    "complete": true,
+    "tokens_in": 643,
+    "tokens_out": 159,
+    "seconds": 252.04,
+    "parsed": {
+      "candidate_name": "Priya Raman",
+      "skills": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "Redis",
+        "Celery",
+        "PostgreSQL",
+        "Redis",
+        "GitHub Actions",
+        "pytest"
+      ],
+      "years_of_experience": 6,
+      "education": [
+        {
+          "degree": "B.Tech in Computer Science and Engineering",
+          "institution": "Anna University",
+          "year": 2020
+        }
+      ],
+      "strengths": [
+        "Backend developer",
+        "Data heavy services",
+        "FastAPI microservices",
+        "Docker",
+        "GitHub Actions",
+        "Python",
+        "Redis",
+        "Celery",
+        "pytest"
+      ],
+      "gaps": [
+        "None"
+      ]
+    },
+    "schema_errors": [
+      "skills: ['Python', 'SQL', 'FastAPI', 'Django', 'Django REST Framework', 'Redis', 'Celery', 'PostgreSQL', 'Redis', 'GitHub Actions', 'pytest'] has non-unique elements",
+      "strengths: ['Backend developer', 'Data heavy services', 'FastAPI microservices', 'Docker', 'GitHub Actions', 'Python', 'Redis', 'Celery', 'pytest'] is too long"
+    ]
+  }
+]
