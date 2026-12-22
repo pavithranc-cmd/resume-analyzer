@@ -14,7 +14,7 @@ The first float32 run took **1.6 s per token**: this 4 GB laptop had 133 MB of f
 | int8 (dynamic quantisation) | 14.6 s | 236 ms | 0.7 GB | **broken**: looped `"Backend", "Developer", …` 300 times, invented "Machine Learning" (also with the output layer left in float32) |
 | **bfloat16** (the checkpoint's own precision) | 53 s | 145–300 ms | 1.0 GB | same output as float32 on the resume I compared |
 
-Two speed-ups that do not change the result (`llm.py`): the prompt pass only computes the output layer for the last position, and the KV cache of the system prompt is computed once and reused for every resume (prompt caching, like hosted APIs do).
+Two speed-ups that compute the same thing, up to bfloat16 rounding (`llm.py`): the prompt pass only computes the output layer for the last position, and the KV cache of the system prompt is computed once and reused for every resume (prompt caching, like hosted APIs do).
 
 | File | What it does |
 |---|---|

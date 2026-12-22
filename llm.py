@@ -15,7 +15,7 @@ Speed on this 4 GB / 2-core laptop (measured with a 640-token prompt):
             output layer kept in float32
   bfloat16  53 s + 145-300 ms/token, 1.0 GB, the checkpoint's own precision
             -> used (set LLM_DTYPE=float32 to switch)
-Two speed-ups that do not change the result:
+Two speed-ups that compute the same thing (up to bfloat16 rounding):
   - the prompt pass only computes the output layer for the last position
   - prompt caching: the KV cache of a shared prefix (the system prompt, and
     for matching the system prompt + job description) is computed once and
