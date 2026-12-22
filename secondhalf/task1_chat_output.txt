@@ -1,0 +1,82 @@
+﻿13:43:08 ===== prompt extract_v3 =====
+13:43:08 --- resume_01.pdf
+13:45:26 [extract] resume_01.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 951 out 
+188 | 136.92s
+13:47:02 [extract] resume_01.pdf Attempt 2: validation error (strengths must have at most 3 items) | tokens in 1213 
+out 188 | 95.39s
+13:48:59 [extract] resume_01.pdf Attempt 3: validation error (strengths must have at most 3 items) | tokens in 1475 
+out 188 | 117.14s
+13:48:59 [extract] resume_01.pdf FAILED after 3 attempts
+13:48:59 --- resume_02.pdf
+13:49:42 [extract] resume_02.pdf Attempt 1: success | tokens in 856 out 126 | 43.15s
+13:49:42 --- resume_03.txt
+13:50:25 [extract] resume_03.txt Attempt 1: success | tokens in 827 out 134 | 43.31s
+13:50:25 --- resume_04.pdf
+13:51:17 [extract] resume_04.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 858 out 
+161 | 51.58s
+13:52:26 [extract] resume_04.pdf Attempt 2: validation error (strengths must have at most 3 items) | tokens in 1093 
+out 146 | 69.03s
+13:53:55 [extract] resume_04.pdf Attempt 3: validation error (strengths must have at most 3 items) | tokens in 1313 
+out 156 | 88.63s
+13:53:55 [extract] resume_04.pdf FAILED after 3 attempts
+13:53:55 --- resume_05.txt
+13:54:50 [extract] resume_05.txt Attempt 1: success | tokens in 899 out 155 | 54.86s
+13:54:50 --- resume_06.pdf (messy resume)
+13:55:39 [extract] resume_06.pdf Attempt 1: validation error (years_of_experience must be <= 50 (got 2017); strengths 
+must have at most 3 items) | tokens in 817 out 149 | 49.65s
+13:56:48 [extract] resume_06.pdf Attempt 2: validation error (years_of_experience must be <= 50 (got 2017); strengths 
+must have at most 3 items) | tokens in 1058 out 149 | 69.12s
+13:58:14 [extract] resume_06.pdf Attempt 3: validation error (years_of_experience must be <= 50 (got 2017); strengths 
+must have at most 3 items) | tokens in 1299 out 149 | 85.38s
+13:58:14 [extract] resume_06.pdf FAILED after 3 attempts
+13:58:14 --- resume_07.txt
+13:58:52 [extract] resume_07.txt Attempt 1: success | tokens in 803 out 119 | 38.44s
+13:58:52 --- resume_08.pdf
+13:59:28 [extract] resume_08.pdf Attempt 1: success | tokens in 810 out 103 | 35.39s
+13:59:28 --- empty.txt (empty resume)
+13:59:28 [extract] empty.txt rejected before the LLM: file is empty (no text) | 0 tokens
+13:59:28 --- empty.txt forced through the LLM (input check skipped)
+13:59:37 [extract] empty.txt (forced) Attempt 1: validation error (skills list must not be empty) | tokens in 637 out 
+36 | 8.86s
+14:00:05 [extract] empty.txt (forced) Attempt 2: success | tokens in 745 out 88 | 27.91s
+Summary
+file                   result    attempts  tokens
+resume_01.pdf          FAILURE          3    4203
+resume_02.pdf          success          1     982
+resume_03.txt          success          1     961
+resume_04.pdf          FAILURE          3    3727
+resume_05.txt          success          1    1054
+resume_06.pdf          FAILURE          3    3621
+resume_07.txt          success          1     922
+resume_08.pdf          success          1     913
+empty.txt              FAILURE          0       0
+empty.txt (forced)     success          2    1506
+Failure objects:
+{
+  "ok": false,
+  "source": "resume_01.pdf",
+  "stage": "validation",
+  "reason": "output failed validation 3 times: strengths must have at most 3 items",
+  "last_output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Redis\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"years_of_experience\": 6.5, \"education\": [{\"degree\": \"B.Tech in Computer Science and Engineering\", \"institution\": \"Anna University\", \"year\": 2020}], \"strengths\": [\"Built and maintain 7 FastAPI microservices that handle 2 million requests a day\", \"Added Redis caching to the pricing API\", \"Moved deployments to Docker on AWS ECS with GitHub Actions pipelines\", \"Mentored two junior engineers\", \"Run the weekly code review\"], \"gaps\": [\"No degree listed\"]}"
+}
+{
+  "ok": false,
+  "source": "resume_04.pdf",
+  "stage": "validation",
+  "reason": "output failed validation 3 times: strengths must have at most 3 items",
+  "last_output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designing payment systems in Java\", \"Led teams of up to 8 engineers\", \"Built Java EE services on Oracle Database\", \"Set up Jenkins build pipelines for 15 services\", \"Wrote Python scripts to automate deployment checks\"], \"gaps\": []}"
+}
+{
+  "ok": false,
+  "source": "resume_06.pdf",
+  "stage": "validation",
+  "reason": "output failed validation 3 times: years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items",
+  "last_output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Reduced nightly load time from 6 hrs to 1.5 hrs\", \"developed data quality checks\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"gaps\": []}"
+}
+{
+  "ok": false,
+  "source": "empty.txt",
+  "stage": "input",
+  "reason": "file is empty (no text)",
+  "last_output": null
+}

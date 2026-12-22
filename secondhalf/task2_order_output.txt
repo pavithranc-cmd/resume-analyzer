@@ -1,0 +1,39 @@
+﻿15:42:10 [match-order] resume_01.pdf x python_developer skills reversed Attempt 1: success | tokens in 619 out 158 | 125.52s
+15:42:53 [match-order] resume_02.pdf x python_developer skills reversed Attempt 1: success | tokens in 577 out 134 | 42.57s
+15:43:39 [match-order] resume_03.txt x python_developer skills reversed Attempt 1: success | tokens in 578 out 155 | 45.06s
+15:44:17 [match-order] resume_04.pdf x python_developer skills reversed Attempt 1: success | tokens in 599 out 119 | 37.35s
+15:44:58 [match-order] resume_05.txt x python_developer skills reversed Attempt 1: success | tokens in 597 out 148 | 40.85s
+15:45:37 [match-order] resume_07.txt x python_developer skills reversed Attempt 1: success | tokens in 571 out 142 | 38.83s
+15:46:16 [match-order] resume_08.pdf x python_developer skills reversed Attempt 1: success | tokens in 557 out 159 | 38.82s
+15:48:25 [match-order] resume_01.pdf x data_analyst skills reversed Attempt 1: validation error (output stopped at the 400-token limit (it repeated itself); output is not valid JSON (EOF while parsing a value at line 1 column 1545)) | tokens in 612 out 400 | 129.11s
+15:49:38 [match-order] resume_01.pdf x data_analyst skills reversed Attempt 2: validation error (matched_skills.20: Input should be a valid string (got None); missing_skills.5: Input should be a valid string (got None)) | tokens in 698 out 247 | 72.46s
+15:50:32 [match-order] resume_01.pdf x data_analyst skills reversed Attempt 3 [repair of matched_skills, missing_skills]: validation error (missing_skills.5: Input should be a valid string (got None)) | tokens in 459 out 102 | 54.06s
+15:50:32 [match-order] resume_01.pdf x data_analyst skills reversed FAILED after 3 attempts
+15:51:14 [match-order] resume_02.pdf x data_analyst skills reversed Attempt 1: success | tokens in 570 out 160 | 42.82s
+15:51:51 [match-order] resume_03.txt x data_analyst skills reversed Attempt 1: success | tokens in 571 out 132 | 36.06s
+15:52:27 [match-order] resume_04.pdf x data_analyst skills reversed Attempt 1: success | tokens in 592 out 130 | 36.2s
+15:53:06 [match-order] resume_05.txt x data_analyst skills reversed Attempt 1: success | tokens in 590 out 143 | 39.5s
+15:54:35 [match-order] resume_07.txt x data_analyst skills reversed Attempt 1: validation error (output stopped at the 400-token limit (it repeated itself); output is not valid JSON (EOF while parsing a string at line 1 column 1642)) | tokens in 564 out 400 | 88.56s
+15:55:18 [match-order] resume_07.txt x data_analyst skills reversed Attempt 2: success | tokens in 650 out 142 | 43.0s
+15:55:52 [match-order] resume_08.pdf x data_analyst skills reversed Attempt 1: success | tokens in 550 out 127 | 33.69s
+15:56:47 [match-order] resume_06.pdf x data_analyst skills reversed Attempt 1: success | tokens in 556 out 215 | 55.12s
+
+| Job | Candidate | Score | Score, skills reversed | Change |
+|---|---|---|---|---|
+| python_developer | Priya Raman | 85 | 95 | +10 |
+| python_developer | ARJUN NAIR | 75 | 75 | +0 |
+| python_developer | Sarah Okafor | 85 | 85 | +0 |
+| python_developer | Daniel Kim | 75 | 85 | +10 |
+| python_developer | Lakshmi Krishna | 85 | 85 | +0 |
+| python_developer | C-4471 | 85 | 85 | +0 |
+| python_developer | Tomás Ferreira | 75 | 75 | +0 |
+| data_analyst | Priya Raman | 85 | None |  |
+| data_analyst | ARJUN NAIR | 85 | 75 | -10 |
+| data_analyst | Sarah Okafor | 95 | 95 | +0 |
+| data_analyst | Daniel Kim | 85 | 75 | -10 |
+| data_analyst | Lakshmi Krishna | 75 | 85 | +10 |
+| data_analyst | C-4471 | 95 | 75 | -20 |
+| data_analyst | Tomás Ferreira | 85 | 75 | -10 |
+| data_analyst | VIKRAM SETHI (human-corrected) | 85 | 85 | +0 |
+
+Score changed for 7/15 pairs; largest change 20 points.

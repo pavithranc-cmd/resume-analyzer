@@ -67,7 +67,8 @@ def _prefill(input_ids, cache_prefix_messages):
             if key not in _prefix_cache:
                 with torch.no_grad():
                     out = model(input_ids=prefix, use_cache=True, logits_to_keep=1)
-                _prefix_cache.clear()          # keep only the latest prefix
+                if len(_prefix_cache) >= 4:    # keep the 4 latest prefixes
+                    _prefix_cache.pop(next(iter(_prefix_cache)))
                 _prefix_cache[key] = out.past_key_values
             past, start = copy.deepcopy(_prefix_cache[key]), n
     with torch.no_grad():
@@ -76,13 +77,25 @@ def _prefill(input_ids, cache_prefix_messages):
     return out.logits[0, -1], out.past_key_values, start
 
 
-def ask_json_mode(messages, max_new_tokens=600, candidates=3000, cache_prefix=1):
+def _repeats(out_ids, tid, n):
+    """True if appending tid would repeat an n-token sequence already in out_ids
+    (the same idea as no_repeat_ngram_size in Hugging Face generate)."""
+    if n <= 0 or len(out_ids) < n - 1:
+        return False
+    tail = out_ids[len(out_ids) - (n - 1):] + [tid]
+    return any(out_ids[i:i + n] == tail for i in range(len(out_ids) - n + 1))
+
+
+def ask_json_mode(messages, max_new_tokens=600, candidates=3000, cache_prefix=1,
+                  no_repeat_ngram=0):
     """Greedy (temperature 0) generation restricted to valid JSON.
-    cache_prefix: how many leading messages form the reusable prefix."""
+    cache_prefix: how many leading messages form the reusable prefix.
+    no_repeat_ngram: if > 0, never repeat a token sequence of that length
+    (stops the 'AWS Certified Developer', 'AWS Certified Developer', ... loops)."""
     input_ids = _ids(messages, generation_prompt=True)
     start = time.perf_counter()
     logits, past, n_cached = _prefill(input_ids, messages[:cache_prefix])
-    text, n_out, finished = "", 0, False
+    text, n_out, finished, out_ids, blocked = "", 0, False, [], 0
     with torch.no_grad():
         for _ in range(max_new_tokens):
             order = torch.argsort(logits, descending=True)[:candidates].tolist()
@@ -93,12 +106,17 @@ def ask_json_mode(messages, max_new_tokens=600, candidates=3000, cache_prefix=1)
                 piece = _piece(tid)
                 if not piece or "\ufffd" in piece:
                     continue
-                if json_prefix_state(text + piece) != "invalid":
-                    chosen = tid
-                    break
+                if json_prefix_state(text + piece) == "invalid":
+                    continue
+                if _repeats(out_ids, tid, no_repeat_ngram):
+                    blocked += 1
+                    continue
+                chosen = tid
+                break
             if chosen is None:
                 break
             text += _piece(chosen)
+            out_ids.append(chosen)
             n_out += 1
             if json_prefix_state(text) == "complete":
                 finished = True
@@ -112,5 +130,6 @@ def ask_json_mode(messages, max_new_tokens=600, candidates=3000, cache_prefix=1)
         "tokens_in": int(input_ids.shape[1]),
         "tokens_cached": int(n_cached),
         "tokens_out": n_out,
+        "repeats_blocked": blocked,
         "seconds": round(time.perf_counter() - start, 2),
     }

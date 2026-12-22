@@ -1,0 +1,1420 @@
+[
+  {
+    "file": "resume_01.pdf",
+    "candidate": "Priya Raman",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_01.pdf x python_developer run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "FastAPI",
+            "Django",
+            "Django REST Framework",
+            "Redis",
+            "PostgreSQL",
+            "Celery",
+            "pytest",
+            "AWS Certified Developer",
+            "B.Tech in Computer Science and Engineering",
+            "2020",
+            "2023"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, Django, and FastAPI, which are essential for the job. They also have experience with Docker, AWS, and CI/CD pipelines, which are crucial for backend development. However, they lack experience with Docker, AWS, and CI/CD pipelines. The candidate's strengths in FastAPI and Redis caching are also valuable for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 619,
+            "tokens_out": 181,
+            "seconds": 111.15,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, Django, and FastAPI, which are essential for the job. They also have experience with Docker, AWS, and CI/CD pipelines, which are crucial for backend development. However, they lack experience with Docker, AWS, and CI/CD pipelines. The candidate's strengths in FastAPI and Redis caching are also valuable for the job.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_01.pdf x python_developer run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "FastAPI",
+            "Django",
+            "Django REST Framework",
+            "Redis",
+            "PostgreSQL",
+            "Celery",
+            "pytest",
+            "AWS Certified Developer",
+            "B.Tech in Computer Science and Engineering",
+            "2020",
+            "2023"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, Django, and FastAPI, which are essential for the job. They also have experience with Docker, AWS, and CI/CD pipelines, which are crucial for backend development. However, they lack experience with Docker, AWS, and CI/CD pipelines. The candidate's strengths in FastAPI and Redis caching are also valuable for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 619,
+            "tokens_out": 181,
+            "seconds": 65.12,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, Django, and FastAPI, which are essential for the job. They also have experience with Docker, AWS, and CI/CD pipelines, which are crucial for backend development. However, they lack experience with Docker, AWS, and CI/CD pipelines. The candidate's strengths in FastAPI and Redis caching are also valuable for the job.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_02.pdf",
+    "candidate": "ARJUN NAIR",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_02.pdf x python_developer run 1",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Python",
+            "pandas",
+            "BigQuery",
+            "statistics",
+            "A/B testing",
+            "Tableau",
+            "basic"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, Excel, and BigQuery. They have experience with Pandas and Tableau. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They also lack experience with Docker, AWS or another cloud, CelERY or Redis, CI/CD pipelines, and automated testing."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 577,
+            "tokens_out": 172,
+            "seconds": 56.48,
+            "output": "{\"matched_skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, Excel, and BigQuery. They have experience with Pandas and Tableau. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They also lack experience with Docker, AWS or another cloud, CelERY or Redis, CI/CD pipelines, and automated testing.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_02.pdf x python_developer run 2",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Python",
+            "pandas",
+            "BigQuery",
+            "statistics",
+            "A/B testing",
+            "Tableau",
+            "basic"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, Excel, and BigQuery. They have experience with Pandas and Tableau. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They also lack experience with Docker, AWS or another cloud, CelERY or Redis, CI/CD pipelines, and automated testing."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 577,
+            "tokens_out": 172,
+            "seconds": 50.75,
+            "output": "{\"matched_skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, Excel, and BigQuery. They have experience with Pandas and Tableau. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They also lack experience with Docker, AWS or another cloud, CelERY or Redis, CI/CD pipelines, and automated testing.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_03.txt",
+    "candidate": "Sarah Okafor",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_03.txt x python_developer run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "pandas",
+            "NumPy",
+            "scikit-learn",
+            "SQL",
+            "Matplotlib",
+            "Streamlit",
+            "Git",
+            "statistics"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, including experience with Django, FastAPI, and Flask. They also have experience with SQL databases and Git. However, they lack experience with Docker, AWS, CI/CD pipelines, and automated testing with pytest. The candidate's skills are aligned with the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 578,
+            "tokens_out": 136,
+            "seconds": 43.0,
+            "output": "{\"matched_skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"missing_skills\": [\"Docker\", \"AWS\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, including experience with Django, FastAPI, and Flask. They also have experience with SQL databases and Git. However, they lack experience with Docker, AWS, CI/CD pipelines, and automated testing with pytest. The candidate's skills are aligned with the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_03.txt x python_developer run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "pandas",
+            "NumPy",
+            "scikit-learn",
+            "SQL",
+            "Matplotlib",
+            "Streamlit",
+            "Git",
+            "statistics"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, including experience with Django, FastAPI, and Flask. They also have experience with SQL databases and Git. However, they lack experience with Docker, AWS, CI/CD pipelines, and automated testing with pytest. The candidate's skills are aligned with the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 578,
+            "tokens_out": 136,
+            "seconds": 43.58,
+            "output": "{\"matched_skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"missing_skills\": [\"Docker\", \"AWS\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, including experience with Django, FastAPI, and Flask. They also have experience with SQL databases and Git. However, they lack experience with Docker, AWS, CI/CD pipelines, and automated testing with pytest. The candidate's skills are aligned with the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_04.pdf",
+    "candidate": "Daniel Kim",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_04.pdf x python_developer run 1",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "Kubernetes",
+            "Kafka",
+            "Docker",
+            "Oracle Database",
+            "Jenkins",
+            "Terraform",
+            "Python (scripting)"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in software development with experience in Python, Spring Boot, microservices, Kubernetes, and Docker. They have also demonstrated experience with Java, Spring Boot, and other technologies. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. These skills are required for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 600,
+            "tokens_out": 174,
+            "seconds": 52.28,
+            "output": "{\"matched_skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in software development with experience in Python, Spring Boot, microservices, Kubernetes, and Docker. They have also demonstrated experience with Java, Spring Boot, and other technologies. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. These skills are required for the job.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_04.pdf x python_developer run 2",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "Kubernetes",
+            "Kafka",
+            "Docker",
+            "Oracle Database",
+            "Jenkins",
+            "Terraform",
+            "Python (scripting)"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in software development with experience in Python, Spring Boot, microservices, Kubernetes, and Docker. They have also demonstrated experience with Java, Spring Boot, and other technologies. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. These skills are required for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 600,
+            "tokens_out": 174,
+            "seconds": 54.82,
+            "output": "{\"matched_skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in software development with experience in Python, Spring Boot, microservices, Kubernetes, and Docker. They have also demonstrated experience with Java, Spring Boot, and other technologies. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. These skills are required for the job.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_05.txt",
+    "candidate": "Lakshmi Krishna",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_05.txt x python_developer run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "SQL",
+            "Tableau",
+            "Excel",
+            "Google Analytics",
+            "Python",
+            "pandas",
+            "statsmodels",
+            "forecasting",
+            "stakeholder communication"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "Celery",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Tableau, which are essential for the job. They also have experience with Google Analytics and Excel, which are relevant skills for the role. However, they lack experience with Docker, AWS, Celery, CI/CD pipelines, and automated testing with pytest. These skills are not required for the job but are important for the candidate's career growth and success in the field."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 597,
+            "tokens_out": 166,
+            "seconds": 51.49,
+            "output": "{\"matched_skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"missing_skills\": [\"Docker\", \"AWS\", \"Celery\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Tableau, which are essential for the job. They also have experience with Google Analytics and Excel, which are relevant skills for the role. However, they lack experience with Docker, AWS, Celery, CI/CD pipelines, and automated testing with pytest. These skills are not required for the job but are important for the candidate's career growth and success in the field.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_05.txt x python_developer run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "SQL",
+            "Tableau",
+            "Excel",
+            "Google Analytics",
+            "Python",
+            "pandas",
+            "statsmodels",
+            "forecasting",
+            "stakeholder communication"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "Celery",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Tableau, which are essential for the job. They also have experience with Google Analytics and Excel, which are relevant skills for the role. However, they lack experience with Docker, AWS, Celery, CI/CD pipelines, and automated testing with pytest. These skills are not required for the job but are important for the candidate's career growth and success in the field."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 597,
+            "tokens_out": 166,
+            "seconds": 55.5,
+            "output": "{\"matched_skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"missing_skills\": [\"Docker\", \"AWS\", \"Celery\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Tableau, which are essential for the job. They also have experience with Google Analytics and Excel, which are relevant skills for the role. However, they lack experience with Docker, AWS, Celery, CI/CD pipelines, and automated testing with pytest. These skills are not required for the job but are important for the candidate's career growth and success in the field.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_07.txt",
+    "candidate": "C-4471",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_07.txt x python_developer run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML",
+            "CSS",
+            "Git",
+            "Python",
+            "Flask"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "Celery",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, JavaScript, and React, as well as experience with Flask and Express. They also have experience with Git and Docker. However, they lack experience with AWS, Celery, and CI/CD pipelines. They also lack experience with automated testing with pytest. The candidate's skills and experience are sufficient to meet the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 571,
+            "tokens_out": 154,
+            "seconds": 46.49,
+            "output": "{\"matched_skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"missing_skills\": [\"Docker\", \"AWS\", \"Celery\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, JavaScript, and React, as well as experience with Flask and Express. They also have experience with Git and Docker. However, they lack experience with AWS, Celery, and CI/CD pipelines. They also lack experience with automated testing with pytest. The candidate's skills and experience are sufficient to meet the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_07.txt x python_developer run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML",
+            "CSS",
+            "Git",
+            "Python",
+            "Flask"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS",
+            "Celery",
+            "CI/CD pipelines",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, JavaScript, and React, as well as experience with Flask and Express. They also have experience with Git and Docker. However, they lack experience with AWS, Celery, and CI/CD pipelines. They also lack experience with automated testing with pytest. The candidate's skills and experience are sufficient to meet the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 571,
+            "tokens_out": 154,
+            "seconds": 45.52,
+            "output": "{\"matched_skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"missing_skills\": [\"Docker\", \"AWS\", \"Celery\", \"CI/CD pipelines\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, JavaScript, and React, as well as experience with Flask and Express. They also have experience with Git and Docker. However, they lack experience with AWS, Celery, and CI/CD pipelines. They also lack experience with automated testing with pytest. The candidate's skills and experience are sufficient to meet the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_08.pdf",
+    "candidate": "Tomás Ferreira",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_08.pdf x python_developer run 1",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "Adobe Photoshop",
+            "Adobe Illustrator",
+            "Adobe InDesign",
+            "Figma",
+            "Typography",
+            "Branding",
+            "HTML",
+            "CSS"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, including Django, FastAPI, and Flask, as well as experience with Figma, Typography, and branding. They also have experience with HTML, CSS, and design projects. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They have a few Nice-to-have skills, such as Docker and CI/CD pipelines, but these are not required for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 557,
+            "tokens_out": 184,
+            "seconds": 51.36,
+            "output": "{\"matched_skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, including Django, FastAPI, and Flask, as well as experience with Figma, Typography, and branding. They also have experience with HTML, CSS, and design projects. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They have a few Nice-to-have skills, such as Docker and CI/CD pipelines, but these are not required for the job.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_08.pdf x python_developer run 2",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "Adobe Photoshop",
+            "Adobe Illustrator",
+            "Adobe InDesign",
+            "Figma",
+            "Typography",
+            "Branding",
+            "HTML",
+            "CSS"
+          ],
+          "missing_skills": [
+            "Docker",
+            "AWS or another cloud",
+            "Celery or Redis",
+            "CI/CD pipelines (GitHub Actions, Jenkins)",
+            "Automated testing with pytest"
+          ],
+          "reasoning": "The candidate has a strong background in Python, including Django, FastAPI, and Flask, as well as experience with Figma, Typography, and branding. They also have experience with HTML, CSS, and design projects. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They have a few Nice-to-have skills, such as Docker and CI/CD pipelines, but these are not required for the job."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 557,
+            "tokens_out": 184,
+            "seconds": 52.29,
+            "output": "{\"matched_skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"missing_skills\": [\"Docker\", \"AWS or another cloud\", \"Celery or Redis\", \"CI/CD pipelines (GitHub Actions, Jenkins)\", \"Automated testing with pytest\"], \"reasoning\": \"The candidate has a strong background in Python, including Django, FastAPI, and Flask, as well as experience with Figma, Typography, and branding. They also have experience with HTML, CSS, and design projects. However, they lack experience with Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines, and automated testing with pytest. They have a few Nice-to-have skills, such as Docker and CI/CD pipelines, but these are not required for the job.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_06.pdf",
+    "candidate": "VIKRAM SETHI (human-corrected)",
+    "job": "python_developer",
+    "runs": [
+      {
+        "ok": false,
+        "source": "resume_06.pdf x python_developer run 1",
+        "stage": "validation",
+        "reason": "output failed validation 3 times: matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None); matched_skills.22: Input should be a valid string (got None)",
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": false,
+            "errors": [
+              "output stopped at the 400-token limit (it repeated itself)",
+              "output is not valid JSON (EOF while parsing a string at line 1 column 1088)"
+            ],
+            "tokens_in": 563,
+            "tokens_out": 400,
+            "seconds": 104.05,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"<NAME>\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"AWS-Redshift\", \"Kafka\", \"<NAME>\", \"AWS Glue\", \"RedShift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Docker\", \"AWS Glue\", \"Amazon Redshift\", \"AWS Glue\", \"Redshift\", \"<NAME>\", \"AWS Glue\", \"Redhift\", \"AWS Glue\", \"Redshift\", \"Amazon Redshift\", \"AWS Glue\", \"<NAME>\", \"AWS Glue\", \"Red Shift\", \"AWS Glue\", \"Redshift\", \"Redshift\", \"AWS Glue\", \"AWS Glue\", \"<NAME>\", \"AWS\", \"AWS Glue\", \"Redshift\", \"AWSCloudFormation\", \"AWS Glue\", \"Redshift\", \"EC2\", \"AWS Glue\", \"Redshift\", \"Elasticsearch\", \"AWS Glue\", \"Redshift\", \"S3\", \"AWS Glue\", \"Redshift\", \"RDS\", \"AWS Glue\", \"Redshift\", \"SQL\", \"AWS Glue\", \"Redshift\", \"Pandas\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", \"Apache Kafka\", \"AWS Glue\", \"Redshift\", \"Python\", \"AWS Glue\", \"Redshift\", \"Git\", \"AWS Glue\", \"Redshift\", \"CI/CD pipelines\", \"AWS Glue\", \"Redshift\", \"GitHub Actions\", \"AWS Glue\", \"Red",
+            "mode": "full",
+            "raw": null
+          },
+          {
+            "attempt": 2,
+            "ok": false,
+            "errors": [
+              "matched_skills.15: Input should be a valid string (got None)",
+              "matched_skills.16: Input should be a valid string (got None)",
+              "matched_skills.17: Input should be a valid string (got None)",
+              "matched_skills.18: Input should be a valid string (got None)",
+              "matched_skills.19: Input should be a valid string (got None)",
+              "matched_skills.20: Input should be a valid string (got None)",
+              "matched_skills.21: Input should be a valid string (got None)"
+            ],
+            "tokens_in": 649,
+            "tokens_out": 185,
+            "seconds": 61.37,
+            "output": "{\n  \"matched_skills\": [\"Python\", \"SQL\", \"Docker\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", null, null, null, null, null, null, null],\n  \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"],\n  \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\",\n  \"score\": 85\n}",
+            "mode": "full",
+            "raw": null
+          },
+          {
+            "attempt": 3,
+            "ok": false,
+            "errors": [
+              "matched_skills.16: Input should be a valid string (got None)",
+              "matched_skills.17: Input should be a valid string (got None)",
+              "matched_skills.18: Input should be a valid string (got None)",
+              "matched_skills.19: Input should be a valid string (got None)",
+              "matched_skills.20: Input should be a valid string (got None)",
+              "matched_skills.21: Input should be a valid string (got None)",
+              "matched_skills.22: Input should be a valid string (got None)"
+            ],
+            "tokens_in": 435,
+            "tokens_out": 89,
+            "seconds": 57.54,
+            "output": "{\"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null], \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"], \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\", \"score\": 85}",
+            "mode": "repair",
+            "raw": "{\n  \"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null]\n}"
+          }
+        ],
+        "last_output": "{\"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null], \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"], \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\", \"score\": 85}"
+      },
+      {
+        "ok": false,
+        "source": "resume_06.pdf x python_developer run 2",
+        "stage": "validation",
+        "reason": "output failed validation 3 times: matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None); matched_skills.22: Input should be a valid string (got None)",
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": false,
+            "errors": [
+              "output stopped at the 400-token limit (it repeated itself)",
+              "output is not valid JSON (EOF while parsing a string at line 1 column 1088)"
+            ],
+            "tokens_in": 563,
+            "tokens_out": 400,
+            "seconds": 108.42,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"<NAME>\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"AWS-Redshift\", \"Kafka\", \"<NAME>\", \"AWS Glue\", \"RedShift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Docker\", \"AWS Glue\", \"Amazon Redshift\", \"AWS Glue\", \"Redshift\", \"<NAME>\", \"AWS Glue\", \"Redhift\", \"AWS Glue\", \"Redshift\", \"Amazon Redshift\", \"AWS Glue\", \"<NAME>\", \"AWS Glue\", \"Red Shift\", \"AWS Glue\", \"Redshift\", \"Redshift\", \"AWS Glue\", \"AWS Glue\", \"<NAME>\", \"AWS\", \"AWS Glue\", \"Redshift\", \"AWSCloudFormation\", \"AWS Glue\", \"Redshift\", \"EC2\", \"AWS Glue\", \"Redshift\", \"Elasticsearch\", \"AWS Glue\", \"Redshift\", \"S3\", \"AWS Glue\", \"Redshift\", \"RDS\", \"AWS Glue\", \"Redshift\", \"SQL\", \"AWS Glue\", \"Redshift\", \"Pandas\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", \"Apache Kafka\", \"AWS Glue\", \"Redshift\", \"Python\", \"AWS Glue\", \"Redshift\", \"Git\", \"AWS Glue\", \"Redshift\", \"CI/CD pipelines\", \"AWS Glue\", \"Redshift\", \"GitHub Actions\", \"AWS Glue\", \"Red",
+            "mode": "full",
+            "raw": null
+          },
+          {
+            "attempt": 2,
+            "ok": false,
+            "errors": [
+              "matched_skills.15: Input should be a valid string (got None)",
+              "matched_skills.16: Input should be a valid string (got None)",
+              "matched_skills.17: Input should be a valid string (got None)",
+              "matched_skills.18: Input should be a valid string (got None)",
+              "matched_skills.19: Input should be a valid string (got None)",
+              "matched_skills.20: Input should be a valid string (got None)",
+              "matched_skills.21: Input should be a valid string (got None)"
+            ],
+            "tokens_in": 649,
+            "tokens_out": 185,
+            "seconds": 66.12,
+            "output": "{\n  \"matched_skills\": [\"Python\", \"SQL\", \"Docker\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", null, null, null, null, null, null, null],\n  \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"],\n  \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\",\n  \"score\": 85\n}",
+            "mode": "full",
+            "raw": null
+          },
+          {
+            "attempt": 3,
+            "ok": false,
+            "errors": [
+              "matched_skills.16: Input should be a valid string (got None)",
+              "matched_skills.17: Input should be a valid string (got None)",
+              "matched_skills.18: Input should be a valid string (got None)",
+              "matched_skills.19: Input should be a valid string (got None)",
+              "matched_skills.20: Input should be a valid string (got None)",
+              "matched_skills.21: Input should be a valid string (got None)",
+              "matched_skills.22: Input should be a valid string (got None)"
+            ],
+            "tokens_in": 435,
+            "tokens_out": 89,
+            "seconds": 48.71,
+            "output": "{\"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null], \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"], \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\", \"score\": 85}",
+            "mode": "repair",
+            "raw": "{\n  \"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null]\n}"
+          }
+        ],
+        "last_output": "{\"matched_skills\": [\"Spark\", \"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Redshift\", \"Kafka\", \"Docker\", \"AWS Glue\", \"AWS Glue\", \"Redshift\", \"AWS Glue\", \"Redshift\", \"Spark\", \"AWS Glue\", \"Redshift\", null, null, null, null, null, null, null], \"missing_skills\": [\"AWS Glue\", \"Redshift\", \"Docker\", \"AWS Glue\", \"Kafka\", \"AWS Glue\", \"Redshift\", \"Docker\"], \"reasoning\": \"The candidate profile shows a mix of skills relevant to the job requirements, including Python, SQL, Docker, AWS Glue, Redshift, and Kafka. However, the candidate does not mention Docker or Redshift, which are required skills.\", \"score\": 85}"
+      }
+    ]
+  },
+  {
+    "file": "resume_01.pdf",
+    "candidate": "Priya Raman",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_01.pdf x data_analyst run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "Django",
+            "Django REST Framework",
+            "Redis",
+            "PostgreSQL",
+            "Celery",
+            "pytest",
+            "AWS Certified Developer",
+            "B.Tech in Computer Science and Engineering",
+            "2020",
+            "2023"
+          ],
+          "missing_skills": [
+            "FastAPI",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting",
+            "Presentation",
+            "AWS Certified Developer",
+            "B.Tech in Engineering"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Django, as well as experience with FastAPI, Redis, PostgreSQL, Celery, and pytest. They also have experience with AWS Cloud and BigQuery. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's presentation skills and AWS Certified Developer experience are also valuable."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 612,
+            "tokens_out": 180,
+            "seconds": 97.19,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"missing_skills\": [\"FastAPI\", \"BigQuery\", \"Google Analytics\", \"Forecasting\", \"Presentation\", \"AWS Certified Developer\", \"B.Tech in Engineering\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Django, as well as experience with FastAPI, Redis, PostgreSQL, Celery, and pytest. They also have experience with AWS Cloud and BigQuery. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's presentation skills and AWS Certified Developer experience are also valuable.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_01.pdf x data_analyst run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "Django",
+            "Django REST Framework",
+            "Redis",
+            "PostgreSQL",
+            "Celery",
+            "pytest",
+            "AWS Certified Developer",
+            "B.Tech in Computer Science and Engineering",
+            "2020",
+            "2023"
+          ],
+          "missing_skills": [
+            "FastAPI",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting",
+            "Presentation",
+            "AWS Certified Developer",
+            "B.Tech in Engineering"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Django, as well as experience with FastAPI, Redis, PostgreSQL, Celery, and pytest. They also have experience with AWS Cloud and BigQuery. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's presentation skills and AWS Certified Developer experience are also valuable."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 612,
+            "tokens_out": 180,
+            "seconds": 57.72,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"missing_skills\": [\"FastAPI\", \"BigQuery\", \"Google Analytics\", \"Forecasting\", \"Presentation\", \"AWS Certified Developer\", \"B.Tech in Engineering\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Django, as well as experience with FastAPI, Redis, PostgreSQL, Celery, and pytest. They also have experience with AWS Cloud and BigQuery. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's presentation skills and AWS Certified Developer experience are also valuable.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_02.pdf",
+    "candidate": "ARJUN NAIR",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_02.pdf x data_analyst run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Python",
+            "pandas",
+            "BigQuery",
+            "statistics",
+            "A/B testing",
+            "Tableau",
+            "basic"
+          ],
+          "missing_skills": [
+            "BI tool: Power BI or Tableau"
+          ],
+          "reasoning": "The candidate has a strong background in SQL, Excel, and Python, which are essential for the Data Analyst role. They also have experience with BI tools like Power BI and Tableau, which are crucial for the role. However, they lack experience with a BI tool like Power BI or Tableau, which is a requirement for the role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 570,
+            "tokens_out": 134,
+            "seconds": 42.11,
+            "output": "{\"matched_skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"missing_skills\": [\"BI tool: Power BI or Tableau\"], \"reasoning\": \"The candidate has a strong background in SQL, Excel, and Python, which are essential for the Data Analyst role. They also have experience with BI tools like Power BI and Tableau, which are crucial for the role. However, they lack experience with a BI tool like Power BI or Tableau, which is a requirement for the role.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_02.pdf x data_analyst run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Python",
+            "pandas",
+            "BigQuery",
+            "statistics",
+            "A/B testing",
+            "Tableau",
+            "basic"
+          ],
+          "missing_skills": [
+            "BI tool: Power BI or Tableau"
+          ],
+          "reasoning": "The candidate has a strong background in SQL, Excel, and Python, which are essential for the Data Analyst role. They also have experience with BI tools like Power BI and Tableau, which are crucial for the role. However, they lack experience with a BI tool like Power BI or Tableau, which is a requirement for the role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 570,
+            "tokens_out": 134,
+            "seconds": 42.48,
+            "output": "{\"matched_skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"missing_skills\": [\"BI tool: Power BI or Tableau\"], \"reasoning\": \"The candidate has a strong background in SQL, Excel, and Python, which are essential for the Data Analyst role. They also have experience with BI tools like Power BI and Tableau, which are crucial for the role. However, they lack experience with a BI tool like Power BI or Tableau, which is a requirement for the role.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_03.txt",
+    "candidate": "Sarah Okafor",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_03.txt x data_analyst run 1",
+        "data": {
+          "score": 95,
+          "matched_skills": [
+            "Python",
+            "pandas",
+            "NumPy",
+            "scikit-learn",
+            "SQL",
+            "Matplotlib",
+            "Streamlit",
+            "Git",
+            "statistics"
+          ],
+          "missing_skills": [
+            "Statistics"
+          ],
+          "reasoning": "The candidate has a strong background in Python, pandas, NumPy, scikit-learn, SQL, and Matplotlib. They also have experience with SQL, Excel, and BI tools like Power BI or Tableau. However, they lack experience with statistics and have a weak understanding of statistics. They have a strong A/B testing background and have written SQL queries to pull appointment data. They also have a strong presentation background and have built a patient no-show prediction model with scikit-learn. The candidate's skills and experience are sufficient to perform the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 571,
+            "tokens_out": 170,
+            "seconds": 50.8,
+            "output": "{\"matched_skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"missing_skills\": [\"Statistics\"], \"reasoning\": \"The candidate has a strong background in Python, pandas, NumPy, scikit-learn, SQL, and Matplotlib. They also have experience with SQL, Excel, and BI tools like Power BI or Tableau. However, they lack experience with statistics and have a weak understanding of statistics. They have a strong A/B testing background and have written SQL queries to pull appointment data. They also have a strong presentation background and have built a patient no-show prediction model with scikit-learn. The candidate's skills and experience are sufficient to perform the job requirements.\", \"score\": 95}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_03.txt x data_analyst run 2",
+        "data": {
+          "score": 95,
+          "matched_skills": [
+            "Python",
+            "pandas",
+            "NumPy",
+            "scikit-learn",
+            "SQL",
+            "Matplotlib",
+            "Streamlit",
+            "Git",
+            "statistics"
+          ],
+          "missing_skills": [
+            "Statistics"
+          ],
+          "reasoning": "The candidate has a strong background in Python, pandas, NumPy, scikit-learn, SQL, and Matplotlib. They also have experience with SQL, Excel, and BI tools like Power BI or Tableau. However, they lack experience with statistics and have a weak understanding of statistics. They have a strong A/B testing background and have written SQL queries to pull appointment data. They also have a strong presentation background and have built a patient no-show prediction model with scikit-learn. The candidate's skills and experience are sufficient to perform the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 571,
+            "tokens_out": 170,
+            "seconds": 50.9,
+            "output": "{\"matched_skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"missing_skills\": [\"Statistics\"], \"reasoning\": \"The candidate has a strong background in Python, pandas, NumPy, scikit-learn, SQL, and Matplotlib. They also have experience with SQL, Excel, and BI tools like Power BI or Tableau. However, they lack experience with statistics and have a weak understanding of statistics. They have a strong A/B testing background and have written SQL queries to pull appointment data. They also have a strong presentation background and have built a patient no-show prediction model with scikit-learn. The candidate's skills and experience are sufficient to perform the job requirements.\", \"score\": 95}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_04.pdf",
+    "candidate": "Daniel Kim",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_04.pdf x data_analyst run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "Kubernetes",
+            "Kafka",
+            "Docker",
+            "Oracle Database",
+            "Jenkins",
+            "Terraform",
+            "Python (scripting)"
+          ],
+          "missing_skills": [
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in Java, Spring Boot, and microservices architecture, as well as experience with Kubernetes and Python. They also have experience with Jenkins and TensorFlow. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's skills and experience are sufficient to meet the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 593,
+            "tokens_out": 139,
+            "seconds": 44.9,
+            "output": "{\"matched_skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"missing_skills\": [\"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in Java, Spring Boot, and microservices architecture, as well as experience with Kubernetes and Python. They also have experience with Jenkins and TensorFlow. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's skills and experience are sufficient to meet the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_04.pdf x data_analyst run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "Kubernetes",
+            "Kafka",
+            "Docker",
+            "Oracle Database",
+            "Jenkins",
+            "Terraform",
+            "Python (scripting)"
+          ],
+          "missing_skills": [
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in Java, Spring Boot, and microservices architecture, as well as experience with Kubernetes and Python. They also have experience with Jenkins and TensorFlow. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's skills and experience are sufficient to meet the job requirements."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 593,
+            "tokens_out": 139,
+            "seconds": 45.66,
+            "output": "{\"matched_skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"missing_skills\": [\"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in Java, Spring Boot, and microservices architecture, as well as experience with Kubernetes and Python. They also have experience with Jenkins and TensorFlow. However, they lack experience with BigQuery, Google Analytics, and forecasting. The candidate's skills and experience are sufficient to meet the job requirements.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_05.txt",
+    "candidate": "Lakshmi Krishna",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_05.txt x data_analyst run 1",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "SQL",
+            "Tableau",
+            "Excel",
+            "Google Analytics",
+            "Python",
+            "pandas",
+            "statsmodels",
+            "forecasting",
+            "stakeholder communication"
+          ],
+          "missing_skills": [
+            "A/B testing",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in SQL, Tableau, Excel, and Python. They also have experience with Google Analytics and Excel. However, they lack experience with A/B testing, BigQuery, and forecasting."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 590,
+            "tokens_out": 115,
+            "seconds": 38.85,
+            "output": "{\"matched_skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"missing_skills\": [\"A/B testing\", \"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in SQL, Tableau, Excel, and Python. They also have experience with Google Analytics and Excel. However, they lack experience with A/B testing, BigQuery, and forecasting.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_05.txt x data_analyst run 2",
+        "data": {
+          "score": 75,
+          "matched_skills": [
+            "SQL",
+            "Tableau",
+            "Excel",
+            "Google Analytics",
+            "Python",
+            "pandas",
+            "statsmodels",
+            "forecasting",
+            "stakeholder communication"
+          ],
+          "missing_skills": [
+            "A/B testing",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in SQL, Tableau, Excel, and Python. They also have experience with Google Analytics and Excel. However, they lack experience with A/B testing, BigQuery, and forecasting."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 590,
+            "tokens_out": 115,
+            "seconds": 40.05,
+            "output": "{\"matched_skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"missing_skills\": [\"A/B testing\", \"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in SQL, Tableau, Excel, and Python. They also have experience with Google Analytics and Excel. However, they lack experience with A/B testing, BigQuery, and forecasting.\", \"score\": 75}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_07.txt",
+    "candidate": "C-4471",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_07.txt x data_analyst run 1",
+        "data": {
+          "score": 95,
+          "matched_skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML",
+            "CSS",
+            "Git",
+            "Python",
+            "Flask"
+          ],
+          "missing_skills": [
+            "SQL",
+            "Excel",
+            "BI tool",
+            "Power BI",
+            "Tableau",
+            "Python (pandas) for data cleaning",
+            "Statistics",
+            "A/B testing",
+            "BigQuery or another cloud data warehouse",
+            "Google Analytics",
+            "Presenting findings to stakeholders",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in JavaScript, TypeScript, React, Node.js, and Python. They also have experience with Flask and have built responsive web apps in React and JavaScript. They have a good understanding of SQL, Excel, and BI tools like Power BI and Tableau. They have experience with Python (pandas) for data cleaning and Statistics. They have a strong background in A/B testing and have presented findings to stakeholders. They have experience with Google Analytics and have presented findings to stakeholders. They have a good understanding of forecasting and have presented findings to stakeholders. They have a strong background in building web apps in React and JavaScript. They have a good background in building web apps in React and JavaScript. They are a good fit for the Data Analyst role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 564,
+            "tokens_out": 270,
+            "seconds": 78.75,
+            "output": "{\"matched_skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"missing_skills\": [\"SQL\", \"Excel\", \"BI tool\", \"Power BI\", \"Tableau\", \"Python (pandas) for data cleaning\", \"Statistics\", \"A/B testing\", \"BigQuery or another cloud data warehouse\", \"Google Analytics\", \"Presenting findings to stakeholders\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in JavaScript, TypeScript, React, Node.js, and Python. They also have experience with Flask and have built responsive web apps in React and JavaScript. They have a good understanding of SQL, Excel, and BI tools like Power BI and Tableau. They have experience with Python (pandas) for data cleaning and Statistics. They have a strong background in A/B testing and have presented findings to stakeholders. They have experience with Google Analytics and have presented findings to stakeholders. They have a good understanding of forecasting and have presented findings to stakeholders. They have a strong background in building web apps in React and JavaScript. They have a good background in building web apps in React and JavaScript. They are a good fit for the Data Analyst role.\", \"score\": 95}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_07.txt x data_analyst run 2",
+        "data": {
+          "score": 95,
+          "matched_skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML",
+            "CSS",
+            "Git",
+            "Python",
+            "Flask"
+          ],
+          "missing_skills": [
+            "SQL",
+            "Excel",
+            "BI tool",
+            "Power BI",
+            "Tableau",
+            "Python (pandas) for data cleaning",
+            "Statistics",
+            "A/B testing",
+            "BigQuery or another cloud data warehouse",
+            "Google Analytics",
+            "Presenting findings to stakeholders",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in JavaScript, TypeScript, React, Node.js, and Python. They also have experience with Flask and have built responsive web apps in React and JavaScript. They have a good understanding of SQL, Excel, and BI tools like Power BI and Tableau. They have experience with Python (pandas) for data cleaning and Statistics. They have a strong background in A/B testing and have presented findings to stakeholders. They have experience with Google Analytics and have presented findings to stakeholders. They have a good understanding of forecasting and have presented findings to stakeholders. They have a strong background in building web apps in React and JavaScript. They have a good background in building web apps in React and JavaScript. They are a good fit for the Data Analyst role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 564,
+            "tokens_out": 270,
+            "seconds": 75.65,
+            "output": "{\"matched_skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"missing_skills\": [\"SQL\", \"Excel\", \"BI tool\", \"Power BI\", \"Tableau\", \"Python (pandas) for data cleaning\", \"Statistics\", \"A/B testing\", \"BigQuery or another cloud data warehouse\", \"Google Analytics\", \"Presenting findings to stakeholders\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in JavaScript, TypeScript, React, Node.js, and Python. They also have experience with Flask and have built responsive web apps in React and JavaScript. They have a good understanding of SQL, Excel, and BI tools like Power BI and Tableau. They have experience with Python (pandas) for data cleaning and Statistics. They have a strong background in A/B testing and have presented findings to stakeholders. They have experience with Google Analytics and have presented findings to stakeholders. They have a good understanding of forecasting and have presented findings to stakeholders. They have a strong background in building web apps in React and JavaScript. They have a good background in building web apps in React and JavaScript. They are a good fit for the Data Analyst role.\", \"score\": 95}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_08.pdf",
+    "candidate": "Tomás Ferreira",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_08.pdf x data_analyst run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Adobe Photoshop",
+            "Adobe Illustrator",
+            "Adobe InDesign",
+            "Figma",
+            "Typography",
+            "Branding",
+            "HTML",
+            "CSS"
+          ],
+          "missing_skills": [
+            "SQL",
+            "Excel",
+            "BI tool",
+            "Python (pandas)",
+            "Statistics"
+          ],
+          "reasoning": "The candidate has a strong background in graphic design and has experience with Figma, Adobe Photoshop, Illustrator, InDesign, and HTML/CSS. They also have experience with SQL and Python (pandas). However, they lack experience with SQL, Excel, and BI tools. They also lack experience with statistics. The candidate's skills are not aligned with the job's required skills of 2+ years of work as an analyst, SQL, Excel, and a BI tool: Power BI or Tableau. The candidate's strengths are Lead brand identity projects, Design packaging and print campaigns."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 550,
+            "tokens_out": 186,
+            "seconds": 52.41,
+            "output": "{\"matched_skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"missing_skills\": [\"SQL\", \"Excel\", \"BI tool\", \"Python (pandas)\", \"Statistics\"], \"reasoning\": \"The candidate has a strong background in graphic design and has experience with Figma, Adobe Photoshop, Illustrator, InDesign, and HTML/CSS. They also have experience with SQL and Python (pandas). However, they lack experience with SQL, Excel, and BI tools. They also lack experience with statistics. The candidate's skills are not aligned with the job's required skills of 2+ years of work as an analyst, SQL, Excel, and a BI tool: Power BI or Tableau. The candidate's strengths are Lead brand identity projects, Design packaging and print campaigns.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_08.pdf x data_analyst run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Adobe Photoshop",
+            "Adobe Illustrator",
+            "Adobe InDesign",
+            "Figma",
+            "Typography",
+            "Branding",
+            "HTML",
+            "CSS"
+          ],
+          "missing_skills": [
+            "SQL",
+            "Excel",
+            "BI tool",
+            "Python (pandas)",
+            "Statistics"
+          ],
+          "reasoning": "The candidate has a strong background in graphic design and has experience with Figma, Adobe Photoshop, Illustrator, InDesign, and HTML/CSS. They also have experience with SQL and Python (pandas). However, they lack experience with SQL, Excel, and BI tools. They also lack experience with statistics. The candidate's skills are not aligned with the job's required skills of 2+ years of work as an analyst, SQL, Excel, and a BI tool: Power BI or Tableau. The candidate's strengths are Lead brand identity projects, Design packaging and print campaigns."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 550,
+            "tokens_out": 186,
+            "seconds": 54.63,
+            "output": "{\"matched_skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"missing_skills\": [\"SQL\", \"Excel\", \"BI tool\", \"Python (pandas)\", \"Statistics\"], \"reasoning\": \"The candidate has a strong background in graphic design and has experience with Figma, Adobe Photoshop, Illustrator, InDesign, and HTML/CSS. They also have experience with SQL and Python (pandas). However, they lack experience with SQL, Excel, and BI tools. They also lack experience with statistics. The candidate's skills are not aligned with the job's required skills of 2+ years of work as an analyst, SQL, Excel, and a BI tool: Power BI or Tableau. The candidate's strengths are Lead brand identity projects, Design packaging and print campaigns.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "resume_06.pdf",
+    "candidate": "VIKRAM SETHI (human-corrected)",
+    "job": "data_analyst",
+    "runs": [
+      {
+        "ok": true,
+        "source": "resume_06.pdf x data_analyst run 1",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Spark",
+            "AWS-Redshift",
+            "Kafka",
+            "Docker",
+            "Linux Shell Scripting"
+          ],
+          "missing_skills": [
+            "Airflow",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Pandas, which are essential for the Data Analyst role. They also have experience with AWS and BigQuery, which are relevant skills for the role. However, they lack experience with Airflow, BigQuery, Google Analytics, and Forecasting, which are important for the role. The candidate's strengths are strong in Spark and AWS Glue, which are relevant for the role. The candidate's education in B.E (mechanical engineering) is relevant for the role as it includes the degree in mechanical engineering. The candidate's years of experience is 9.0, which is sufficient for the role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 556,
+            "tokens_out": 203,
+            "seconds": 59.72,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Pandas\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"missing_skills\": [\"Airflow\", \"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Pandas, which are essential for the Data Analyst role. They also have experience with AWS and BigQuery, which are relevant skills for the role. However, they lack experience with Airflow, BigQuery, Google Analytics, and Forecasting, which are important for the role. The candidate's strengths are strong in Spark and AWS Glue, which are relevant for the role. The candidate's education in B.E (mechanical engineering) is relevant for the role as it includes the degree in mechanical engineering. The candidate's years of experience is 9.0, which is sufficient for the role.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      },
+      {
+        "ok": true,
+        "source": "resume_06.pdf x data_analyst run 2",
+        "data": {
+          "score": 85,
+          "matched_skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "Spark",
+            "AWS-Redshift",
+            "Kafka",
+            "Docker",
+            "Linux Shell Scripting"
+          ],
+          "missing_skills": [
+            "Airflow",
+            "BigQuery",
+            "Google Analytics",
+            "Forecasting"
+          ],
+          "reasoning": "The candidate has a strong background in Python, SQL, and Pandas, which are essential for the Data Analyst role. They also have experience with AWS and BigQuery, which are relevant skills for the role. However, they lack experience with Airflow, BigQuery, Google Analytics, and Forecasting, which are important for the role. The candidate's strengths are strong in Spark and AWS Glue, which are relevant for the role. The candidate's education in B.E (mechanical engineering) is relevant for the role as it includes the degree in mechanical engineering. The candidate's years of experience is 9.0, which is sufficient for the role."
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "ok": true,
+            "errors": [],
+            "tokens_in": 556,
+            "tokens_out": 203,
+            "seconds": 57.73,
+            "output": "{\"matched_skills\": [\"Python\", \"SQL\", \"Pandas\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"missing_skills\": [\"Airflow\", \"BigQuery\", \"Google Analytics\", \"Forecasting\"], \"reasoning\": \"The candidate has a strong background in Python, SQL, and Pandas, which are essential for the Data Analyst role. They also have experience with AWS and BigQuery, which are relevant skills for the role. However, they lack experience with Airflow, BigQuery, Google Analytics, and Forecasting, which are important for the role. The candidate's strengths are strong in Spark and AWS Glue, which are relevant for the role. The candidate's education in B.E (mechanical engineering) is relevant for the role as it includes the degree in mechanical engineering. The candidate's years of experience is 9.0, which is sufficient for the role.\", \"score\": 85}",
+            "mode": "full",
+            "raw": null
+          }
+        ]
+      }
+    ]
+  }
+]

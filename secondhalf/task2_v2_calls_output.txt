@@ -1,0 +1,67 @@
+﻿15:06:01 [match] resume_01.pdf x python_developer run 1 Attempt 1: success | tokens in 619 out 181 | 111.15s
+15:07:06 [match] resume_01.pdf x python_developer run 2 Attempt 1: success | tokens in 619 out 181 | 65.12s
+15:08:04 [match] resume_02.pdf x python_developer run 1 Attempt 1: success | tokens in 577 out 172 | 56.48s
+15:08:54 [match] resume_02.pdf x python_developer run 2 Attempt 1: success | tokens in 577 out 172 | 50.75s
+15:09:37 [match] resume_03.txt x python_developer run 1 Attempt 1: success | tokens in 578 out 136 | 43.0s
+15:10:21 [match] resume_03.txt x python_developer run 2 Attempt 1: success | tokens in 578 out 136 | 43.58s
+15:11:13 [match] resume_04.pdf x python_developer run 1 Attempt 1: success | tokens in 600 out 174 | 52.28s
+15:12:08 [match] resume_04.pdf x python_developer run 2 Attempt 1: success | tokens in 600 out 174 | 54.82s
+15:13:00 [match] resume_05.txt x python_developer run 1 Attempt 1: success | tokens in 597 out 166 | 51.49s
+15:13:55 [match] resume_05.txt x python_developer run 2 Attempt 1: success | tokens in 597 out 166 | 55.5s
+15:14:42 [match] resume_07.txt x python_developer run 1 Attempt 1: success | tokens in 571 out 154 | 46.49s
+15:15:27 [match] resume_07.txt x python_developer run 2 Attempt 1: success | tokens in 571 out 154 | 45.52s
+15:16:19 [match] resume_08.pdf x python_developer run 1 Attempt 1: success | tokens in 557 out 184 | 51.36s
+15:17:11 [match] resume_08.pdf x python_developer run 2 Attempt 1: success | tokens in 557 out 184 | 52.29s
+15:18:55 [match] resume_06.pdf x python_developer run 1 Attempt 1: validation error (output stopped at the 400-token limit (it repeated itself); output is not valid JSON (EOF while parsing a string at line 1 column 1088)) | tokens in 563 out 400 | 104.05s
+15:19:56 [match] resume_06.pdf x python_developer run 1 Attempt 2: validation error (matched_skills.15: Input should be a valid string (got None); matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None)) | tokens in 649 out 185 | 61.37s
+15:20:54 [match] resume_06.pdf x python_developer run 1 Attempt 3 [repair of matched_skills]: validation error (matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None); matched_skills.22: Input should be a valid string (got None)) | tokens in 435 out 89 | 57.54s
+15:20:54 [match] resume_06.pdf x python_developer run 1 FAILED after 3 attempts
+15:22:42 [match] resume_06.pdf x python_developer run 2 Attempt 1: validation error (output stopped at the 400-token limit (it repeated itself); output is not valid JSON (EOF while parsing a string at line 1 column 1088)) | tokens in 563 out 400 | 108.42s
+15:23:49 [match] resume_06.pdf x python_developer run 2 Attempt 2: validation error (matched_skills.15: Input should be a valid string (got None); matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None)) | tokens in 649 out 185 | 66.12s
+15:24:37 [match] resume_06.pdf x python_developer run 2 Attempt 3 [repair of matched_skills]: validation error (matched_skills.16: Input should be a valid string (got None); matched_skills.17: Input should be a valid string (got None); matched_skills.18: Input should be a valid string (got None); matched_skills.19: Input should be a valid string (got None); matched_skills.20: Input should be a valid string (got None); matched_skills.21: Input should be a valid string (got None); matched_skills.22: Input should be a valid string (got None)) | tokens in 435 out 89 | 48.71s
+15:24:37 [match] resume_06.pdf x python_developer run 2 FAILED after 3 attempts
+15:26:15 [match] resume_01.pdf x data_analyst run 1 Attempt 1: success | tokens in 612 out 180 | 97.19s
+15:27:12 [match] resume_01.pdf x data_analyst run 2 Attempt 1: success | tokens in 612 out 180 | 57.72s
+15:27:55 [match] resume_02.pdf x data_analyst run 1 Attempt 1: success | tokens in 570 out 134 | 42.11s
+15:28:37 [match] resume_02.pdf x data_analyst run 2 Attempt 1: success | tokens in 570 out 134 | 42.48s
+15:29:28 [match] resume_03.txt x data_analyst run 1 Attempt 1: success | tokens in 571 out 170 | 50.8s
+15:30:19 [match] resume_03.txt x data_analyst run 2 Attempt 1: success | tokens in 571 out 170 | 50.9s
+15:31:04 [match] resume_04.pdf x data_analyst run 1 Attempt 1: success | tokens in 593 out 139 | 44.9s
+15:31:49 [match] resume_04.pdf x data_analyst run 2 Attempt 1: success | tokens in 593 out 139 | 45.66s
+15:32:28 [match] resume_05.txt x data_analyst run 1 Attempt 1: success | tokens in 590 out 115 | 38.85s
+15:33:08 [match] resume_05.txt x data_analyst run 2 Attempt 1: success | tokens in 590 out 115 | 40.05s
+15:34:27 [match] resume_07.txt x data_analyst run 1 Attempt 1: success | tokens in 564 out 270 | 78.75s
+15:35:43 [match] resume_07.txt x data_analyst run 2 Attempt 1: success | tokens in 564 out 270 | 75.65s
+15:36:35 [match] resume_08.pdf x data_analyst run 1 Attempt 1: success | tokens in 550 out 186 | 52.41s
+15:37:30 [match] resume_08.pdf x data_analyst run 2 Attempt 1: success | tokens in 550 out 186 | 54.63s
+15:38:29 [match] resume_06.pdf x data_analyst run 1 Attempt 1: success | tokens in 556 out 203 | 59.72s
+15:39:27 [match] resume_06.pdf x data_analyst run 2 Attempt 1: success | tokens in 556 out 203 | 57.73s
+# Ranking with prompt match_v2 (LLM score, run 1; run 2 shown for consistency)
+
+## Python Developer
+
+| Rank | Candidate | File | Score run 1 | Score run 2 | Same output? | Matched skills | Missing skills |
+|---|---|---|---|---|---|---|---|
+| 1 | Priya Raman | resume_01.pdf | 85 | 85 | yes | Python, SQL, FastAPI, Django, Django REST Framework, Redis, PostgreSQL, Celery, pytest, AWS Certified Developer, B.Tech in Computer Science and Engineering, 2020, 2023 | Docker, AWS or another cloud, CI/CD pipelines, Automated testing with pytest |
+| 2 | Sarah Okafor | resume_03.txt | 85 | 85 | yes | Python, pandas, NumPy, scikit-learn, SQL, Matplotlib, Streamlit, Git, statistics | Docker, AWS, CI/CD pipelines, Automated testing with pytest |
+| 3 | Lakshmi Krishna | resume_05.txt | 85 | 85 | yes | SQL, Tableau, Excel, Google Analytics, Python, pandas, statsmodels, forecasting, stakeholder communication | Docker, AWS, Celery, CI/CD pipelines, Automated testing with pytest |
+| 4 | C-4471 | resume_07.txt | 85 | 85 | yes | JavaScript, TypeScript, React, Node.js, Express, MongoDB, HTML, CSS, Git, Python, Flask | Docker, AWS, Celery, CI/CD pipelines, Automated testing with pytest |
+| 5 | ARJUN NAIR | resume_02.pdf | 75 | 75 | yes | SQL, Excel, Power BI, Python, pandas, BigQuery, statistics, A/B testing, Tableau, basic | Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines (GitHub Actions, Jenkins), Automated testing with pytest |
+| 6 | Daniel Kim | resume_04.pdf | 75 | 75 | yes | Java, Spring Boot, Microservices, Kubernetes, Kafka, Docker, Oracle Database, Jenkins, Terraform, Python (scripting) | Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines (GitHub Actions, Jenkins), Automated testing with pytest |
+| 7 | Tomás Ferreira | resume_08.pdf | 75 | 75 | yes | Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Figma, Typography, Branding, HTML, CSS | Docker, AWS or another cloud, Celery or Redis, CI/CD pipelines (GitHub Actions, Jenkins), Automated testing with pytest |
+| 8 | VIKRAM SETHI (human-corrected) | resume_06.pdf | None | None | NO |  |  |
+
+## Data Analyst
+
+| Rank | Candidate | File | Score run 1 | Score run 2 | Same output? | Matched skills | Missing skills |
+|---|---|---|---|---|---|---|---|
+| 1 | Sarah Okafor | resume_03.txt | 95 | 95 | yes | Python, pandas, NumPy, scikit-learn, SQL, Matplotlib, Streamlit, Git, statistics | Statistics |
+| 2 | C-4471 | resume_07.txt | 95 | 95 | yes | JavaScript, TypeScript, React, Node.js, Express, MongoDB, HTML, CSS, Git, Python, Flask | SQL, Excel, BI tool, Power BI, Tableau, Python (pandas) for data cleaning, Statistics, A/B testing, BigQuery or another cloud data warehouse, Google Analytics, Presenting findings to stakeholders, Forecasting |
+| 3 | Priya Raman | resume_01.pdf | 85 | 85 | yes | Python, SQL, Django, Django REST Framework, Redis, PostgreSQL, Celery, pytest, AWS Certified Developer, B.Tech in Computer Science and Engineering, 2020, 2023 | FastAPI, BigQuery, Google Analytics, Forecasting, Presentation, AWS Certified Developer, B.Tech in Engineering |
+| 4 | ARJUN NAIR | resume_02.pdf | 85 | 85 | yes | SQL, Excel, Power BI, Python, pandas, BigQuery, statistics, A/B testing, Tableau, basic | BI tool: Power BI or Tableau |
+| 5 | Daniel Kim | resume_04.pdf | 85 | 85 | yes | Java, Spring Boot, Microservices, Kubernetes, Kafka, Docker, Oracle Database, Jenkins, Terraform, Python (scripting) | BigQuery, Google Analytics, Forecasting |
+| 6 | Tomás Ferreira | resume_08.pdf | 85 | 85 | yes | Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Figma, Typography, Branding, HTML, CSS | SQL, Excel, BI tool, Python (pandas), Statistics |
+| 7 | VIKRAM SETHI (human-corrected) | resume_06.pdf | 85 | 85 | yes | Python, SQL, Pandas, Spark, AWS-Redshift, Kafka, Docker, Linux Shell Scripting | Airflow, BigQuery, Google Analytics, Forecasting |
+| 8 | Lakshmi Krishna | resume_05.txt | 75 | 75 | yes | SQL, Tableau, Excel, Google Analytics, Python, pandas, statsmodels, forecasting, stakeholder communication | A/B testing, BigQuery, Google Analytics, Forecasting |
+
+Consistency: 16/16 pairs got the same score twice; 15/16 identical outputs (score, skills and reasoning).

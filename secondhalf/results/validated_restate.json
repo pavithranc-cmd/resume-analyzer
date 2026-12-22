@@ -1,0 +1,407 @@
+{
+  "resume_01.pdf": {
+    "ok": false,
+    "source": "resume_01.pdf",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: output stopped at the 700-token limit (it repeated itself); output is not valid JSON (EOF while parsing a string at line 1 column 3790)",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 951,
+        "tokens_out": 188,
+        "seconds": 126.68,
+        "output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Redis\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"years_of_experience\": 6.5, \"education\": [{\"degree\": \"B.Tech in Computer Science and Engineering\", \"institution\": \"Anna University\", \"year\": 2020}], \"strengths\": [\"Built and maintain 7 FastAPI microservices that handle 2 million requests a day\", \"Added Redis caching to the pricing API\", \"Moved deployments to Docker on AWS ECS with GitHub Actions pipelines\", \"Mentored two junior engineers\", \"Run the weekly code review\"], \"gaps\": [\"No degree listed\"]}"
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "output stopped at the 700-token limit (it repeated itself)",
+          "output is not valid JSON (EOF while parsing a value at line 1 column 3669)"
+        ],
+        "tokens_in": 1025,
+        "tokens_out": 700,
+        "seconds": 194.93,
+        "output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"Celery\", \"PostgreSQL\", \"Redis\", \"pytest\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\", \"AWS Certified Developer\","
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "output stopped at the 700-token limit (it repeated itself)",
+          "output is not valid JSON (EOF while parsing a string at line 1 column 3790)"
+        ],
+        "tokens_in": 1037,
+        "tokens_out": 700,
+        "seconds": 190.76,
+        "output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer"
+      }
+    ],
+    "last_output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer - Associate\", \"AWS Certified Developer"
+  },
+  "resume_02.pdf": {
+    "ok": true,
+    "source": "resume_02.pdf",
+    "data": {
+      "candidate_name": "ARJUN NAIR",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "pandas",
+        "BigQuery",
+        "statistics",
+        "A/B testing",
+        "Tableau",
+        "basic"
+      ],
+      "years_of_experience": 3.5,
+      "education": [
+        {
+          "degree": "B.Com (Hons)",
+          "institution": "Christ University",
+          "year": 2023
+        }
+      ],
+      "strengths": [
+        "Cleaned client data in Python (pandas) and Excel",
+        "Prepared monthly KPI reports in Excel with pivot tables"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 856,
+        "tokens_out": 126,
+        "seconds": 55.97,
+        "output": "{\"candidate_name\": \"ARJUN NAIR\", \"skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"years_of_experience\": 3.5, \"education\": [{\"degree\": \"B.Com (Hons)\", \"institution\": \"Christ University\", \"year\": 2023}], \"strengths\": [\"Cleaned client data in Python (pandas) and Excel\", \"Prepared monthly KPI reports in Excel with pivot tables\"], \"gaps\": []}"
+      }
+    ]
+  },
+  "resume_03.txt": {
+    "ok": true,
+    "source": "resume_03.txt",
+    "data": {
+      "candidate_name": "Sarah Okafor",
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "SQL",
+        "Matplotlib",
+        "Streamlit",
+        "Git",
+        "statistics"
+      ],
+      "years_of_experience": 1.0,
+      "education": [
+        {
+          "degree": "BSc Mathematics",
+          "institution": "University of Lagos",
+          "year": 2024
+        }
+      ],
+      "strengths": [
+        "Built a patient no-show prediction model with scikit-learn (0.81 AUC)",
+        "Wrote SQL queries to pull appointment data"
+      ],
+      "gaps": [
+        "HealthBridge",
+        "HealthBridge",
+        "HealthBridge"
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 827,
+        "tokens_out": 134,
+        "seconds": 44.32,
+        "output": "{\"candidate_name\": \"Sarah Okafor\", \"skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"years_of_experience\": 1, \"education\": [{\"degree\": \"BSc Mathematics\", \"institution\": \"University of Lagos\", \"year\": 2024}], \"strengths\": [\"Built a patient no-show prediction model with scikit-learn (0.81 AUC)\", \"Wrote SQL queries to pull appointment data\"], \"gaps\": [\"HealthBridge\", \"HealthBridge\", \"HealthBridge\"]}"
+      }
+    ]
+  },
+  "resume_04.pdf": {
+    "ok": false,
+    "source": "resume_04.pdf",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: strengths must have at most 3 items",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 858,
+        "tokens_out": 161,
+        "seconds": 58.0,
+        "output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\", \"Led a team of 8 engineers; hired 4 of them\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 932,
+        "tokens_out": 161,
+        "seconds": 62.06,
+        "output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\", \"Led a team of 8 engineers; hired 4 of them\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 932,
+        "tokens_out": 161,
+        "seconds": 56.17,
+        "output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\", \"Led a team of 8 engineers; hired 4 of them\"], \"gaps\": []}"
+      }
+    ],
+    "last_output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\", \"Led a team of 8 engineers; hired 4 of them\"], \"gaps\": []}"
+  },
+  "resume_05.txt": {
+    "ok": true,
+    "source": "resume_05.txt",
+    "data": {
+      "candidate_name": "Lakshmi Krishna",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Excel",
+        "Google Analytics",
+        "Python",
+        "pandas",
+        "statsmodels",
+        "forecasting",
+        "stakeholder communication"
+      ],
+      "years_of_experience": 7.0,
+      "education": [
+        {
+          "degree": "MBA (Marketing)",
+          "institution": "Symbiosis Institute",
+          "year": 2016
+        },
+        {
+          "degree": "BSc Statistics",
+          "institution": "University of Madras",
+          "year": 2014
+        }
+      ],
+      "strengths": [
+        "Reported campaign results with Google Analytics and Excel",
+        "Wrote basic SQL queries for campaign data"
+      ],
+      "gaps": [
+        "Career break",
+        "Full-time caregiver for a family member"
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 899,
+        "tokens_out": 155,
+        "seconds": 53.16,
+        "output": "{\"candidate_name\": \"Lakshmi Krishna\", \"skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"years_of_experience\": 7, \"education\": [{\"degree\": \"MBA (Marketing)\", \"institution\": \"Symbiosis Institute\", \"year\": 2016}, {\"degree\": \"BSc Statistics\", \"institution\": \"University of Madras\", \"year\": 2014}], \"strengths\": [\"Reported campaign results with Google Analytics and Excel\", \"Wrote basic SQL queries for campaign data\"], \"gaps\": [\"Career break\", \"Full-time caregiver for a family member\"]}"
+      }
+    ]
+  },
+  "resume_06.pdf": {
+    "ok": false,
+    "source": "resume_06.pdf",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)",
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 817,
+        "tokens_out": 149,
+        "seconds": 45.58,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Reduced nightly load time from 6 hrs to 1.5 hrs\", \"developed data quality checks\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)",
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 934,
+        "tokens_out": 138,
+        "seconds": 52.5,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"ETL pipelines\", \"data quality checks\", \"Spark jobs\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)",
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 934,
+        "tokens_out": 138,
+        "seconds": 53.32,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"ETL pipelines\", \"data quality checks\", \"Spark jobs\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"gaps\": []}"
+      }
+    ],
+    "last_output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"ETL pipelines\", \"data quality checks\", \"Spark jobs\", \"AWS Glue Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"gaps\": []}"
+  },
+  "resume_07.txt": {
+    "ok": true,
+    "source": "resume_07.txt",
+    "data": {
+      "candidate_name": "C-4471",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "Git",
+        "Python",
+        "Flask"
+      ],
+      "years_of_experience": 6.0,
+      "education": [
+        {
+          "degree": "Frontend Developer",
+          "institution": "PixelCraft",
+          "year": 2021
+        }
+      ],
+      "strengths": [
+        "Built responsive web apps in React and JavaScript",
+        "Wrote a small internal tool in Python with Flask"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 803,
+        "tokens_out": 119,
+        "seconds": 37.61,
+        "output": "{\"candidate_name\": \"C-4471\", \"skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"years_of_experience\": 6, \"education\": [{\"degree\": \"Frontend Developer\", \"institution\": \"PixelCraft\", \"year\": 2021}], \"strengths\": [\"Built responsive web apps in React and JavaScript\", \"Wrote a small internal tool in Python with Flask\"], \"gaps\": []}"
+      }
+    ]
+  },
+  "resume_08.pdf": {
+    "ok": true,
+    "source": "resume_08.pdf",
+    "data": {
+      "candidate_name": "Tomás Ferreira",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Figma",
+        "Typography",
+        "Branding",
+        "HTML",
+        "CSS"
+      ],
+      "years_of_experience": 7.0,
+      "education": [
+        {
+          "degree": "BA in Graphic Design",
+          "institution": "University of Porto",
+          "year": 2019
+        }
+      ],
+      "strengths": [
+        "Lead brand identity projects",
+        "Design packaging and print campaigns"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 810,
+        "tokens_out": 103,
+        "seconds": 35.54,
+        "output": "{\"candidate_name\": \"Tomás Ferreira\", \"skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"years_of_experience\": 7, \"education\": [{\"degree\": \"BA in Graphic Design\", \"institution\": \"University of Porto\", \"year\": 2019}], \"strengths\": [\"Lead brand identity projects\", \"Design packaging and print campaigns\"], \"gaps\": []}"
+      }
+    ]
+  },
+  "empty.txt": {
+    "ok": false,
+    "source": "empty.txt",
+    "stage": "input",
+    "reason": "file is empty (no text)",
+    "attempts": [],
+    "last_output": null
+  },
+  "empty.txt (forced)": {
+    "ok": false,
+    "source": "empty.txt (forced)",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: skills list must not be empty",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 637,
+        "tokens_out": 36,
+        "seconds": 8.63,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 692,
+        "tokens_out": 36,
+        "seconds": 12.05,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills listed\"], \"gaps\": []}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 692,
+        "tokens_out": 36,
+        "seconds": 12.59,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills listed\"], \"gaps\": []}"
+      }
+    ],
+    "last_output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills listed\"], \"gaps\": []}"
+  }
+}

@@ -1,0 +1,65 @@
+﻿14:23:10 ===== prompt extract_v3, feedback style 'repair', grounding True, no_repeat_ngram 12 =====
+14:23:10 --- resume_01.pdf
+14:25:04 [extract] resume_01.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 951 out 188 | 114.01s
+14:25:56 [extract] resume_01.pdf Attempt 2 [repair of strengths]: success | tokens in 539 out 48 | 51.63s
+14:25:56 --- resume_02.pdf
+14:26:40 [extract] resume_02.pdf Attempt 1: success | tokens in 856 out 126 | 44.31s
+14:26:40 --- resume_03.txt
+14:27:24 [extract] resume_03.txt Attempt 1: success | tokens in 827 out 134 | 43.44s
+14:27:24 --- resume_04.pdf
+14:28:16 [extract] resume_04.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 858 out 161 | 52.59s
+14:28:51 [extract] resume_04.pdf Attempt 2 [repair of strengths]: success | tokens in 444 out 46 | 34.78s
+14:28:51 --- resume_05.txt
+14:29:47 [extract] resume_05.txt Attempt 1: success | tokens in 899 out 155 | 56.05s
+14:29:47 --- resume_06.pdf (messy resume)
+14:30:34 [extract] resume_06.pdf Attempt 1: validation error (years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items) | tokens in 817 out 148 | 46.57s
+14:31:05 [extract] resume_06.pdf Attempt 2 [repair of strengths, years_of_experience]: validation error (years_of_experience must be <= 50 (got 2017)) | tokens in 443 out 31 | 31.35s
+14:31:28 [extract] resume_06.pdf Attempt 3 [repair of years_of_experience]: validation error (years_of_experience must be <= 50 (got 2017)) | tokens in 373 out 14 | 22.77s
+14:31:28 [extract] resume_06.pdf FAILED after 3 attempts
+14:31:28 --- resume_07.txt
+14:32:06 [extract] resume_07.txt Attempt 1: success | tokens in 803 out 119 | 38.37s
+14:32:06 --- resume_08.pdf
+14:32:41 [extract] resume_08.pdf Attempt 1: success | tokens in 810 out 103 | 34.33s
+14:32:41 --- empty.txt (empty resume)
+14:32:41 [extract] empty.txt rejected before the LLM: file is empty (no text) | 0 tokens
+14:32:41 --- empty.txt forced through the LLM (input check skipped)
+14:32:50 [extract] empty.txt (forced) Attempt 1: validation error (skills list must not be empty) | tokens in 637 out 36 | 9.21s
+14:32:56 [extract] empty.txt (forced) Attempt 2 [repair of skills]: validation error (skills list must not be empty) | tokens in 150 out 7 | 5.89s
+14:33:03 [extract] empty.txt (forced) Attempt 3 [repair of skills]: validation error (skills list must not be empty) | tokens in 150 out 7 | 7.27s
+14:33:03 [extract] empty.txt (forced) FAILED after 3 attempts
+
+Summary
+file                   result    attempts  tokens
+resume_01.pdf          success          2    1726
+resume_02.pdf          success          1     982
+resume_03.txt          success          1     961
+resume_04.pdf          success          2    1509
+resume_05.txt          success          1    1054
+resume_06.pdf          FAILURE          3    1826
+resume_07.txt          success          1     922
+resume_08.pdf          success          1     913
+empty.txt              FAILURE          0       0
+empty.txt (forced)     FAILURE          3     987
+
+Failure objects:
+{
+  "ok": false,
+  "source": "resume_06.pdf",
+  "stage": "validation",
+  "reason": "output failed validation 3 times: years_of_experience must be <= 50 (got 2017)",
+  "last_output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Spark\", \"AWS Glue\", \"Redshift\"], \"gaps\": []}"
+}
+{
+  "ok": false,
+  "source": "empty.txt",
+  "stage": "input",
+  "reason": "file is empty (no text)",
+  "last_output": null
+}
+{
+  "ok": false,
+  "source": "empty.txt (forced)",
+  "stage": "validation",
+  "reason": "output failed validation 3 times: skills list must not be empty",
+  "last_output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}"
+}

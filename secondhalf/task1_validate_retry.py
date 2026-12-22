@@ -1,4 +1,4 @@
-"""Part 2, Task 1: extraction with Pydantic validation and retry-with-feedback.
+﻿"""Part 2, Task 1: extraction with Pydantic validation and retry-with-feedback.
 
 Usage: python task1_validate_retry.py extract_v2
 - runs the 8 resumes (resume_06.pdf is the messy one) and the empty resume
@@ -7,6 +7,8 @@ Usage: python task1_validate_retry.py extract_v2
 - the empty resume is stopped at the input check (no tokens spent); it is
   then also forced through the LLM once to show the 3-failure path
 - every attempt is logged with token usage in results/attempts.log/.jsonl
+- feedback style "chat" (bad answer + errors as a new turn) or "restate"
+  (errors with fix hints added to the original prompt), see retry.py
 Writes results/validated.json (used by Task 2).
 """
 import json
@@ -21,7 +23,13 @@ from models import Failure, ResumeData  # noqa: E402
 from resume_reader import ResumeReadError, read_resume  # noqa: E402
 from retry import call_with_retry, get_logger  # noqa: E402
 
-PROMPT = sys.argv[1] if len(sys.argv) > 1 else "extract_v2"
+PROMPT = sys.argv[1] if len(sys.argv) > 1 else "extract_v3"
+FEEDBACK = sys.argv[2] if len(sys.argv) > 2 else "repair"   # or "restate", "chat"
+# grounding check (name and skills must appear in the resume); the first
+# "chat" run was made before this check existed
+GROUNDING = (sys.argv[3] if len(sys.argv) > 3 else "grounding") == "grounding"
+# repetition guard in JSON mode (0 = off, as in Part 1)
+NO_REPEAT = int(sys.argv[4]) if len(sys.argv) > 4 else 12
 OUT = Path(__file__).parent / "results"
 log = get_logger(OUT)
 for f in ("attempts.jsonl",):  # fresh log for this run
@@ -36,10 +44,12 @@ def analyze_resume(path, prompt=PROMPT):
     except ResumeReadError as err:
         log.info(f"[extract] {path.name} rejected before the LLM: {err} | 0 tokens")
         return Failure(source=path.name, stage="input", reason=str(err))
-    return call_with_retry(extraction_messages(prompt, text), ResumeData, path.name, log)
+    return call_with_retry(extraction_messages(prompt, text), ResumeData, path.name, log,
+                           feedback=FEEDBACK, context={"resume_text": text} if GROUNDING else None,
+                           no_repeat_ngram=NO_REPEAT)
 
 
-log.info(f"===== prompt {PROMPT} =====")
+log.info(f"===== prompt {PROMPT}, feedback style '{FEEDBACK}', grounding {GROUNDING}, no_repeat_ngram {NO_REPEAT} =====")
 results = {}
 for name in RESUME_FILES + ["empty.txt"]:
     tag = " (messy resume)" if name == "resume_06.pdf" else (
@@ -51,7 +61,9 @@ for name in RESUME_FILES + ["empty.txt"]:
 # retry loop's failure path, send its (empty) text to the model anyway.
 log.info("--- empty.txt forced through the LLM (input check skipped)")
 forced = call_with_retry(extraction_messages(PROMPT, ""), ResumeData,
-                         "empty.txt (forced)", log)
+                         "empty.txt (forced)", log, feedback=FEEDBACK,
+                         context={"resume_text": ""} if GROUNDING else None,
+                         no_repeat_ngram=NO_REPEAT)
 results["empty.txt (forced)"] = forced
 
 print("\nSummary")

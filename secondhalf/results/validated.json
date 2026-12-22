@@ -1,0 +1,464 @@
+{
+  "resume_01.pdf": {
+    "ok": true,
+    "source": "resume_01.pdf",
+    "data": {
+      "candidate_name": "Priya Raman",
+      "skills": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "Redis",
+        "PostgreSQL",
+        "Celery",
+        "pytest",
+        "AWS Certified Developer",
+        "B.Tech in Computer Science and Engineering",
+        "2020",
+        "2023"
+      ],
+      "years_of_experience": 6.5,
+      "education": [
+        {
+          "degree": "B.Tech in Computer Science and Engineering",
+          "institution": "Anna University",
+          "year": 2020
+        }
+      ],
+      "strengths": [
+        "Built and maintain 7 FastAPI microservices that handle 2 million requests a day",
+        "Added Redis caching to the pricing API",
+        "Moved deployments to Docker on AWS ECS with GitHub Actions pipelines"
+      ],
+      "gaps": [
+        "No degree listed"
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 951,
+        "tokens_out": 188,
+        "seconds": 114.01,
+        "output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Redis\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"years_of_experience\": 6.5, \"education\": [{\"degree\": \"B.Tech in Computer Science and Engineering\", \"institution\": \"Anna University\", \"year\": 2020}], \"strengths\": [\"Built and maintain 7 FastAPI microservices that handle 2 million requests a day\", \"Added Redis caching to the pricing API\", \"Moved deployments to Docker on AWS ECS with GitHub Actions pipelines\", \"Mentored two junior engineers\", \"Run the weekly code review\"], \"gaps\": [\"No degree listed\"]}",
+        "mode": "full",
+        "raw": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 539,
+        "tokens_out": 48,
+        "seconds": 51.63,
+        "output": "{\"candidate_name\": \"Priya Raman\", \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"PostgreSQL\", \"Redis\", \"Celery\", \"pytest\", \"AWS Certified Developer\", \"B.Tech in Computer Science and Engineering\", \"2020\", \"2023\"], \"years_of_experience\": 6.5, \"education\": [{\"degree\": \"B.Tech in Computer Science and Engineering\", \"institution\": \"Anna University\", \"year\": 2020}], \"strengths\": [\"Built and maintain 7 FastAPI microservices that handle 2 million requests a day\", \"Added Redis caching to the pricing API\", \"Moved deployments to Docker on AWS ECS with GitHub Actions pipelines\"], \"gaps\": [\"No degree listed\"]}",
+        "mode": "repair",
+        "raw": "{\n  \"strengths\": [\"Built and maintain 7 FastAPI microservices that handle 2 million requests a day\", \"Added Redis caching to the pricing API\", \"Moved deployments to Docker on AWS ECS with GitHub Actions pipelines\"]\n}"
+      }
+    ]
+  },
+  "resume_02.pdf": {
+    "ok": true,
+    "source": "resume_02.pdf",
+    "data": {
+      "candidate_name": "ARJUN NAIR",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "pandas",
+        "BigQuery",
+        "statistics",
+        "A/B testing",
+        "Tableau",
+        "basic"
+      ],
+      "years_of_experience": 3.5,
+      "education": [
+        {
+          "degree": "B.Com (Hons)",
+          "institution": "Christ University",
+          "year": 2023
+        }
+      ],
+      "strengths": [
+        "Cleaned client data in Python (pandas) and Excel",
+        "Prepared monthly KPI reports in Excel with pivot tables"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 856,
+        "tokens_out": 126,
+        "seconds": 44.31,
+        "output": "{\"candidate_name\": \"ARJUN NAIR\", \"skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau\", \"basic\"], \"years_of_experience\": 3.5, \"education\": [{\"degree\": \"B.Com (Hons)\", \"institution\": \"Christ University\", \"year\": 2023}], \"strengths\": [\"Cleaned client data in Python (pandas) and Excel\", \"Prepared monthly KPI reports in Excel with pivot tables\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      }
+    ]
+  },
+  "resume_03.txt": {
+    "ok": true,
+    "source": "resume_03.txt",
+    "data": {
+      "candidate_name": "Sarah Okafor",
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "SQL",
+        "Matplotlib",
+        "Streamlit",
+        "Git",
+        "statistics"
+      ],
+      "years_of_experience": 1.0,
+      "education": [
+        {
+          "degree": "BSc Mathematics",
+          "institution": "University of Lagos",
+          "year": 2024
+        }
+      ],
+      "strengths": [
+        "Built a patient no-show prediction model with scikit-learn (0.81 AUC)",
+        "Wrote SQL queries to pull appointment data"
+      ],
+      "gaps": [
+        "HealthBridge",
+        "HealthBridge",
+        "HealthBridge"
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 827,
+        "tokens_out": 134,
+        "seconds": 43.44,
+        "output": "{\"candidate_name\": \"Sarah Okafor\", \"skills\": [\"Python\", \"pandas\", \"NumPy\", \"scikit-learn\", \"SQL\", \"Matplotlib\", \"Streamlit\", \"Git\", \"statistics\"], \"years_of_experience\": 1, \"education\": [{\"degree\": \"BSc Mathematics\", \"institution\": \"University of Lagos\", \"year\": 2024}], \"strengths\": [\"Built a patient no-show prediction model with scikit-learn (0.81 AUC)\", \"Wrote SQL queries to pull appointment data\"], \"gaps\": [\"HealthBridge\", \"HealthBridge\", \"HealthBridge\"]}",
+        "mode": "full",
+        "raw": null
+      }
+    ]
+  },
+  "resume_04.pdf": {
+    "ok": true,
+    "source": "resume_04.pdf",
+    "data": {
+      "candidate_name": "Daniel Kim",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Kubernetes",
+        "Kafka",
+        "Docker",
+        "Oracle Database",
+        "Jenkins",
+        "Terraform",
+        "Python (scripting)"
+      ],
+      "years_of_experience": 10.5,
+      "education": [
+        {
+          "degree": "B.S. in Computer Engineering",
+          "institution": "Seoul National University",
+          "year": 2015
+        }
+      ],
+      "strengths": [
+        "Designed Java / Spring Boot microservices processing 5 million payments a month",
+        "Run the services on Kubernetes; introduced Kafka for event streaming",
+        "Wrote Python scripts to automate deployment checks"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 858,
+        "tokens_out": 161,
+        "seconds": 52.59,
+        "output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\", \"Led a team of 8 engineers; hired 4 of them\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 444,
+        "tokens_out": 46,
+        "seconds": 34.78,
+        "output": "{\"candidate_name\": \"Daniel Kim\", \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"], \"years_of_experience\": 10.5, \"education\": [{\"degree\": \"B.S. in Computer Engineering\", \"institution\": \"Seoul National University\", \"year\": 2015}], \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\"], \"gaps\": []}",
+        "mode": "repair",
+        "raw": "{\n  \"strengths\": [\"Designed Java / Spring Boot microservices processing 5 million payments a month\", \"Run the services on Kubernetes; introduced Kafka for event streaming\", \"Wrote Python scripts to automate deployment checks\"]\n}"
+      }
+    ]
+  },
+  "resume_05.txt": {
+    "ok": true,
+    "source": "resume_05.txt",
+    "data": {
+      "candidate_name": "Lakshmi Krishna",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Excel",
+        "Google Analytics",
+        "Python",
+        "pandas",
+        "statsmodels",
+        "forecasting",
+        "stakeholder communication"
+      ],
+      "years_of_experience": 7.0,
+      "education": [
+        {
+          "degree": "MBA (Marketing)",
+          "institution": "Symbiosis Institute",
+          "year": 2016
+        },
+        {
+          "degree": "BSc Statistics",
+          "institution": "University of Madras",
+          "year": 2014
+        }
+      ],
+      "strengths": [
+        "Reported campaign results with Google Analytics and Excel",
+        "Wrote basic SQL queries for campaign data"
+      ],
+      "gaps": [
+        "Career break",
+        "Full-time caregiver for a family member"
+      ]
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 899,
+        "tokens_out": 155,
+        "seconds": 56.05,
+        "output": "{\"candidate_name\": \"Lakshmi Krishna\", \"skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"], \"years_of_experience\": 7, \"education\": [{\"degree\": \"MBA (Marketing)\", \"institution\": \"Symbiosis Institute\", \"year\": 2016}, {\"degree\": \"BSc Statistics\", \"institution\": \"University of Madras\", \"year\": 2014}], \"strengths\": [\"Reported campaign results with Google Analytics and Excel\", \"Wrote basic SQL queries for campaign data\"], \"gaps\": [\"Career break\", \"Full-time caregiver for a family member\"]}",
+        "mode": "full",
+        "raw": null
+      }
+    ]
+  },
+  "resume_06.pdf": {
+    "ok": false,
+    "source": "resume_06.pdf",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: years_of_experience must be <= 50 (got 2017)",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)",
+          "strengths must have at most 3 items"
+        ],
+        "tokens_in": 817,
+        "tokens_out": 148,
+        "seconds": 46.57,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Reduced nightly load time from 6 hrs to 1.5 hrs\", \"developed data quality checks\", \"Kafka\", \"Docker\", \"Linux shell scripting\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)"
+        ],
+        "tokens_in": 443,
+        "tokens_out": 31,
+        "seconds": 31.35,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Spark\", \"AWS Glue\", \"Redshift\"], \"gaps\": []}",
+        "mode": "repair",
+        "raw": "{\n  \"strengths\": [\"Spark\", \"AWS Glue\", \"Redshift\"],\n  \"years_of_experience\": 2017\n}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "years_of_experience must be <= 50 (got 2017)"
+        ],
+        "tokens_in": 373,
+        "tokens_out": 14,
+        "seconds": 22.77,
+        "output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Spark\", \"AWS Glue\", \"Redshift\"], \"gaps\": []}",
+        "mode": "repair",
+        "raw": "{\n  \"years_of_experience\": 2017\n}"
+      }
+    ],
+    "last_output": "{\"candidate_name\": \"VIKRAM SETHI\", \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-Redshift\", \"Spark\", \"AWS-Redshift\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"], \"years_of_experience\": 2017, \"education\": [{\"degree\": \"B.E (mech)\", \"institution\": \"VTU\", \"year\": 2016}], \"strengths\": [\"Spark\", \"AWS Glue\", \"Redshift\"], \"gaps\": []}"
+  },
+  "resume_07.txt": {
+    "ok": true,
+    "source": "resume_07.txt",
+    "data": {
+      "candidate_name": "C-4471",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "Git",
+        "Python",
+        "Flask"
+      ],
+      "years_of_experience": 6.0,
+      "education": [
+        {
+          "degree": "Frontend Developer",
+          "institution": "PixelCraft",
+          "year": 2021
+        }
+      ],
+      "strengths": [
+        "Built responsive web apps in React and JavaScript",
+        "Wrote a small internal tool in Python with Flask"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 803,
+        "tokens_out": 119,
+        "seconds": 38.37,
+        "output": "{\"candidate_name\": \"C-4471\", \"skills\": [\"JavaScript\", \"TypeScript\", \"React\", \"Node.js\", \"Express\", \"MongoDB\", \"HTML\", \"CSS\", \"Git\", \"Python\", \"Flask\"], \"years_of_experience\": 6, \"education\": [{\"degree\": \"Frontend Developer\", \"institution\": \"PixelCraft\", \"year\": 2021}], \"strengths\": [\"Built responsive web apps in React and JavaScript\", \"Wrote a small internal tool in Python with Flask\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      }
+    ]
+  },
+  "resume_08.pdf": {
+    "ok": true,
+    "source": "resume_08.pdf",
+    "data": {
+      "candidate_name": "Tomás Ferreira",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Figma",
+        "Typography",
+        "Branding",
+        "HTML",
+        "CSS"
+      ],
+      "years_of_experience": 7.0,
+      "education": [
+        {
+          "degree": "BA in Graphic Design",
+          "institution": "University of Porto",
+          "year": 2019
+        }
+      ],
+      "strengths": [
+        "Lead brand identity projects",
+        "Design packaging and print campaigns"
+      ],
+      "gaps": []
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "errors": [],
+        "tokens_in": 810,
+        "tokens_out": 103,
+        "seconds": 34.33,
+        "output": "{\"candidate_name\": \"Tomás Ferreira\", \"skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"], \"years_of_experience\": 7, \"education\": [{\"degree\": \"BA in Graphic Design\", \"institution\": \"University of Porto\", \"year\": 2019}], \"strengths\": [\"Lead brand identity projects\", \"Design packaging and print campaigns\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      }
+    ]
+  },
+  "empty.txt": {
+    "ok": false,
+    "source": "empty.txt",
+    "stage": "input",
+    "reason": "file is empty (no text)",
+    "attempts": [],
+    "last_output": null
+  },
+  "empty.txt (forced)": {
+    "ok": false,
+    "source": "empty.txt (forced)",
+    "stage": "validation",
+    "reason": "output failed validation 3 times: skills list must not be empty",
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 637,
+        "tokens_out": 36,
+        "seconds": 9.21,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}",
+        "mode": "full",
+        "raw": null
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 150,
+        "tokens_out": 7,
+        "seconds": 5.89,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}",
+        "mode": "repair",
+        "raw": "{\n  \"skills\": []\n}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "errors": [
+          "skills list must not be empty"
+        ],
+        "tokens_in": 150,
+        "tokens_out": 7,
+        "seconds": 7.27,
+        "output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}",
+        "mode": "repair",
+        "raw": "{\n  \"skills\": []\n}"
+      }
+    ],
+    "last_output": "{\"candidate_name\": null, \"skills\": [], \"years_of_experience\": null, \"education\": [], \"strengths\": [\"No skills mentioned\"], \"gaps\": []}"
+  }
+}

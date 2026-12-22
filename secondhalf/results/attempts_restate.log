@@ -1,0 +1,33 @@
+14:02:21 ===== prompt extract_v3, feedback style 'restate' =====
+14:02:21 --- resume_01.pdf
+14:04:29 [extract] resume_01.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 951 out 188 | 126.68s
+14:07:44 [extract] resume_01.pdf Attempt 2: validation error (output stopped at the 700-token limit (it repeated itself); output is not valid JSON (EOF while parsing a value at line 1 column 3669)) | tokens in 1025 out 700 | 194.93s
+14:10:54 [extract] resume_01.pdf Attempt 3: validation error (output stopped at the 700-token limit (it repeated itself); output is not valid JSON (EOF while parsing a string at line 1 column 3790)) | tokens in 1037 out 700 | 190.76s
+14:10:54 [extract] resume_01.pdf FAILED after 3 attempts
+14:10:54 --- resume_02.pdf
+14:11:51 [extract] resume_02.pdf Attempt 1: success | tokens in 856 out 126 | 55.97s
+14:11:51 --- resume_03.txt
+14:12:36 [extract] resume_03.txt Attempt 1: success | tokens in 827 out 134 | 44.32s
+14:12:36 --- resume_04.pdf
+14:13:34 [extract] resume_04.pdf Attempt 1: validation error (strengths must have at most 3 items) | tokens in 858 out 161 | 58.0s
+14:14:36 [extract] resume_04.pdf Attempt 2: validation error (strengths must have at most 3 items) | tokens in 932 out 161 | 62.06s
+14:15:32 [extract] resume_04.pdf Attempt 3: validation error (strengths must have at most 3 items) | tokens in 932 out 161 | 56.17s
+14:15:32 [extract] resume_04.pdf FAILED after 3 attempts
+14:15:32 --- resume_05.txt
+14:16:25 [extract] resume_05.txt Attempt 1: success | tokens in 899 out 155 | 53.16s
+14:16:25 --- resume_06.pdf (messy resume)
+14:17:11 [extract] resume_06.pdf Attempt 1: validation error (years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items) | tokens in 817 out 149 | 45.58s
+14:18:03 [extract] resume_06.pdf Attempt 2: validation error (years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items) | tokens in 934 out 138 | 52.5s
+14:18:57 [extract] resume_06.pdf Attempt 3: validation error (years_of_experience must be <= 50 (got 2017); strengths must have at most 3 items) | tokens in 934 out 138 | 53.32s
+14:18:57 [extract] resume_06.pdf FAILED after 3 attempts
+14:18:57 --- resume_07.txt
+14:19:34 [extract] resume_07.txt Attempt 1: success | tokens in 803 out 119 | 37.61s
+14:19:34 --- resume_08.pdf
+14:20:10 [extract] resume_08.pdf Attempt 1: success | tokens in 810 out 103 | 35.54s
+14:20:10 --- empty.txt (empty resume)
+14:20:10 [extract] empty.txt rejected before the LLM: file is empty (no text) | 0 tokens
+14:20:10 --- empty.txt forced through the LLM (input check skipped)
+14:20:19 [extract] empty.txt (forced) Attempt 1: validation error (skills list must not be empty) | tokens in 637 out 36 | 8.63s
+14:20:31 [extract] empty.txt (forced) Attempt 2: validation error (skills list must not be empty) | tokens in 692 out 36 | 12.05s
+14:20:43 [extract] empty.txt (forced) Attempt 3: validation error (skills list must not be empty) | tokens in 692 out 36 | 12.59s
+14:20:43 [extract] empty.txt (forced) FAILED after 3 attempts

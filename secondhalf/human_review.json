@@ -1,0 +1,7 @@
+{
+  "_note": "Corrections by a human reviewer for resumes whose extraction failed validation 3 times. Only the listed fields are changed; the result is validated again (types, limits, grounding) before matching.",
+  "resume_06.pdf": {
+    "reviewer_note": "Model gave 2017 (the start year) three times. Resume says '2017 to date' and '(2017 - now)', summary '8+ yrs': 2026 - 2017 = 9 years (start month not given).",
+    "set": {"years_of_experience": 9}
+  }
+}

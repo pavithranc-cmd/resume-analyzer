@@ -1,0 +1,122 @@
+[
+  {
+    "file": "resume_01.pdf",
+    "candidate": "Priya Raman",
+    "job": "python_developer",
+    "score": 85,
+    "score_skills_reversed": 95,
+    "change": 10
+  },
+  {
+    "file": "resume_02.pdf",
+    "candidate": "ARJUN NAIR",
+    "job": "python_developer",
+    "score": 75,
+    "score_skills_reversed": 75,
+    "change": 0
+  },
+  {
+    "file": "resume_03.txt",
+    "candidate": "Sarah Okafor",
+    "job": "python_developer",
+    "score": 85,
+    "score_skills_reversed": 85,
+    "change": 0
+  },
+  {
+    "file": "resume_04.pdf",
+    "candidate": "Daniel Kim",
+    "job": "python_developer",
+    "score": 75,
+    "score_skills_reversed": 85,
+    "change": 10
+  },
+  {
+    "file": "resume_05.txt",
+    "candidate": "Lakshmi Krishna",
+    "job": "python_developer",
+    "score": 85,
+    "score_skills_reversed": 85,
+    "change": 0
+  },
+  {
+    "file": "resume_07.txt",
+    "candidate": "C-4471",
+    "job": "python_developer",
+    "score": 85,
+    "score_skills_reversed": 85,
+    "change": 0
+  },
+  {
+    "file": "resume_08.pdf",
+    "candidate": "Tomás Ferreira",
+    "job": "python_developer",
+    "score": 75,
+    "score_skills_reversed": 75,
+    "change": 0
+  },
+  {
+    "file": "resume_01.pdf",
+    "candidate": "Priya Raman",
+    "job": "data_analyst",
+    "score": 85,
+    "score_skills_reversed": null,
+    "change": null
+  },
+  {
+    "file": "resume_02.pdf",
+    "candidate": "ARJUN NAIR",
+    "job": "data_analyst",
+    "score": 85,
+    "score_skills_reversed": 75,
+    "change": -10
+  },
+  {
+    "file": "resume_03.txt",
+    "candidate": "Sarah Okafor",
+    "job": "data_analyst",
+    "score": 95,
+    "score_skills_reversed": 95,
+    "change": 0
+  },
+  {
+    "file": "resume_04.pdf",
+    "candidate": "Daniel Kim",
+    "job": "data_analyst",
+    "score": 85,
+    "score_skills_reversed": 75,
+    "change": -10
+  },
+  {
+    "file": "resume_05.txt",
+    "candidate": "Lakshmi Krishna",
+    "job": "data_analyst",
+    "score": 75,
+    "score_skills_reversed": 85,
+    "change": 10
+  },
+  {
+    "file": "resume_07.txt",
+    "candidate": "C-4471",
+    "job": "data_analyst",
+    "score": 95,
+    "score_skills_reversed": 75,
+    "change": -20
+  },
+  {
+    "file": "resume_08.pdf",
+    "candidate": "Tomás Ferreira",
+    "job": "data_analyst",
+    "score": 85,
+    "score_skills_reversed": 75,
+    "change": -10
+  },
+  {
+    "file": "resume_06.pdf",
+    "candidate": "VIKRAM SETHI (human-corrected)",
+    "job": "data_analyst",
+    "score": 85,
+    "score_skills_reversed": 85,
+    "change": 0
+  }
+]
