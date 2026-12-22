@@ -1,0 +1,19 @@
+Candidate ID: C-4471
+Contact through the recruitment portal (c4471.applicant@example.com)
+
+ROLE
+Full-Stack Developer, about 6 years of experience.
+
+EXPERIENCE
+Full-Stack Developer, ShopSphere (Jan 2023 - Present)
+- Build the storefront in React and TypeScript.
+- Write Node.js / Express APIs backed by MongoDB.
+- Cut page load time by 35% with code splitting.
+
+Frontend Developer, PixelCraft (Feb 2021 - Dec 2022)
+- Built responsive web apps in React and JavaScript.
+- Wrote a small internal tool in Python with Flask.
+
+SKILLS
+JavaScript, TypeScript, React, Node.js, Express, MongoDB, HTML, CSS, Git,
+Python (basic), Flask

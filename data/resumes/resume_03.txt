@@ -1,0 +1,21 @@
+Sarah Okafor
+Leeds, UK | sarah.okafor@example.com | github.com/sarah-okafor-demo
+
+PROFILE
+Recent MSc Data Science graduate. Looking for a first full-time role in data.
+
+EDUCATION
+MSc Data Science, University of Leeds, 2026
+BSc Mathematics, University of Lagos, 2024
+
+EXPERIENCE
+Data Science Intern, HealthBridge, Leeds (Jun 2025 - Sep 2025)
+- Built a patient no-show prediction model with scikit-learn (0.81 AUC).
+- Wrote SQL queries to pull appointment data.
+
+PROJECTS
+- Sentiment analysis of product reviews with Hugging Face transformers.
+- Interactive Streamlit dashboard of UK house prices.
+
+SKILLS
+Python, pandas, NumPy, scikit-learn, SQL, Matplotlib, Streamlit, Git, statistics

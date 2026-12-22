@@ -1,0 +1,24 @@
+ARJUN NAIR
+Data Analyst | Bengaluru | arjun.nair@example.com
+
+PROFILE
+Data analyst with 3 years of experience turning sales and store data into
+dashboards and decisions.
+
+WORK EXPERIENCE
+Data Analyst, RetailMart Analytics, Bengaluru Apr 2025 - Present
+- Write SQL on PostgreSQL and BigQuery to build weekly sales reports.
+- Built 12 Power BI dashboards used by 40 store managers.
+- Designed and analysed 6 A/B tests on store promotions.
+
+Junior Analyst, Insightly Consulting, Bengaluru Jan 2024 - Mar 2025
+- Cleaned client data in Python (pandas) and Excel.
+- Prepared monthly KPI reports in Excel with pivot tables.
+
+SKILLS
+SQL, Excel, Power BI, Python, pandas, BigQuery, statistics, A/B testing,
+Tableau (basic)
+
+EDUCATION
+B.Com (Hons) - Christ University, Bengaluru, 2023
+Google Data Analytics Professional Certificate, 2023

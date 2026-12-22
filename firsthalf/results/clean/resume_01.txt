@@ -1,0 +1,32 @@
+Priya Raman
+Backend Developer (Python)
+Chennai, India | priya.raman@example.com | +91 90000 00001
+
+SUMMARY
+Backend developer with 6 years of experience building REST APIs and data-heavy
+services in Python. Comfortable owning a service from design to production.
+
+EXPERIENCE
+Senior Software Engineer - Finlytics Pvt Ltd, Chennai Jul 2023 - Present
+- Built and maintain 7 FastAPI microservices that handle 2 million requests a day.
+- Added Redis caching to the pricing API, which cut p95 latency by 40%.
+- Moved deployments to Docker on AWS ECS with GitHub Actions pipelines.
+- Mentor two junior engineers and run the weekly code review.
+
+Software Engineer - CodeNest Solutions, Coimbatore Jan 2021 - Jun 2023
+- Developed REST APIs with Django REST Framework and PostgreSQL.
+- Wrote background jobs with Celery and raised unit-test coverage with pytest
+from 35% to 80%.
+
+SKILLS
+Languages: Python, SQL
+Frameworks: FastAPI, Django, Django REST Framework, Celery
+Data: PostgreSQL, Redis
+DevOps: Docker, AWS (ECS, S3, Lambda), GitHub Actions, Git
+Testing: pytest
+
+EDUCATION
+B.Tech in Computer Science and Engineering - Anna University, Chennai, 2020
+
+CERTIFICATIONS
+AWS Certified Developer - Associate, 2023

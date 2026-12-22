@@ -1,0 +1,24 @@
+DANIEL KIM
+Lead Software Engineer | Seoul, South Korea | daniel.kim@example.com
+
+SUMMARY
+Engineer with over 10 years of experience designing payment systems in Java.
+Led teams of up to 8 engineers.
+
+EXPERIENCE
+Lead Engineer - CloudPay, Seoul Mar 2019 - Present
+- Designed Java / Spring Boot microservices processing 5 million payments a month.
+- Run the services on Kubernetes; introduced Kafka for event streaming.
+- Wrote Python scripts to automate deployment checks.
+- Led a team of 8 engineers; hired 4 of them.
+
+Software Engineer - Telenet Systems, Busan Jan 2016 - Feb 2019
+- Built Java EE services on Oracle Database.
+- Set up Jenkins build pipelines for 15 services.
+
+SKILLS
+Java, Spring Boot, Microservices, Kubernetes, Kafka, Docker, Oracle Database,
+Jenkins, Terraform, Python (scripting)
+
+EDUCATION
+B.S. in Computer Engineering - Seoul National University, 2015

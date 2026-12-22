@@ -1,0 +1,13 @@
+﻿blank.pdf: Error - no text found (blank PDF)
+empty.txt: Error - file is empty (no text)
+resume_01.pdf: 1201 characters, 313 tokens   (raw 1314 chars before cleaning)
+resume_02.pdf: 827 characters, 218 tokens   (raw 893 chars before cleaning)
+resume_03.txt: 684 characters, 189 tokens   (raw 685 chars before cleaning)
+resume_04.pdf: 873 characters, 220 tokens   (raw 989 chars before cleaning)
+resume_05.txt: 1002 characters, 261 tokens   (raw 1003 chars before cleaning)
+resume_06.pdf: 607 characters, 179 tokens   (raw 768 chars before cleaning)
+resume_07.txt: 622 characters, 165 tokens   (raw 623 chars before cleaning)
+resume_08.pdf: 694 characters, 172 tokens   (raw 802 chars before cleaning)
+scanned.pdf: Error - no text found (scanned file)
+
+8 readable, 3 rejected; average 215 tokens per readable resume

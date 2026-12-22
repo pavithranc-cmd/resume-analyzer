@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resume_schema.json",
+  "title": "ResumeData",
+  "description": "Facts extracted from one resume. Every value must be supported by the resume text; missing values are null (scalars) or [] (lists).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["candidate_name", "skills", "years_of_experience", "education", "strengths", "gaps"],
+  "properties": {
+    "candidate_name": {
+      "type": ["string", "null"],
+      "description": "Full name as written. null if the resume gives no name (never guessed from an email)."
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1},
+      "description": "Tools, languages and methods the resume names, one short entry each, e.g. \"Python\", \"Power BI\"."
+    },
+    "years_of_experience": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 50,
+      "description": "Total years of paid work from the job dates ('Present' = Dec 2026). A duration, never a calendar year. null if no dates."
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["degree", "institution", "year"],
+        "properties": {
+          "degree": {"type": "string", "minLength": 1},
+          "institution": {"type": ["string", "null"]},
+          "year": {"type": ["integer", "null"], "minimum": 1950, "maximum": 2030}
+        }
+      },
+      "description": "One item per degree. [] if the resume lists none."
+    },
+    "strengths": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {"type": "string"},
+      "description": "Up to 3 strengths the resume backs with evidence (a result, a number, a responsibility)."
+    },
+    "gaps": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {"type": "string"},
+      "description": "Up to 3 gaps: missing information, unexplained or explained career breaks, things the resume does not show."
+    }
+  }
+}

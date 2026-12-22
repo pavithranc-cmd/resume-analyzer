@@ -1,0 +1,73 @@
+[
+  {
+    "file": "blank.pdf",
+    "ok": false,
+    "error": "no text found (blank PDF)"
+  },
+  {
+    "file": "empty.txt",
+    "ok": false,
+    "error": "file is empty (no text)"
+  },
+  {
+    "file": "resume_01.pdf",
+    "ok": true,
+    "characters": 1201,
+    "tokens": 313,
+    "raw_characters": 1314
+  },
+  {
+    "file": "resume_02.pdf",
+    "ok": true,
+    "characters": 827,
+    "tokens": 218,
+    "raw_characters": 893
+  },
+  {
+    "file": "resume_03.txt",
+    "ok": true,
+    "characters": 684,
+    "tokens": 189,
+    "raw_characters": 685
+  },
+  {
+    "file": "resume_04.pdf",
+    "ok": true,
+    "characters": 873,
+    "tokens": 220,
+    "raw_characters": 989
+  },
+  {
+    "file": "resume_05.txt",
+    "ok": true,
+    "characters": 1002,
+    "tokens": 261,
+    "raw_characters": 1003
+  },
+  {
+    "file": "resume_06.pdf",
+    "ok": true,
+    "characters": 607,
+    "tokens": 179,
+    "raw_characters": 768
+  },
+  {
+    "file": "resume_07.txt",
+    "ok": true,
+    "characters": 622,
+    "tokens": 165,
+    "raw_characters": 623
+  },
+  {
+    "file": "resume_08.pdf",
+    "ok": true,
+    "characters": 694,
+    "tokens": 172,
+    "raw_characters": 802
+  },
+  {
+    "file": "scanned.pdf",
+    "ok": false,
+    "error": "no text found (scanned file)"
+  }
+]

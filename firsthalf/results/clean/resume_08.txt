@@ -1,0 +1,21 @@
+Tomás Ferreira
+Senior Graphic Designer | Porto, Portugal | tomas.ferreira@example.com
+
+ABOUT
+Graphic designer with 7 years of experience in branding and print.
+
+EXPERIENCE
+Senior Designer - Studio Norte, Porto Jan 2022 - Present
+- Lead brand identity projects for 20+ clients, from logo to style guide.
+- Design packaging and print campaigns in Adobe Illustrator and InDesign.
+
+Designer - Ink & Co, Lisbon Jan 2020 - Dec 2021
+- Created social media graphics and posters in Adobe Photoshop.
+- Built simple landing pages in HTML and CSS.
+
+SKILLS
+Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Figma, Typography,
+Branding, HTML, CSS
+
+EDUCATION
+BA in Graphic Design - University of Porto, 2019

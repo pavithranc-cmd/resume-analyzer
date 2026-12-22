@@ -1,0 +1,20 @@
+VIKRAM SETHI
+data engineer || Pune || vikram.s@example.com
+
+SUMMARY :- 8+ yrs exp in data engg. Total Exp - 2017 to date
+building ETL pipe lines & data platforms.
+
+EXPERIENCE
+- Data Engineer @ Quantix Analytics (2017 - now)
+- ETL pipelines in python + Airflow , daily loads into Redshift
+- spark jobs for 3 TB/day click data ; AWS glue catalog
+- reduced nightly load time from 6 hrs to 1.5 hrs
+- development of data quality checks (great expectations)
+
+skills : Pyhton, sql ,pandas,, airflow ; spark| AWS-glue redshift
+
+EDUCATION
+B.E (mech) - VTU - 2016
+
+misc : kafka (basic), docker ,
+linux shell scripting
