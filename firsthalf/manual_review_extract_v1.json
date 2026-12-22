@@ -1,0 +1,24 @@
+{
+  "_rule": "Strengths and gaps, read by hand. Per field: 1 error if the field is the wrong kind of content (bare skill names, placeholders such as 'None', skills listed as gaps, more than 3 items), plus 1 per invented fact.",
+  "resume_01.pdf": {
+    "strengths_gaps_errors": 2,
+    "notes": [
+      "strengths: 17 items, mostly bare skill names ('Python', 'Git' twice), none of the evidence the resume gives (40% latency cut, 35%->80% coverage) -> 1",
+      "gaps: ['None'] is a placeholder, should be [] -> 1"
+    ]
+  },
+  "resume_05.txt": {
+    "strengths_gaps_errors": 1,
+    "notes": [
+      "strengths: a copy of the skills list, misses the 18% forecast improvement -> 1",
+      "gaps: 'Career break (Sep 2019 - Dec 2022)' is correct -> 0"
+    ]
+  },
+  "resume_06.pdf": {
+    "strengths_gaps_errors": 2,
+    "notes": [
+      "strengths: a copy of the skills list, misses '6 hrs to 1.5 hrs' -> 1",
+      "gaps: 'Miscellaneous skills', 'Kafka', 'Docker', 'Linux Shell Scripting' are skills from the misc line, not gaps -> 1"
+    ]
+  }
+}

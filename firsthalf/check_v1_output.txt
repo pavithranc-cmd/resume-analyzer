@@ -1,0 +1,30 @@
+﻿
+=== resume_01.pdf: 1 automatic + 2 by hand = 3 errors
+  x skills repeated (schema says unique): ['Git', 'GitHub Actions', 'Redis']
+  extra skills that are in the resume (not counted): ['AWS ECS', 'AWS S3', 'AWS Lambda']
+  strengths: ['Backend developer', 'Data heavy services', 'FastAPI microservices', 'Django REST Framework', 'Redis caching', 'Unit-test coverage', 'GitHub Actions pipelines', 'Python', 'Django', 'Docker', 'AWS', 'AWS ECS', 'GitHub Actions', 'Git', 'AWS S3', 'AWS Lambda', 'Git']
+  gaps:      ['None']
+  hand: strengths: 17 items, mostly bare skill names ('Python', 'Git' twice), none of the evidence the resume gives (40% latency cut, 35%->80% coverage) -> 1
+  hand: gaps: ['None'] is a placeholder, should be [] -> 1
+
+=== resume_05.txt: 1 automatic + 1 by hand = 2 errors
+  x name: got 'Lakshmi Krishna', expected 'Lakshmi Krishnan'
+  strengths: ['SQL', 'Tableau', 'Excel', 'Google Analytics', 'Python', 'pandas', 'statsmodels', 'forecasting', 'stakeholder communication']
+  gaps:      ['Career break (Sep 2019 - Dec 2022)']
+  hand: strengths: a copy of the skills list, misses the 18% forecast improvement -> 1
+  hand: gaps: 'Career break (Sep 2019 - Dec 2022)' is correct -> 0
+
+=== resume_06.pdf: 7 automatic + 2 by hand = 9 errors
+  x years: got 2017, expected 8-10 (summary says 8+ yrs; dates say 2017 - now (about 9.5-10))
+  x skill missed: Kafka
+  x skill missed: Docker
+  x skill missed: Linux shell scripting
+  x skill missed: Great Expectations
+  x skill missed: ETL
+  x skills merged into one item: 'AWS-GLUE Redshift' = ['AWS Glue', 'Redshift']
+  strengths: ['Python', 'SQL', 'Pandas', 'Airflow', 'Spark', 'AWS-GLUE Redshift']
+  gaps:      ['Miscellaneous skills', 'Kafka', 'Docker', 'Linux Shell Scripting']
+  hand: strengths: a copy of the skills list, misses '6 hrs to 1.5 hrs' -> 1
+  hand: gaps: 'Miscellaneous skills', 'Kafka', 'Docker', 'Linux Shell Scripting' are skills from the misc line, not gaps -> 1
+
+TOTAL errors over 3 resumes (extract_v1): 14

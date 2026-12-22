@@ -5,7 +5,9 @@ Counts errors for the factual fields automatically, using these rules:
   name     1 if wrong or missing
   years    1 if outside the accepted range (or null when dates exist)
   skills   1 per gold skill missed, 1 per skill that is NOT in the resume text
-           (an extra skill that does appear in the resume is listed, not counted)
+           (an extra skill whose words all appear in the resume is listed, not
+           counted), 1 per item that glues several skills together, 1 if any
+           skill is repeated
   education 1 per degree missed, 1 per wrong institution/year, 1 per entry that
            is not a degree in the resume
 Strengths and gaps are judgement calls: they are printed for reading by hand,
@@ -51,20 +53,38 @@ def check(file, gold, out, resume_text):
 
     got = out.get("skills") or []
     got_norm = {norm(s): s for s in got if isinstance(s, str)}
-    matched = set()
+    repeats = sorted({s for s in got if [norm(x) for x in got].count(norm(s)) > 1})
+    if repeats:
+        errors.append(f"skills repeated (schema says unique): {repeats}")
+    matched, missed = set(), []
     for aliases in gold["skills"]:
         hit = [g for g in got_norm if g in {norm(a) for a in aliases}]
         if hit:
             matched.update(hit)
         else:
+            missed.append(aliases)
+    # an item that glues several gold skills together ("AWS-GLUE Redshift")
+    # counts as 1 formatting error, not as several missed skills
+    merged = {}
+    for aliases in missed:
+        holder = next((g for g in got_norm if g not in matched and any(
+            re.search(rf"(?<![a-z]){re.escape(a.lower())}(?![a-z])", got_norm[g].lower())
+            for a in aliases)), None)
+        if holder:
+            merged.setdefault(holder, []).append(aliases[0])
+        else:
             errors.append(f"skill missed: {aliases[0]}")
-    text_norm = norm(resume_text)
+    for g, parts in merged.items():
+        matched.add(g)
+        errors.append(f"skills merged into one item: {got_norm[g]!r} = {parts}")
+    words_in_text = set(re.findall(r"[a-z0-9+#]+", resume_text.lower()))
     extras_ok = []
     for g, original in got_norm.items():
         if g in matched:
             continue
-        if g and g in text_norm:
-            extras_ok.append(original)
+        words = re.findall(r"[a-z0-9+#]+", re.sub(r"\(.*?\)", "", original.lower()))
+        if words and all(w in words_in_text for w in words):
+            extras_ok.append(original)       # e.g. "AWS S3" from "AWS (ECS, S3, Lambda)"
         else:
             errors.append(f"skill not in resume (invented): {original!r}")
 

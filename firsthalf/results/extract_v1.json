@@ -1,11 +1,12 @@
 [
   {
     "file": "resume_01.pdf",
-    "answer": "{\n  \"candidate_name\": \"Priya Raman\",\n  \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"Celery\", \"PostgreSQL\", \"Redis\", \"GitHub Actions\", \"pytest\"],\n  \"years_of_experience\": 6,\n  \"education\": [\n    {\n      \"degree\": \"B.Tech in Computer Science and Engineering\",\n      \"institution\": \"Anna University\",\n      \"year\": 2020\n    }\n  ],\n  \"strengths\": [\"Backend developer\", \"Data heavy services\", \"FastAPI microservices\", \"Docker\", \"GitHub Actions\", \"Python\", \"Redis\", \"Celery\", \"pytest\"],\n  \"gaps\": [\"None\"]\n}",
+    "answer": "{\n  \"candidate_name\": \"Priya Raman\",\n  \"skills\": [\"Python\", \"SQL\", \"FastAPI\", \"Django\", \"Django REST Framework\", \"Redis\", \"Celery\", \"PostgreSQL\", \"Redis\", \"GitHub Actions\", \"pytest\", \"AWS\", \"Docker\", \"AWS ECS\", \"GitHub Actions\", \"Git\", \"AWS S3\", \"AWS Lambda\", \"Git\"],\n  \"years_of_experience\": 6,\n  \"education\": [\n    {\n      \"degree\": \"B.Tech in Computer Science and Engineering\",\n      \"institution\": \"Anna University\",\n      \"year\": 2020\n    }\n  ],\n  \"strengths\": [\n    \"Backend developer\",\n    \"Data heavy services\",\n    \"FastAPI microservices\",\n    \"Django REST Framework\",\n    \"Redis caching\",\n    \"Unit-test coverage\",\n    \"GitHub Actions pipelines\",\n    \"Python\",\n    \"Django\",\n    \"Docker\",\n    \"AWS\",\n    \"AWS ECS\",\n    \"GitHub Actions\",\n    \"Git\",\n    \"AWS S3\",\n    \"AWS Lambda\",\n    \"Git\"\n  ],\n  \"gaps\": [\n    \"None\"\n  ]\n}",
     "complete": true,
     "tokens_in": 643,
-    "tokens_out": 159,
-    "seconds": 252.04,
+    "tokens_cached": 315,
+    "tokens_out": 249,
+    "seconds": 99.38,
     "parsed": {
       "candidate_name": "Priya Raman",
       "skills": [
@@ -19,7 +20,15 @@
         "PostgreSQL",
         "Redis",
         "GitHub Actions",
-        "pytest"
+        "pytest",
+        "AWS",
+        "Docker",
+        "AWS ECS",
+        "GitHub Actions",
+        "Git",
+        "AWS S3",
+        "AWS Lambda",
+        "Git"
       ],
       "years_of_experience": 6,
       "education": [
@@ -33,20 +42,385 @@
         "Backend developer",
         "Data heavy services",
         "FastAPI microservices",
-        "Docker",
-        "GitHub Actions",
+        "Django REST Framework",
+        "Redis caching",
+        "Unit-test coverage",
+        "GitHub Actions pipelines",
         "Python",
-        "Redis",
-        "Celery",
-        "pytest"
+        "Django",
+        "Docker",
+        "AWS",
+        "AWS ECS",
+        "GitHub Actions",
+        "Git",
+        "AWS S3",
+        "AWS Lambda",
+        "Git"
       ],
       "gaps": [
         "None"
       ]
     },
     "schema_errors": [
-      "skills: ['Python', 'SQL', 'FastAPI', 'Django', 'Django REST Framework', 'Redis', 'Celery', 'PostgreSQL', 'Redis', 'GitHub Actions', 'pytest'] has non-unique elements",
-      "strengths: ['Backend developer', 'Data heavy services', 'FastAPI microservices', 'Docker', 'GitHub Actions', 'Python', 'Redis', 'Celery', 'pytest'] is too long"
+      "skills: ['Python', 'SQL', 'FastAPI', 'Django', 'Django REST Framework', 'Redis', 'Celery', 'PostgreSQL', 'Redis', 'GitHub Actions', 'pytest', 'AWS', 'Docker', 'AWS ECS', 'GitHub Actions', 'Git', 'AWS S3', 'AWS Lambda', 'Git'] has non-unique elements",
+      "strengths: ['Backend developer', 'Data heavy services', 'FastAPI microservices', 'Django REST Framework', 'Redis caching', 'Unit-test coverage', 'GitHub Actions pipelines', 'Python', 'Django', 'Docker', 'AWS', 'AWS ECS', 'GitHub Actions', 'Git', 'AWS S3', 'AWS Lambda', 'Git'] is too long"
     ]
+  },
+  {
+    "file": "resume_02.pdf",
+    "answer": "{\n  \"candidate_name\": \"ARJUN NAIR\",\n  \"skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau (basic)\"],\n  \"years_of_experience\": 3,\n  \"education\": [\n    {\n      \"degree\": \"B.Com (Hons)\",\n      \"institution\": \"Christ University\",\n      \"year\": 2023\n    },\n    {\n      \"degree\": \"Google Data Analytics Professional Certificate\",\n      \"institution\": \"Google\",\n      \"year\": 2023\n    }\n  ],\n  \"strengths\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"pandas\", \"BigQuery\", \"statistics\", \"A/B testing\", \"Tableau (basic)\"],\n  \"gaps\": [\"Career breaks\", \"Not mentioned\", \"Not mentioned\"]\n}",
+    "complete": true,
+    "tokens_in": 548,
+    "tokens_cached": 315,
+    "tokens_out": 193,
+    "seconds": 55.81,
+    "parsed": {
+      "candidate_name": "ARJUN NAIR",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "pandas",
+        "BigQuery",
+        "statistics",
+        "A/B testing",
+        "Tableau (basic)"
+      ],
+      "years_of_experience": 3,
+      "education": [
+        {
+          "degree": "B.Com (Hons)",
+          "institution": "Christ University",
+          "year": 2023
+        },
+        {
+          "degree": "Google Data Analytics Professional Certificate",
+          "institution": "Google",
+          "year": 2023
+        }
+      ],
+      "strengths": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Python",
+        "pandas",
+        "BigQuery",
+        "statistics",
+        "A/B testing",
+        "Tableau (basic)"
+      ],
+      "gaps": [
+        "Career breaks",
+        "Not mentioned",
+        "Not mentioned"
+      ]
+    },
+    "schema_errors": [
+      "strengths: ['SQL', 'Excel', 'Power BI', 'Python', 'pandas', 'BigQuery', 'statistics', 'A/B testing', 'Tableau (basic)'] is too long"
+    ]
+  },
+  {
+    "file": "resume_03.txt",
+    "answer": "{\n  \"candidate_name\": \"Sarah Okafor\",\n  \"skills\": [\n    \"Python\",\n    \"pandas\",\n    \"NumPy\",\n    \"scikit-learn\",\n    \"SQL\",\n    \"Matplotlib\",\n    \"Streamlit\",\n    \"Git\",\n    \"statistics\"\n  ],\n  \"years_of_experience\": 3,\n  \"education\": [\n    {\n      \"degree\": \"MSc Data Science\",\n      \"institution\": \"University of Leeds\",\n      \"year\": 2026\n    },\n    {\n      \"degree\": \"BSc Mathematics\",\n      \"institution\": \"University of Lagos\",\n      \"year\": 2024\n    }\n  ],\n  \"strengths\": [\n    \"Python\",\n    \"pandas\",\n    \"NumPy\",\n    \"scikit-learn\",\n    \"SQL\",\n    \"Matplotlib\",\n    \"Streamlit\",\n    \"Git\",\n    \"statistics\"\n  ],\n  \"gaps\": [\n    \"No gap\",\n    \"No gap\",\n    \"No gap\"\n  ]\n}",
+    "complete": true,
+    "tokens_in": 519,
+    "tokens_cached": 315,
+    "tokens_out": 218,
+    "seconds": 59.62,
+    "parsed": {
+      "candidate_name": "Sarah Okafor",
+      "skills": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "SQL",
+        "Matplotlib",
+        "Streamlit",
+        "Git",
+        "statistics"
+      ],
+      "years_of_experience": 3,
+      "education": [
+        {
+          "degree": "MSc Data Science",
+          "institution": "University of Leeds",
+          "year": 2026
+        },
+        {
+          "degree": "BSc Mathematics",
+          "institution": "University of Lagos",
+          "year": 2024
+        }
+      ],
+      "strengths": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "SQL",
+        "Matplotlib",
+        "Streamlit",
+        "Git",
+        "statistics"
+      ],
+      "gaps": [
+        "No gap",
+        "No gap",
+        "No gap"
+      ]
+    },
+    "schema_errors": [
+      "strengths: ['Python', 'pandas', 'NumPy', 'scikit-learn', 'SQL', 'Matplotlib', 'Streamlit', 'Git', 'statistics'] is too long"
+    ]
+  },
+  {
+    "file": "resume_04.pdf",
+    "answer": "{\n  \"candidate_name\": \"Daniel Kim\",\n  \"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"],\n  \"years_of_experience\": 10,\n  \"education\": [\n    {\n      \"degree\": \"B.S. in Computer Engineering\",\n      \"institution\": \"Seoul National University\",\n      \"year\": 2015\n    }\n  ],\n  \"strengths\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Kubernetes\", \"Kafka\", \"Docker\", \"Oracle Database\", \"Jenkins\", \"Terraform\", \"Python (scripting)\"],\n  \"gaps\": [\"Career breaks\", \"Missing information\", \"Things the resume does not show\"]\n}",
+    "complete": true,
+    "tokens_in": 550,
+    "tokens_cached": 315,
+    "tokens_out": 180,
+    "seconds": 51.6,
+    "parsed": {
+      "candidate_name": "Daniel Kim",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Kubernetes",
+        "Kafka",
+        "Docker",
+        "Oracle Database",
+        "Jenkins",
+        "Terraform",
+        "Python (scripting)"
+      ],
+      "years_of_experience": 10,
+      "education": [
+        {
+          "degree": "B.S. in Computer Engineering",
+          "institution": "Seoul National University",
+          "year": 2015
+        }
+      ],
+      "strengths": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Kubernetes",
+        "Kafka",
+        "Docker",
+        "Oracle Database",
+        "Jenkins",
+        "Terraform",
+        "Python (scripting)"
+      ],
+      "gaps": [
+        "Career breaks",
+        "Missing information",
+        "Things the resume does not show"
+      ]
+    },
+    "schema_errors": [
+      "strengths: ['Java', 'Spring Boot', 'Microservices', 'Kubernetes', 'Kafka', 'Docker', 'Oracle Database', 'Jenkins', 'Terraform', 'Python (scripting)'] is too long"
+    ]
+  },
+  {
+    "file": "resume_05.txt",
+    "answer": "{\n  \"candidate_name\": \"Lakshmi Krishna\",\n  \"skills\": [\"SQL\", \"Tableau\", \"Excel\", \"Google Analytics\", \"Python\", \"pandas\", \"statsmodels\", \"forecasting\", \"stakeholder communication\"],\n  \"years_of_experience\": 7,\n  \"education\": [\n    {\n      \"degree\": \"MBA (Marketing)\",\n      \"institution\": \"Symbiosis Institute\",\n      \"year\": 2016\n    },\n    {\n      \"degree\": \"BSc Statistics\",\n      \"institution\": \"University of Madras\",\n      \"year\": 2014\n    }\n  ],\n  \"strengths\": [\n    \"SQL\",\n    \"Tableau\",\n    \"Excel\",\n    \"Google Analytics\",\n    \"Python\",\n    \"pandas\",\n    \"statsmodels\",\n    \"forecasting\",\n    \"stakeholder communication\"\n  ],\n  \"gaps\": [\n    \"Career break (Sep 2019 - Dec 2022)\"\n  ]\n}",
+    "complete": true,
+    "tokens_in": 591,
+    "tokens_cached": 315,
+    "tokens_out": 215,
+    "seconds": 66.29,
+    "parsed": {
+      "candidate_name": "Lakshmi Krishna",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Excel",
+        "Google Analytics",
+        "Python",
+        "pandas",
+        "statsmodels",
+        "forecasting",
+        "stakeholder communication"
+      ],
+      "years_of_experience": 7,
+      "education": [
+        {
+          "degree": "MBA (Marketing)",
+          "institution": "Symbiosis Institute",
+          "year": 2016
+        },
+        {
+          "degree": "BSc Statistics",
+          "institution": "University of Madras",
+          "year": 2014
+        }
+      ],
+      "strengths": [
+        "SQL",
+        "Tableau",
+        "Excel",
+        "Google Analytics",
+        "Python",
+        "pandas",
+        "statsmodels",
+        "forecasting",
+        "stakeholder communication"
+      ],
+      "gaps": [
+        "Career break (Sep 2019 - Dec 2022)"
+      ]
+    },
+    "schema_errors": [
+      "strengths: ['SQL', 'Tableau', 'Excel', 'Google Analytics', 'Python', 'pandas', 'statsmodels', 'forecasting', 'stakeholder communication'] is too long"
+    ]
+  },
+  {
+    "file": "resume_06.pdf",
+    "answer": "{\n  \"candidate_name\": \"Vikram Sethi\",\n  \"skills\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-GLUE Redshift\"],\n  \"years_of_experience\": 2017,\n  \"education\": [\n    {\n      \"degree\": \"B.E (Mech)\",\n      \"institution\": \"VTU\",\n      \"year\": 2016\n    }\n  ],\n  \"strengths\": [\"Python\", \"SQL\", \"Pandas\", \"Airflow\", \"Spark\", \"AWS-GLUE Redshift\"],\n  \"gaps\": [\"Miscellaneous skills\", \"Kafka\", \"Docker\", \"Linux Shell Scripting\"]\n}",
+    "complete": true,
+    "tokens_in": 509,
+    "tokens_cached": 315,
+    "tokens_out": 148,
+    "seconds": 43.01,
+    "parsed": {
+      "candidate_name": "Vikram Sethi",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Airflow",
+        "Spark",
+        "AWS-GLUE Redshift"
+      ],
+      "years_of_experience": 2017,
+      "education": [
+        {
+          "degree": "B.E (Mech)",
+          "institution": "VTU",
+          "year": 2016
+        }
+      ],
+      "strengths": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Airflow",
+        "Spark",
+        "AWS-GLUE Redshift"
+      ],
+      "gaps": [
+        "Miscellaneous skills",
+        "Kafka",
+        "Docker",
+        "Linux Shell Scripting"
+      ]
+    },
+    "schema_errors": [
+      "gaps: ['Miscellaneous skills', 'Kafka', 'Docker', 'Linux Shell Scripting'] is too long",
+      "strengths: ['Python', 'SQL', 'Pandas', 'Airflow', 'Spark', 'AWS-GLUE Redshift'] is too long",
+      "years_of_experience: 2017 is greater than the maximum of 50"
+    ]
+  },
+  {
+    "file": "resume_07.txt",
+    "answer": "{\n  \"candidate_name\": \"C-4471\",\n  \"skills\": [\n    \"JavaScript\",\n    \"TypeScript\",\n    \"React\",\n    \"Node.js\",\n    \"Express\",\n    \"MongoDB\",\n    \"HTML\",\n    \"CSS\",\n    \"Git\",\n    \"Python (basic)\"\n  ],\n  \"years_of_experience\": 6,\n  \"education\": [\n    {\n      \"degree\": \"Frontend Developer, PixelCraft\",\n      \"institution\": \"PixelCraft\",\n      \"year\": 2021\n    },\n    {\n      \"degree\": \"Full-Stack Developer, ShopSphere\",\n      \"institution\": \"ShopSphere\",\n      \"year\": 2023\n    }\n  ],\n  \"strengths\": [\n    \"JavaScript\",\n    \"TypeScript\",\n    \"React\",\n    \"Node.js\",\n    \"Express\",\n    \"MongoDB\",\n    \"HTML\",\n    \"CSS\",\n    \"Git\",\n    \"Python (basic)\"\n  ],\n  \"gaps\": [\n    \"Frontend Developer, PixelCraft\",\n    \"Frontend Developer, PixelCraft\"\n  ]\n}",
+    "complete": true,
+    "tokens_in": 495,
+    "tokens_cached": 315,
+    "tokens_out": 231,
+    "seconds": 57.83,
+    "parsed": {
+      "candidate_name": "C-4471",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "Git",
+        "Python (basic)"
+      ],
+      "years_of_experience": 6,
+      "education": [
+        {
+          "degree": "Frontend Developer, PixelCraft",
+          "institution": "PixelCraft",
+          "year": 2021
+        },
+        {
+          "degree": "Full-Stack Developer, ShopSphere",
+          "institution": "ShopSphere",
+          "year": 2023
+        }
+      ],
+      "strengths": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "Git",
+        "Python (basic)"
+      ],
+      "gaps": [
+        "Frontend Developer, PixelCraft",
+        "Frontend Developer, PixelCraft"
+      ]
+    },
+    "schema_errors": [
+      "strengths: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS', 'Git', 'Python (basic)'] is too long"
+    ]
+  },
+  {
+    "file": "resume_08.pdf",
+    "answer": "{\n  \"candidate_name\": \"Tomás Ferreira\",\n  \"skills\": [\"Adobe Photoshop\", \"Adobe Illustrator\", \"Adobe InDesign\", \"Figma\", \"Typography\", \"Branding\", \"HTML\", \"CSS\"],\n  \"years_of_experience\": 7,\n  \"education\": [{\"degree\": \"BA in Graphic Design\", \"institution\": \"University of Porto\", \"year\": 2019}],\n  \"strengths\": [\"Branding\", \"Designing\", \"Graphic Design\"],\n  \"gaps\": [\"None\"]\n}",
+    "complete": true,
+    "tokens_in": 502,
+    "tokens_cached": 315,
+    "tokens_out": 111,
+    "seconds": 35.79,
+    "parsed": {
+      "candidate_name": "Tomás Ferreira",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Figma",
+        "Typography",
+        "Branding",
+        "HTML",
+        "CSS"
+      ],
+      "years_of_experience": 7,
+      "education": [
+        {
+          "degree": "BA in Graphic Design",
+          "institution": "University of Porto",
+          "year": 2019
+        }
+      ],
+      "strengths": [
+        "Branding",
+        "Designing",
+        "Graphic Design"
+      ],
+      "gaps": [
+        "None"
+      ]
+    },
+    "schema_errors": []
   }
 ]

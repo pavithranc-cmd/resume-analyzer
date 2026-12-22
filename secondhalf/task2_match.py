@@ -29,10 +29,12 @@ candidates = {name: r["data"] for name, r in validated.items()
 
 
 def match_messages(profile, job_text):
+    # The job description sits in the system message: it is the same for all
+    # candidates, so its KV cache is computed once per job (prompt caching).
     return [
-        {"role": "system", "content": load_prompt("match_v1")},
+        {"role": "system", "content": load_prompt("match_v1") +
+            f"\n\n<job_description>\n{job_text.strip()}\n</job_description>"},
         {"role": "user", "content":
-            f"<job_description>\n{job_text}\n</job_description>\n\n"
             f"<candidate_profile>\n{json.dumps(profile, ensure_ascii=False)}\n"
             f"</candidate_profile>"},
     ]

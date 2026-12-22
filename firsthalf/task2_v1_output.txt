@@ -1,0 +1,20 @@
+﻿resume_01.pdf: 2 schema error(s) | in 643 out 249 tokens | 99.38s
+    - skills: ['Python', 'SQL', 'FastAPI', 'Django', 'Django REST Framework', 'Redis', 'Celery', 'PostgreSQL', 'Redis', 'GitHub Actions', 'pytest', 'AWS', 'Docker', 'AWS ECS', 'GitHub Actions', 'Git', 'AWS S3', 'AWS Lambda', 'Git'] has non-unique elements
+    - strengths: ['Backend developer', 'Data heavy services', 'FastAPI microservices', 'Django REST Framework', 'Redis caching', 'Unit-test coverage', 'GitHub Actions pipelines', 'Python', 'Django', 'Docker', 'AWS', 'AWS ECS', 'GitHub Actions', 'Git', 'AWS S3', 'AWS Lambda', 'Git'] is too long
+resume_02.pdf: 1 schema error(s) | in 548 out 193 tokens | 55.81s
+    - strengths: ['SQL', 'Excel', 'Power BI', 'Python', 'pandas', 'BigQuery', 'statistics', 'A/B testing', 'Tableau (basic)'] is too long
+resume_03.txt: 1 schema error(s) | in 519 out 218 tokens | 59.62s
+    - strengths: ['Python', 'pandas', 'NumPy', 'scikit-learn', 'SQL', 'Matplotlib', 'Streamlit', 'Git', 'statistics'] is too long
+resume_04.pdf: 1 schema error(s) | in 550 out 180 tokens | 51.6s
+    - strengths: ['Java', 'Spring Boot', 'Microservices', 'Kubernetes', 'Kafka', 'Docker', 'Oracle Database', 'Jenkins', 'Terraform', 'Python (scripting)'] is too long
+resume_05.txt: 1 schema error(s) | in 591 out 215 tokens | 66.29s
+    - strengths: ['SQL', 'Tableau', 'Excel', 'Google Analytics', 'Python', 'pandas', 'statsmodels', 'forecasting', 'stakeholder communication'] is too long
+resume_06.pdf: 3 schema error(s) | in 509 out 148 tokens | 43.01s
+    - gaps: ['Miscellaneous skills', 'Kafka', 'Docker', 'Linux Shell Scripting'] is too long
+    - strengths: ['Python', 'SQL', 'Pandas', 'Airflow', 'Spark', 'AWS-GLUE Redshift'] is too long
+    - years_of_experience: 2017 is greater than the maximum of 50
+resume_07.txt: 1 schema error(s) | in 495 out 231 tokens | 57.83s
+    - strengths: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS', 'Git', 'Python (basic)'] is too long
+resume_08.pdf: schema OK | in 502 out 111 tokens | 35.79s
+
+extract_v1: 1/8 outputs match the schema; tokens in 4357, out 1545; 469s total
