@@ -1,0 +1,123 @@
+{
+  "succeeded": 4,
+  "failed": 1,
+  "results": [
+    {
+      "filename": "resume_01.pdf",
+      "status_code": 200,
+      "result": {
+        "candidate_name": "Priya Raman",
+        "score": 78,
+        "matched_skills": [
+          "Python",
+          "SQL databases"
+        ],
+        "missing_skills": [
+          "Git"
+        ],
+        "reasoning": "Canned answer from the fake LLM used in tests.",
+        "usage": {
+          "model": "fake-model",
+          "llm_calls": 2,
+          "input_tokens": 1600,
+          "output_tokens": 200,
+          "total_tokens": 1800,
+          "estimated_cost_usd": 0.00026
+        },
+        "request_id": "60ecf8eebe72"
+      }
+    },
+    {
+      "filename": "resume_02.pdf",
+      "status_code": 200,
+      "result": {
+        "candidate_name": "ARJUN NAIR",
+        "score": 78,
+        "matched_skills": [
+          "Python",
+          "SQL databases"
+        ],
+        "missing_skills": [
+          "Git"
+        ],
+        "reasoning": "Canned answer from the fake LLM used in tests.",
+        "usage": {
+          "model": "fake-model",
+          "llm_calls": 2,
+          "input_tokens": 1600,
+          "output_tokens": 200,
+          "total_tokens": 1800,
+          "estimated_cost_usd": 0.00026
+        },
+        "request_id": "60ecf8eebe72"
+      }
+    },
+    {
+      "filename": "scanned.pdf",
+      "status_code": 422,
+      "error": {
+        "code": "unreadable_resume",
+        "message": "The resume could not be read: no text found (scanned file)."
+      }
+    },
+    {
+      "filename": "resume_05.txt",
+      "status_code": 200,
+      "result": {
+        "candidate_name": "LAKSHMI KRISHNAN",
+        "score": 78,
+        "matched_skills": [
+          "Python",
+          "SQL databases"
+        ],
+        "missing_skills": [
+          "Git"
+        ],
+        "reasoning": "Canned answer from the fake LLM used in tests.",
+        "usage": {
+          "model": "fake-model",
+          "llm_calls": 2,
+          "input_tokens": 1600,
+          "output_tokens": 200,
+          "total_tokens": 1800,
+          "estimated_cost_usd": 0.00026
+        },
+        "request_id": "60ecf8eebe72"
+      }
+    },
+    {
+      "filename": "resume_01.pdf",
+      "status_code": 200,
+      "result": {
+        "candidate_name": "Priya Raman",
+        "score": 78,
+        "matched_skills": [
+          "Python",
+          "SQL databases"
+        ],
+        "missing_skills": [
+          "Git"
+        ],
+        "reasoning": "Canned answer from the fake LLM used in tests.",
+        "usage": {
+          "model": "fake-model",
+          "llm_calls": 2,
+          "input_tokens": 1600,
+          "output_tokens": 200,
+          "total_tokens": 1800,
+          "estimated_cost_usd": 0.00026
+        },
+        "request_id": "60ecf8eebe72"
+      }
+    }
+  ],
+  "usage": {
+    "model": "fake-model",
+    "llm_calls": 8,
+    "input_tokens": 6400,
+    "output_tokens": 800,
+    "total_tokens": 7200,
+    "estimated_cost_usd": 0.00104
+  },
+  "request_id": "60ecf8eebe72"
+}

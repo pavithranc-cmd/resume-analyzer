@@ -1,0 +1,28 @@
+LAKSHMI KRISHNAN
+Business Data Analyst | Hyderabad | lakshmi.k@example.com
+
+SUMMARY
+Analyst with 7 years of analytics experience across marketing and energy.
+Returned to work in 2023 after a career break.
+
+EXPERIENCE
+Business Data Analyst - GreenGrid Energy, Hyderabad (Jan 2023 - Present)
+* Build Tableau dashboards on energy demand for the operations team.
+* Forecast monthly demand in Python (pandas, statsmodels); error down 18%.
+* Present findings to senior stakeholders every month.
+
+Career break (Sep 2019 - Dec 2022)
+* Full-time caregiver for a family member.
+* Completed online courses in SQL and Tableau.
+
+Marketing Analyst - BrightAds, Chennai (Jun 2016 - Aug 2019)
+* Reported campaign results with Google Analytics and Excel.
+* Wrote basic SQL queries for campaign data.
+
+SKILLS
+SQL, Tableau, Excel, Google Analytics, Python, pandas, statsmodels, forecasting,
+stakeholder communication
+
+EDUCATION
+MBA (Marketing) - Symbiosis Institute, Pune, 2016
+BSc Statistics - University of Madras, 2014
