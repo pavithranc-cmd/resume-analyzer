@@ -1,6 +1,6 @@
 """AI Resume Analyzer API (Week 4, Part 3).
 
-Run:  python -m uvicorn app:app --port 8001     then open /docs
+Run:  python -m uvicorn app:app --port 8001     then open http://localhost:8001
 """
 import asyncio
 import contextvars
@@ -12,12 +12,12 @@ from pathlib import Path
 
 from fastapi import FastAPI, File, Form, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 from starlette.exceptions import HTTPException
 
 import pipeline
-from config import load_settings
+from config import ROOT, load_settings
 from errors import ApiError
 from llm_client import make_client
 from resume_reader import ResumeReadError, clean_resume_text, read_resume_bytes
@@ -276,6 +276,12 @@ async def _analyze_text(client, text, job, usage):
 
 
 # ----------------------------------------------------------------- endpoints
+@app.get("/", include_in_schema=False)
+async def home():
+    """The web page. It uses the same endpoints as /docs."""
+    return FileResponse(ROOT / "static" / "index.html")
+
+
 @app.get("/health", response_model=HealthResponse)
 async def health():
     """Is the service up and configured? Does not call the LLM."""

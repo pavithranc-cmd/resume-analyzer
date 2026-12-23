@@ -1,0 +1,13 @@
+OMAR HADDAD
+mobile developer / Amman / omar.h@example.com
+
+Exp - 2019 to date
+- mobile dev @ Tamra Apps (2019 - now)
+- flutter apps for 3 retail clients, 200k installs
+- rest api integration, push notifications with firebase
+- app start time down from 4 sec to 1.8 sec
+
+skills : flutter, dart ,, firebase ; kotlin| swift , sqlite, git
+
+EDUCATION
+BSc computer science - University of Jordan - 2018

@@ -5,3 +5,4 @@ logs/
 .pytest_cache/
 .coverage
 htmlcov/
+api/results/server_log.txt
