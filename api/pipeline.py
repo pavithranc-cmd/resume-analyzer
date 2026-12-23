@@ -20,7 +20,7 @@ def _prompt(name):
     return (ROOT / "prompts" / f"{name}.md").read_text(encoding="utf-8").strip()
 
 
-EXTRACT, MATCH, REPAIR = _prompt("extract_v3"), _prompt("match_v2"), _prompt("repair_v1")
+MATCH, REPAIR = _prompt("match_v2"), _prompt("repair_v1")
 
 
 class Usage:
@@ -97,21 +97,37 @@ def _as_dict(text):
     return obj if isinstance(obj, dict) else None
 
 
-async def analyze(client, settings, usage, resume_text, job_description):
+def extract_prompt(name, today=None):
+    """The prompt with today's date filled in. v4's worked example uses {year-4}."""
+    today = today or date.today()
+    return (_prompt(name).replace("{today}", f"{today:%B %Y}")
+            .replace("{year-4}", str(today.year - 4)).replace("{year}", str(today.year)))
+
+
+async def extract(client, settings, usage, resume_text):
     source = f"<resume>\n{resume_text}\n</resume>"
-    resume = await _ask_validated(
+    return await _ask_validated(
         client, settings, usage, "extract",
-        [{"role": "system", "content": EXTRACT.replace("{today}", f"{date.today():%B %Y}")},
+        [{"role": "system", "content": extract_prompt(settings.extract_prompt)},
          {"role": "user", "content": source}],
         source, ResumeData, 700, context={"resume_text": resume_text})
+
+
+async def score(client, settings, usage, resume, job_description):
+    """The matcher gets a blind profile: no name, no gaps."""
     profile = json.dumps(resume.model_dump(include=PROFILE_FIELDS), ensure_ascii=False)
     job = f"<job_description>\n{job_description}\n</job_description>"
     candidate = f"<candidate_profile>\n{profile}\n</candidate_profile>"
-    match = await _ask_validated(
+    return await _ask_validated(
         client, settings, usage, "match",
         [{"role": "system", "content": f"{MATCH}\n\n{job}"},
          {"role": "user", "content": candidate}],
         f"{job}\n\n{candidate}", MatchResult, 400)
+
+
+async def analyze(client, settings, usage, resume_text, job_description):
+    resume = await extract(client, settings, usage, resume_text)
+    match = await score(client, settings, usage, resume, job_description)
     return {"candidate_name": resume.candidate_name, "score": match.score,
             "matched_skills": match.matched_skills, "missing_skills": match.missing_skills,
             "reasoning": match.reasoning}

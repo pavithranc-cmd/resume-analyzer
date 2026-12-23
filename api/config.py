@@ -13,6 +13,7 @@ class Settings(BaseModel):
     # SecretStr prints as '**********', so the key cannot slip into a log line
     # or an error message by accident.
     api_key: SecretStr
+    extract_prompt: str = Field(pattern=r"^extract_v\d+$")
     base_url: str
     model: str
     reasoning_effort: str | None
@@ -42,6 +43,7 @@ def load_settings():
     return Settings(
         provider=provider,
         api_key=env("OPENAI_API_KEY", ""),
+        extract_prompt=env("EXTRACT_PROMPT", "extract_v3"),
         base_url=env("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/"),
         model="Qwen/Qwen2.5-0.5B-Instruct" if local else env("LLM_MODEL", "gpt-6-luna"),
         reasoning_effort=env("LLM_REASONING_EFFORT"),

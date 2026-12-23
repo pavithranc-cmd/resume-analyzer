@@ -1,0 +1,14 @@
+{
+  "_rule": "name: null = the resume has no name. years: accepted range, from the job dates (Present = Dec 2026) and the total the resume states. resume_01, 05, 06 as in Part 1's gold.json.",
+  "resume_01.pdf": {"name": "Priya Raman", "years": [5.5, 6.5]},
+  "resume_02.pdf": {"name": "Arjun Nair", "years": [2.5, 3.5]},
+  "resume_03.txt": {"name": "Sarah Okafor", "years": [0.2, 0.5]},
+  "resume_04.pdf": {"name": "Daniel Kim", "years": [10, 11]},
+  "resume_05.txt": {"name": "Lakshmi Krishnan", "years": [6.5, 7.5]},
+  "resume_06.pdf": {"name": "Vikram Sethi", "years": [8, 10]},
+  "resume_07.txt": {"name": null, "years": [5.5, 6.5]},
+  "resume_08.pdf": {"name": "Tomás Ferreira", "years": [6.5, 7.5]},
+  "holdout_01.txt": {"name": "Meera Pillai", "years": [4.5, 5.5]},
+  "holdout_02.txt": {"name": "Omar Haddad", "years": [6.5, 8]},
+  "holdout_03.txt": {"name": "Grace Mwangi", "years": [3.5, 4.5]}
+}

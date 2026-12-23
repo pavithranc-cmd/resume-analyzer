@@ -5,8 +5,10 @@ A web API around the Day 4 pipeline: read resume → extract (Pydantic check, re
 | File | What it does |
 |---|---|
 | `app.py` | Endpoints, input checks, error responses, request id and logging |
+| `static/index.html` | Web page at `/`: upload or paste, score, skills, comparison of several resumes |
 | `pipeline.py` | Extract → validate/repair → match; adds up tokens and cost |
 | `llm_client.py` | LLM call with timeout and retries: `openai` (any compatible API) or `local` (Qwen2.5-0.5B) |
+| `prompts/extract_v3.md`, `extract_v4.md` | Extraction prompts; choose with `EXTRACT_PROMPT` in `.env` (default v3) |
 | `errors.py` | Every LLM failure with its status code and friendly message |
 | `config.py`, `.env.example` | Settings and API key from `.env` (git-ignored) |
 | `models.py`, `resume_reader.py`, `local_llm.py`, `json_prefix.py`, `prompts/` | From Day 4. Changes: uploads are read in memory, the local model can be stopped, the prompt uses today's date |
@@ -20,7 +22,7 @@ From this folder:
 ..\..\venv\Scripts\python.exe -m uvicorn app:app --port 8001
 ```
 
-Then open http://localhost:8001/docs. To use a hosted model, set `LLM_PROVIDER=openai` and `OPENAI_API_KEY` in `.env`.
+Wait for `Uvicorn running on ...` (the local model can take a few minutes to load), then open http://localhost:8001 for the web page or http://localhost:8001/docs for the API docs. To use a hosted model, set `LLM_PROVIDER=openai` and `OPENAI_API_KEY` in `.env`.
 
 ```powershell
 curl.exe http://localhost:8001/analyze -F "resume_file=@samples/resume_01.pdf" -F "job_description=<samples/python_developer.md"

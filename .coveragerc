@@ -1,0 +1,10 @@
+[run]
+# Only the code of the service and the metric. Left out: local_llm.py (loads
+# the real model, replaced by a mock) and Part 3's own HTTP test scripts.
+source =
+    api
+    evaluation
+omit =
+    api/local_llm.py
+    api/tests/*
+    evaluation/run_model.py

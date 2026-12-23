@@ -1,0 +1,18 @@
+{
+  "_rule": "Expected = every tool, language or method in the SKILLS section, plus tools named elsewhere in the resume. Each entry lists accepted spellings. 'optional' = in the resume but debatable: neither rewarded nor punished. resume_01, 05 and 06 reuse Part 1's data/gold.json; the others and the holdout set were written by hand from the resume text on Day 5, before extract_v4 was run.",
+  "golden": {
+    "resume_01.pdf": {"expected": [["Python"], ["SQL"], ["FastAPI"], ["Django"], ["Django REST Framework", "DRF"], ["Celery"], ["PostgreSQL", "Postgres"], ["Redis"], ["Docker"], ["AWS", "Amazon Web Services"], ["GitHub Actions"], ["Git"], ["pytest"]], "optional": ["ECS", "S3", "Lambda", "AWS ECS", "AWS S3", "AWS Lambda", "REST APIs"]},
+    "resume_02.pdf": {"expected": [["SQL"], ["Excel"], ["Power BI"], ["Python"], ["pandas"], ["BigQuery"], ["statistics"], ["A/B testing", "A/B tests"], ["Tableau"], ["PostgreSQL", "Postgres"]], "optional": ["pivot tables"]},
+    "resume_03.txt": {"expected": [["Python"], ["pandas"], ["NumPy"], ["scikit-learn"], ["SQL"], ["Matplotlib"], ["Streamlit"], ["Git"], ["statistics"], ["Hugging Face transformers", "Hugging Face", "transformers"]], "optional": ["sentiment analysis"]},
+    "resume_04.pdf": {"expected": [["Java"], ["Spring Boot"], ["Microservices"], ["Kubernetes"], ["Kafka"], ["Docker"], ["Oracle Database", "Oracle"], ["Jenkins"], ["Terraform"], ["Python"], ["Java EE"]], "optional": ["event streaming"]},
+    "resume_05.txt": {"expected": [["SQL"], ["Tableau"], ["Excel"], ["Google Analytics"], ["Python"], ["pandas"], ["statsmodels"], ["forecasting"], ["stakeholder communication"]], "optional": []},
+    "resume_06.pdf": {"expected": [["Python", "Pyhton"], ["SQL"], ["pandas"], ["Airflow"], ["Spark", "Apache Spark"], ["AWS Glue", "Glue"], ["Redshift", "Amazon Redshift", "AWS Redshift"], ["Kafka"], ["Docker"], ["Linux shell scripting", "shell scripting", "Linux"], ["Great Expectations"], ["ETL", "ETL pipelines"]], "optional": ["data quality checks"]},
+    "resume_07.txt": {"expected": [["JavaScript"], ["TypeScript"], ["React"], ["Node.js", "Node"], ["Express"], ["MongoDB"], ["HTML"], ["CSS"], ["Git"], ["Python"], ["Flask"]], "optional": ["code splitting"]},
+    "resume_08.pdf": {"expected": [["Adobe Photoshop", "Photoshop"], ["Adobe Illustrator", "Illustrator"], ["Adobe InDesign", "InDesign"], ["Figma"], ["Typography"], ["Branding"], ["HTML"], ["CSS"]], "optional": ["brand identity", "packaging", "print"]}
+  },
+  "holdout": {
+    "holdout_01.txt": {"expected": [["Azure"], ["Terraform"], ["Docker"], ["Kubernetes"], ["Helm"], ["Azure DevOps"], ["Jenkins"], ["Bash"], ["Python"], ["Prometheus"], ["Grafana"]], "optional": ["AKS", "Azure AKS", "Azure Functions", "Functions", "Azure Kubernetes Service", "monitoring", "CI/CD"]},
+    "holdout_02.txt": {"expected": [["Flutter"], ["Dart"], ["Firebase"], ["Kotlin"], ["Swift"], ["SQLite"], ["Git"]], "optional": ["REST API", "REST API integration", "push notifications"]},
+    "holdout_03.txt": {"expected": [["SEO"], ["Google Ads"], ["Google Analytics"], ["Mailchimp"], ["Looker Studio"], ["Canva"], ["copywriting"], ["Excel"]], "optional": ["email campaigns"]}
+  }
+}

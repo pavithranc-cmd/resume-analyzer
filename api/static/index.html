@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Resume Analyzer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%2310223a'/><path d='M9 10h14M9 16h8' stroke='white' stroke-width='2.6' stroke-linecap='round'/><path d='M14 22l3 3 7-8' fill='none' stroke='%234fb3e8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root {
+  color-scheme: light dark;
+  --ground: #f3f6f8; --band: #4fb3e8; --on-band: #10223a; --sheet: #ffffff; --field: #f5f9fc; --ink: #10223a; --soft: #4d5f77;
+  --line: #dbe4ec; --control: #75879c; --action: #10223a; --action-hover: #24446d; --on-action: #ffffff; --link: #0b5f94;
+  --mark: #4fb3e8; --has: #d6effc; --on-has: #0b3350; --gap: #c24e00; --bad: #b3261e; --bad-bg: #fdeceb;
+  --shadow: 0 1px 2px rgb(16 34 58 / .08), 0 12px 32px rgb(16 34 58 / .10);
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0b1726; --band: #124a6c; --on-band: #f0f8fd; --sheet: #14253a; --field: #0f1d2f; --ink: #edf4fa; --soft: #a5b6c9;
+    --line: #29405a; --control: #7489a1; --action: #6cc4f2; --action-hover: #97d6f7; --on-action: #0b1f33; --link: #8bd0f5;
+    --mark: #6cc4f2; --has: #164a69; --on-has: #e2f4fe; --gap: #ffa666; --bad: #ffb0a8; --bad-bg: #3a1c20;
+    --shadow: 0 12px 32px rgb(0 0 0 / .3);
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1rem/1.55 var(--font); }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 32px) 48px; }
+h1, h2, h3, p { margin: 0; }
+h2 { font: 650 1.25rem/1.3 var(--display); }
+h3 { font: 600 1rem/1.4 var(--font); }
+.soft { color: var(--soft); }
+.small { font-size: .875rem; }
+button, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; }
+
+.band { background: var(--band); color: var(--on-band); padding-bottom: 104px; }
+.band .wrap { padding-bottom: 0; }
+.band .soft { color: inherit; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 20px 0; }
+.brand { display: flex; align-items: center; gap: 10px; font: 650 1.125rem/1.3 var(--display); margin-right: auto; }
+.brand svg { width: 32px; height: 32px; }
+header a { color: inherit; text-underline-offset: 3px; }
+#health::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-right: .5em;
+  border-radius: 50%; border: 2px solid currentColor; }
+#health.ok::before { background: currentColor; }
+#health.down::before { background: none; }
+
+main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: stretch; margin-top: -72px; }
+.intro { padding: 20px 0 8px; }
+h1 { font: 680 clamp(2rem, 4vw, 3rem)/1.08 var(--display); letter-spacing: -.025em; text-wrap: balance; }
+.intro p { margin-top: 10px; max-width: 62ch; font-size: 1.0625rem; }
+.sheet { background: var(--sheet); border-radius: 20px; box-shadow: var(--shadow); padding: clamp(20px, 2.6vw, 32px); }
+form { display: grid; gap: 24px; align-content: start; }
+.row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+
+.switch { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--ground); }
+.switch label { position: relative; }
+.switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.switch span { display: block; padding: 5px 14px; border-radius: 8px; font-size: .875rem; }
+.switch input:checked + span { background: var(--action); color: var(--on-action); font-weight: 600; }
+.switch input:focus-visible + span { outline: 3px solid var(--action); }
+
+.drop { position: relative; display: grid; justify-items: center; gap: 2px; padding: 30px 16px; text-align: center;
+  border: 2px dashed var(--control); border-radius: 12px; background: var(--field); transition: border-color .15s, background .15s; }
+.drop:hover, .drop.over { border-color: var(--action); }
+.drop.over { background: color-mix(in srgb, var(--action) 10%, var(--field)); }
+.drop:focus-within { outline: 3px solid var(--action); outline-offset: 2px; }
+.drop input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.drop strong { color: var(--link); }
+.drop svg { width: 36px; height: 36px; margin-bottom: 8px; color: var(--link); }
+.files { list-style: none; margin: 10px 0 0; padding: 0; }
+.files li { display: flex; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.files .name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+::placeholder { color: var(--soft); opacity: 1; }
+textarea { display: block; width: 100%; min-height: 144px; resize: vertical; padding: 12px 14px;
+  border: 1px solid var(--control); border-radius: 12px; background: var(--field); }
+.link { border: 0; background: none; padding: 5px 2px; color: var(--link); font-size: .875rem; text-decoration: underline; text-underline-offset: 3px; }
+.go { border: 0; border-radius: 12px; padding: 14px 20px; font-weight: 650; background: var(--action); color: var(--on-action); transition: background .15s; }
+.go:hover { background: var(--action-hover); }
+.go:disabled { opacity: .6; cursor: progress; }
+
+.empty { min-height: 420px; display: grid; align-content: center; gap: 22px; }
+.ghost { display: grid; gap: 14px; max-width: 420px; }
+.ghost i { height: 10px; border-radius: 3px; background: var(--line); }
+.ghost i.hit { height: 18px; background: var(--mark); }
+.busy .ghost i { animation: read 2.4s infinite both; }
+.busy .ghost i:nth-child(2) { animation-delay: .3s; } .busy .ghost i:nth-child(3) { animation-delay: .6s; }
+.busy .ghost i:nth-child(4) { animation-delay: .9s; } .busy .ghost i:nth-child(5) { animation-delay: 1.2s; }
+@keyframes read { 0%, 60%, 100% { background: var(--line); } 25% { background: var(--mark); } }
+#clock { font: 650 2rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
+
+.result { display: grid; gap: 28px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; }
+.top > div:last-child { flex: 1 1 220px; min-width: 0; }
+.ring { position: relative; flex: none; width: 168px; height: 168px; display: grid; place-content: center; text-align: center; }
+.ring svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke: var(--line); stroke-width: 11; }
+.ring circle + circle { stroke: var(--mark); stroke-linecap: round; animation: draw .8s cubic-bezier(.2, .8, .2, 1); }
+.ring b { font: 680 3.5rem/1 var(--display); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+@keyframes draw { from { stroke-dashoffset: 100; } }
+.who { font: 650 1.75rem/1.2 var(--display); overflow-wrap: anywhere; }
+.check { margin-top: 6px; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; }
+.tags li { padding: 4px 12px; border-radius: 99px; overflow-wrap: anywhere; }
+.has li { background: var(--has); color: var(--on-has); }
+.lacks li { border: 1.5px solid var(--gap); color: var(--gap); }
+.why { max-width: 65ch; margin-top: 8px; }
+.facts { display: flex; flex-wrap: wrap; gap: 4px 24px; padding-top: 16px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+
+.error { padding: 20px; border-radius: 12px; background: var(--bad-bg); }
+.error h2 { color: var(--bad); margin-bottom: 6px; }
+.people { display: grid; }
+.people details { border-top: 1px solid var(--line); }
+.people summary { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 14px 4px; cursor: pointer; list-style: none; }
+.people summary::-webkit-details-marker { display: none; }
+.people summary > b { font: 680 1.75rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.people summary .n { overflow-wrap: anywhere; }
+.people summary .open::after { content: "Show"; color: var(--link); font-size: .875rem; }
+.people details[open] .open::after { content: "Hide"; }
+.people .body { display: grid; gap: 20px; padding: 4px 4px 24px; }
+
+@media (max-width: 860px) { .band { padding-bottom: 88px; } main { grid-template-columns: minmax(0, 1fr); } .empty { min-height: 260px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#10223a"/><path d="M9 10h14M9 16h8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M14 22l3 3 7-8" fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Resume Analyzer</div>
+    <span id="health" class="small soft" role="status">Checking the service</span>
+    <a class="small" href="/docs">API docs</a>
+  </header>
+  <div class="intro">
+    <h1>See how a resume fits the job</h1>
+    <p>Get a match score, the skills found and the skills missing. The score helps sort the reading pile. A person makes the decision.</p>
+  </div>
+</div></div>
+<div class="wrap">
+  <main>
+    <form id="form" class="sheet" novalidate>
+      <section>
+        <div class="row">
+          <h2 id="resume-h">Resume</h2>
+          <div class="switch" role="radiogroup" aria-label="How to add the resume">
+            <label><input type="radio" name="how" value="file" checked><span>Upload</span></label>
+            <label><input type="radio" name="how" value="text"><span>Paste text</span></label>
+          </div>
+        </div>
+        <div id="by-file">
+          <div class="drop" id="drop">
+            <input type="file" id="files" multiple aria-label="Choose resume files">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            <span><strong>Choose files</strong> or drop them here</span>
+            <span class="small soft">PDF, TXT or MD. Add several to compare people.</span>
+          </div>
+          <ul class="files" id="list"></ul>
+        </div>
+        <div id="by-text" hidden>
+          <textarea id="resume" aria-labelledby="resume-h" placeholder="Paste the whole resume"></textarea>
+          <button type="button" class="link" id="ex-resume">Use an example resume</button>
+        </div>
+      </section>
+      <section>
+        <div class="row">
+          <h2 id="job-h">Job description</h2>
+          <button type="button" class="link" id="ex-job">Use an example job</button>
+        </div>
+        <textarea id="job" aria-labelledby="job-h" placeholder="Paste the role, required skills and nice-to-haves"></textarea>
+      </section>
+      <button class="go" id="go">Analyze resume</button>
+    </form>
+
+    <section class="sheet" id="out" aria-live="polite" tabindex="-1" aria-label="Result"></section>
+  </main>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const EXAMPLE_JOB = "Python Developer (Backend). Required: 3+ years of software development, Python, FastAPI or Django, REST API design, PostgreSQL, Git. Nice to have: Docker, AWS, pytest.";
+const EXAMPLE_RESUME = "Jordan Lee\nBackend Developer with 4 years of experience.\nBackend Developer, AppWorks (Jan 2022 - Present): built REST APIs in Python and FastAPI on PostgreSQL.\nSkills: Python, FastAPI, PostgreSQL, Git, Docker\nBSc Computer Science, Example University, 2021";
+let files = [], isLocal = false, timer;
+
+// Everything from the server or a file goes in as text, never as HTML.
+function el(tag, cls, ...kids) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  n.append(...kids.filter(k => k !== null && k !== undefined));
+  return n;
+}
+const show = (...nodes) => $("out").replaceChildren(...nodes);
+const ghost = () => {
+  const g = el("div", "ghost");
+  g.setAttribute("aria-hidden", "true");
+  for (const [w, hit] of [[55], [90], [68, 1], [82], [40, 1]]) {
+    const i = el("i", hit ? "hit" : ""); i.style.width = w + "%"; g.append(i);
+  }
+  return g;
+};
+
+function showEmpty() {
+  show(el("div", "empty", ghost(), el("div", "", el("h2", "", "Your result will appear here"),
+    el("p", "soft", "Score, matching skills, missing skills and the reasoning behind them."))));
+}
+function showBusy(count) {
+  const clock = el("div", "", "0:00"); clock.id = "clock";
+  clock.setAttribute("aria-live", "off");
+  const box = el("div", "empty busy", ghost(), el("div", "", clock,
+    el("h2", "", count > 1 ? `Reading ${count} resumes` : "Reading the resume"),
+    el("p", "soft", isLocal
+      ? "The model runs on this computer, so each resume can take several minutes. Keep this page open."
+      : "This usually takes a few seconds.")));
+  show(box);
+  const t0 = Date.now();
+  timer = setInterval(() => {
+    const s = Math.floor((Date.now() - t0) / 1000);
+    clock.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  }, 1000);
+}
+function showError(title, message, status, id) {
+  const facts = [status && `Status ${status}`, id && `Request ${id}`].filter(Boolean).join(", ");
+  const box = el("div", "error", el("h2", "", title), el("p", "", message),
+    facts ? el("p", "small soft", facts) : null);
+  box.setAttribute("role", "alert");
+  show(box);
+}
+
+function tags(title, items, cls, none) {
+  const ul = el("ul", "tags " + cls, ...items.map(s => el("li", "", s)));
+  return el("div", "", el("h3", "", `${title} (${items.length})`), items.length ? ul : el("p", "soft", none));
+}
+function details(r) {
+  return [el("div", "skills",
+      tags("Skills found", r.matched_skills, "has", "None of the job's skills were found."),
+      tags("Skills missing", r.missing_skills, "lacks", "Nothing listed as missing.")),
+    el("div", "", el("h3", "", "Reasoning"), el("p", "why", r.reasoning))];
+}
+function facts(u, id) {
+  const cost = u.estimated_cost_usd === null ? "Cost unknown"
+    : u.estimated_cost_usd === 0 ? "No cost" : `About $${u.estimated_cost_usd.toFixed(5)}`;
+  return el("div", "facts small soft", ...[`${u.total_tokens.toLocaleString()} tokens`, cost, u.model,
+    `Request ${id}`].map(t => el("span", "", t)));
+}
+function ring(score) {
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", "0 0 120 120"); svg.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < (score > 0 ? 2 : 1); i++) {
+    const c = document.createElementNS(NS, "circle");
+    for (const [k, v] of Object.entries({ cx: 60, cy: 60, r: 53, pathLength: 100 })) c.setAttribute(k, v);
+    if (i) { c.setAttribute("stroke-dasharray", "100"); c.setAttribute("stroke-dashoffset", 100 - score); }
+    svg.append(c);
+  }
+  return el("div", "ring", svg, el("b", "", String(score)), el("span", "small soft", "out of 100"));
+}
+function showOne(r) {
+  show(el("div", "result",
+    el("div", "top", ring(r.score), el("div", "", el("p", "who", r.candidate_name || "Name not found"),
+      el("p", "check soft", "Read the resume before you decide. The model can be wrong."))),
+    ...details(r), facts(r.usage, r.request_id)));
+}
+function showBatch(b) {
+  const ok = b.results.filter(x => x.result).sort((a, c) => c.result.score - a.result.score);
+  const bad = b.results.filter(x => !x.result);
+  const people = el("div", "people", ...ok.map(x => el("details", "",
+    el("summary", "", el("b", "", String(x.result.score)),
+      el("span", "n", el("strong", "", x.result.candidate_name || "Name not found"), el("br"),
+        el("span", "small soft", x.filename)), el("span", "open")),
+    el("div", "body", ...details(x.result)))));
+  if (people.firstChild) people.firstChild.open = true;
+  show(el("div", "result",
+    el("div", "", el("h2", "", `${ok.length} of ${b.results.length} resumes analyzed`),
+      el("p", "soft", "Highest score first, out of 100.")),
+    ok.length ? people : null,
+    ...bad.map(x => el("div", "error", el("h3", "", x.filename), el("p", "", x.error.message),
+      el("p", "small soft", `Status ${x.status_code}`))),
+    facts(b.usage, b.request_id)));
+}
+
+function drawFiles() {
+  $("list").replaceChildren(...files.map((f, i) => {
+    const x = el("button", "link", "Remove"); x.type = "button";
+    x.setAttribute("aria-label", `Remove ${f.name}`);
+    x.onclick = () => { files.splice(i, 1); drawFiles(); $("files").focus(); };
+    const size = f.size < 1048576 ? `${Math.ceil(f.size / 1024)} KB` : `${(f.size / 1048576).toFixed(1)} MB`;
+    return el("li", "", el("span", "name", f.name), el("span", "small soft", size), x);
+  }));
+  label();
+}
+const byText = () => document.querySelector("[name=how]:checked").value === "text";
+function label() {
+  $("go").textContent = !byText() && files.length > 1 ? `Compare ${files.length} resumes` : "Analyze resume";
+}
+function addFiles(more) { files.push(...more); drawFiles(); }
+
+$("files").onchange = e => { addFiles(e.target.files); e.target.value = ""; };
+for (const t of ["dragenter", "dragover"]) $("drop").addEventListener(t, e => { e.preventDefault(); $("drop").classList.add("over"); });
+for (const t of ["dragleave", "drop"]) $("drop").addEventListener(t, () => $("drop").classList.remove("over"));
+$("drop").addEventListener("drop", e => { e.preventDefault(); addFiles(e.dataTransfer.files); });
+document.querySelectorAll("[name=how]").forEach(r => r.onchange = () => {
+  $("by-file").hidden = byText(); $("by-text").hidden = !byText(); label();
+});
+$("ex-job").onclick = () => { $("job").value = EXAMPLE_JOB; };
+$("ex-resume").onclick = () => { $("resume").value = EXAMPLE_RESUME; };
+
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  const text = byText(), batch = !text && files.length > 1, data = new FormData();
+  if (text ? !$("resume").value.trim() : !files.length)
+    return showError("Add a resume first", text ? "Paste the resume text, or switch to Upload." : "Choose a file, or switch to Paste text.");
+  if (!$("job").value.trim())
+    return showError("Add a job description", "Paste the job description so there is something to compare the resume with.");
+  data.append("job_description", $("job").value);
+  if (text) data.append("resume_text", $("resume").value);
+  else for (const f of files) data.append(batch ? "resume_files" : "resume_file", f);
+  $("go").disabled = true;
+  showBusy(text ? 1 : files.length);
+  if (matchMedia("(max-width: 860px)").matches) $("out").scrollIntoView();
+  try {
+    const r = await fetch(batch ? "/analyze-batch" : "/analyze", { method: "POST", body: data });
+    const body = await r.json();
+    if (!r.ok) showError("The resume was not analyzed", body.error.message, r.status, body.request_id);
+    else (batch ? showBatch : showOne)(body);
+  } catch {
+    showError("No answer from the server", "Check that the server is still running, then try again. If you changed a file after choosing it, remove it and add it again.");
+  } finally {
+    clearInterval(timer);
+    $("go").disabled = false;
+  }
+};
+
+showEmpty();
+fetch("/health").then(async r => {
+  const h = await r.json();
+  isLocal = h.provider === "local";
+  $("health").className = "small soft " + (r.ok ? "ok" : "down");
+  $("health").textContent = r.ok ? `Ready, using ${h.model.split("/").pop()}` : "The API key is not set up";
+}).catch(() => { $("health").className = "small soft down"; $("health").textContent = "Server not reachable"; });
+</script>
+</body>
+</html>

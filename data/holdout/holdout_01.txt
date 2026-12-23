@@ -1,0 +1,24 @@
+Meera Pillai
+DevOps Engineer | Kochi | meera.pillai@example.com
+
+SUMMARY
+DevOps engineer with 5 years of experience in cloud infrastructure.
+
+EXPERIENCE
+DevOps Engineer - Cloudrift Labs, Kochi Jan 2022 - Present
+- Run 14 services on Azure Kubernetes Service with Helm.
+- Cut cloud cost by 22% by resizing node pools.
+- Built monitoring with Prometheus and Grafana.
+
+SKILLS
+Cloud: Azure (AKS, Functions), Terraform
+Containers: Docker, Kubernetes, Helm
+CI/CD: Azure DevOps, Jenkins
+Scripting: Bash, Python
+Monitoring: Prometheus, Grafana
+
+EDUCATION
+B.Tech in Information Technology - CUSAT, Kochi, 2021
+
+CERTIFICATIONS
+Certified Kubernetes Administrator, 2023
